@@ -1,0 +1,24 @@
+# 纯品牌色调：绝影 SenseAuto · 深色（主题色 #310064 深紫 / 辅色 #BA7DF4 浅紫）
+# 深色：深紫近黑底 + 提亮紫主色（白字对比），两个品牌紫色分别落到 primary_dark/primary_light；
+# 并引入互补金色作点缀（流程箭头），紫↔黄互补。
+name: senseauto_dark
+description: 绝影 SenseAuto 深紫 深色模板（深底，主色提亮 + 金色互补点缀）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#7B3FD6"        # 同类·提亮紫（深底上承载白字）
+  primary_dark: "#310064"   # 品牌深紫（封面/结尾侧带装饰）
+  primary_light: "#BA7DF4"  # 品牌浅紫（主色块上的副文本/强调）
+  primary_mid: "#E3C24D"    # 互补·金（箭头点缀，紫↔黄对比）
+  ink: "#ECE6F7"            # 近白正文
+  gray: "#A89CC0"
+  line: "#322348"
+  surface: "#1F1238"        # 卡片底
+  canvas: "#120726"         # 整页深紫近黑底
+  row_alt: "#281748"
+  on_primary: "#FFFFFF"
+  placeholder: "#241640"
+  placeholder_line: "#463463"
+logo: logos/senseauto_color_white.png   # 深底用白色剪影版（商汤绝影）

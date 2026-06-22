@@ -1,0 +1,24 @@
+# 纯品牌色调：SGS · 深色（主题色 #FC7D35 橙）
+# 深色：暖棕近黑底 + 品牌亮橙主色块（深底上极醒目，块上用深字保证可读）；
+# 并引入互补青色作点缀（流程箭头），橙↔青互补。
+name: sgs_dark
+description: SGS 橙 深色模板（暖棕深底，亮橙主色块 + 青色互补点缀）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#FC7D35"        # 品牌亮橙（深底上的主色块，醒目）
+  primary_dark: "#C85E18"   # 同类·更深（侧带装饰）
+  primary_light: "#3A2410"  # 深暖色（橙色块上的副文本，深字保可读）
+  primary_mid: "#46B8B0"    # 互补·青（箭头点缀，橙↔青对比）
+  ink: "#F4EBE1"            # 近白暖正文
+  gray: "#B2A493"
+  line: "#382713"
+  surface: "#261A0E"        # 卡片底
+  canvas: "#1A1209"         # 整页暖棕近黑底
+  row_alt: "#2F2113"
+  on_primary: "#201404"     # 亮橙主色块上的深字（白字在亮橙上对比不足）
+  placeholder: "#2C1E10"
+  placeholder_line: "#4D3820"
+logo: logos/sgs_color_white.png   # 深底用白色剪影版（SGS）

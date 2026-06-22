@@ -1,0 +1,19 @@
+# 环境
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+
+# 渲染产物唯一出口（默认不纳入版本控制）
+/out/
+
+# 向量索引产物（可由 build_index 重建，不纳入版本控制）
+/knowledge/index/*.npy
+/knowledge/index/*.pkl
+/knowledge/index/*.jsonl
+/knowledge/index/meta.json
+
+# 临时文件
+*.tmp
+~$*

@@ -1,0 +1,125 @@
+# PPT 内容真源（Deck）—— 由 agent 阅读 NUSCENES-DATA-REQ-001.md 后手写提炼。
+# 与风格/品牌无关；渲染时再叠加 style + brand。schema 见 assets/ppt_themes/schemas/deck.schema.json
+title: nuScenes 数据集需求规范
+subtitle: ML 数据流水线（Define Scope → Preprocess）面向数据集的需求梳理
+style_hint: business_card
+brand_hint: initiative_qi
+page_hint: "16:9"
+meta:
+  doc_id: NUSCENES-DATA-REQ-001
+  source: data/work-products/data-quality/NUSCENES-DATA-REQ-001.md
+  author: agent
+footer:
+  left: nuScenes 数据需求 · 数据质量工作产物
+  right: NUSCENES-DATA-REQ-001
+
+slides:
+  - layout: cover
+    kicker: DATA REQUIREMENTS
+    title: nuScenes 数据集需求规范
+    subtitle: 面向 7 个 ML 数据流水线活动的逐项数据需求
+
+  - layout: kpi_cards
+    kicker: AT A GLANCE
+    title: 数据集关键规模
+    cards:
+      - {num: "1000", label: 驾驶场景（各 20 秒）}
+      - {num: "6+1+5", label: 相机 / 激光雷达 / 毫米波}
+      - {num: "23 类", label: 3D 目标类别（8 属性）}
+      - {num: "32 类", label: lidarseg 点级语义}
+
+  - layout: process
+    kicker: PIPELINE
+    title: ML 数据流水线七活动
+    steps:
+      - {no: "0", name: Define Scope, desc: 定义范围、ODD 与边界}
+      - {no: "1", name: Collect Requests, desc: 明确"采什么"}
+      - {no: "2", name: Collect Data, desc: 多模态实地采集}
+      - {no: "3", name: Ingest, desc: 组织为关系型 schema}
+      - {no: "4", name: Validate, desc: 完整/一致性校验}
+
+  - layout: section
+    kicker: ACTIVITY 0
+    title: Define Scope — 定义范围
+
+  - layout: bullet_list
+    kicker: NUSC-0xx
+    title: 范围、ODD 与已知边界
+    bullets:
+      - "明确所支撑 ML 任务：3D 检测、3D 跟踪、激光雷达语义分割、轨迹预测，并据此定传感器与标注 (NUSC-001)"
+      - "界定运行设计域 ODD：波士顿与新加坡城市道路，覆盖昼/夜、晴/雨，含左舵/右舵交通 (NUSC-002)"
+      - "记录各组件角色/接口/边界：传感器套件、统一坐标系、标注接口、数据 schema (NUSC-003)"
+      - "记录用途/许可/边界：CC BY-NC-SA 4.0 非商用、仅两城市、维护已知限制清单 (NUSC-004)"
+
+  - layout: section
+    kicker: ACTIVITY 1–2
+    title: Collect — 收集需求与采集数据
+
+  - layout: two_column
+    kicker: NUSC-1xx / 2xx
+    title: 采什么 与 怎么采
+    left:
+      heading: 数据需求（采什么）
+      bullets:
+        - "1000 个 20 秒场景，覆盖昼/夜、晴/雨、不同交通密度 (NUSC-101)"
+        - "完整环视套件：6 相机 360°、1 个 32 线激光雷达、5 毫米波、GPS/IMU (NUSC-102)"
+        - "标注：2 Hz 关键帧 3D 框（23 类/8 属性/可见性）+ lidarseg 32 类 (NUSC-103)"
+        - "标准划分 train/val/test/mini + token 关联关系型格式 (NUSC-104)"
+    right:
+      heading: 采集执行（怎么采）
+      bullets:
+        - "采前完成内外参标定并随数据记录标定参数 (NUSC-201)"
+        - "传感器时间同步：相机在激光扫到视场中心时曝光 (NUSC-202)"
+        - "连续记录全部数据流与 ego-pose，保证原生采样率完整 (NUSC-203)"
+        - "场景选取偏向高复杂度片段以提升多样性 (NUSC-204)"
+
+  - layout: section
+    kicker: ACTIVITY 3–4
+    title: Ingest & Validate — 入库与验证
+
+  - layout: bullet_list
+    kicker: NUSC-3xx / 4xx
+    title: 组织入库 与 质量校验
+    bullets:
+      - "组织为 token 关联关系型 schema（scene/sample/sample_data/ego_pose…），记录唯一可互引 (NUSC-301)"
+      - "2 Hz 抽关键帧为 sample，非关键帧入库为 sweeps 支持多帧聚合 (NUSC-302)"
+      - "存储逐传感器标定与逐帧位姿，及对应语义地图图层 (NUSC-303)"
+      - "校验完整性：每关键帧齐备 6+1+5 路且文件可解码无损 (NUSC-401)"
+      - "校验引用/时间一致性：token 闭合、时间戳单调、跨模态同步达标 (NUSC-402)"
+      - "校验空间标定：传感器→车体→全局变换可还原、投影对齐在容差内 (NUSC-403)"
+
+  - layout: section
+    kicker: ACTIVITY 5–6
+    title: Ground-Truth & Preprocess — 真值与预处理
+
+  - layout: bullet_list
+    kicker: NUSC-5xx / 6xx
+    title: 构建真值 与 发布前处理
+    bullets:
+      - "每 2 Hz 关键帧对 23 类目标 3D 框标注（类别/属性/可见性）(NUSC-501)"
+      - "同一目标跨帧共享 instance token，保证跟踪真值时序连续 (NUSC-502)"
+      - "专业标注 + 多轮质检，正确率与跨标注员一致性达验收阈值 (NUSC-503)"
+      - "发布前对相机图像去识别（人脸/车牌模糊）满足隐私合规 (NUSC-601)"
+      - "提供运动补偿、多 sweeps 聚合与坐标/投影工具 (NUSC-602)"
+      - "剔除/修复异常帧，保证预处理可追溯可复现 (NUSC-603)"
+
+  - layout: table
+    kicker: SUMMARY
+    title: 活动产出与关键需求一览
+    columns: [活动, 关键产出, 代表需求]
+    rows:
+      - ["0 Define Scope", "范围/ODD/边界", "NUSC-001~004"]
+      - ["1 Collect Requests", "数据需求规范", "NUSC-101~105"]
+      - ["2 Collect Data", "原始多模态数据", "NUSC-201~204"]
+      - ["3 Ingest", "关系型 schema 数据", "NUSC-301~304"]
+      - ["4 Validate", "校验通过的数据", "NUSC-401~404"]
+      - ["5 Ground-Truth", "3D 框 + lidarseg 真值", "NUSC-501~504"]
+      - ["6 Preprocess", "可发布数据集", "NUSC-601~604"]
+
+  - layout: closing
+    title: 数据即基础设施
+    subtitle: 各活动产出依次汇集，形成完整、合规、可复现的 nuScenes 数据集
+    contacts:
+      - {label: 工作产物, value: NUSCENES-DATA-REQ-001}
+      - {label: 许可, value: CC BY-NC-SA 4.0（非商用）}
+      - {label: 来源, value: nuscenes.org}

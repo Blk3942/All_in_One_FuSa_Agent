@@ -1,0 +1,46 @@
+# 纯风格：商务雅致风（参考 Slidesgo "Competitive Analysis Strategy Meeting" 提炼版式）
+# 只含版式/排版，不含任何颜色——配色由 brand 注入。
+# 特征：克制字号层级、大留白、细线下划线页眉、扁平描边卡片、连字符要点。
+name: business_elegant
+description: 商务雅致风（大留白、细下划线、扁平描边卡片、连字符；参考 Slidesgo Competitive Analysis）
+page:
+  default_size: "16:9"
+margins:
+  x: 0.95                    # 较大留白
+  top: 0.6
+  footer: 0.5
+fonts:
+  sizes:                      # 取自参考 33/24/18/12/11/10 层级，按 16:9 画布微调
+    cover_title: 42
+    cover_subtitle: 15
+    section_title: 30
+    h1: 24
+    kicker: 10.5
+    body: 13
+    bullet: 12
+    kpi_num: 30
+    kpi_label: 10.5
+    card_title: 14
+    table: 10.5
+    footer: 8
+  line_spacing: 1.3           # 行距宽松，强化极简留白
+header:
+  style: underline           # 仅细下划线，无主色竖条
+  rule: true
+cards:
+  shape: rect                # 扁平方角
+  top_band: false            # 无顶部色条
+  border: true               # 细描边
+bullets:
+  char: "–"                  # 连字符，克制
+decor:
+  cover: side_band           # 白底 + 左侧细品牌色带（干净商务）
+  section: plain             # 纯色分节页
+  closing: side_band
+  bg: circles                # 背景径向光晕大圆（克制氛围）
+effects:                     # 贴近「商业极简」参考模板：克制但有层次
+  gradient: false            # 极简不用满铺渐变，保持干净
+  shadow: true               # 卡片柔和投影（轻盈层次）
+  alpha: true                # 半透明叠色（光晕）
+  ghost_number: false
+  icons: true

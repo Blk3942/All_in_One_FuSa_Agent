@@ -1,0 +1,459 @@
+# 三标准合订 PPT（加强版/RICH）—— 内容真源（Deck）
+# ASPICE(MLE/SUP.11) → ISO/IEC 5259 → ISO/PAS 8800 逐层递进
+# 同一贯穿案例：BEV 多相机感知算法 + nuScenes 数据集
+# 标准说明按"每个流程活动"概述+要点（不引原文/条款号）；5259 给量化指标示例
+# 风格×品牌：vivid_gradient × iq_light（规格见 PPT-STYLE-SPEC.md）
+title: 汽车 AI 三标准实践（加强版）
+subtitle: 过程·数据·安全 —— 以 BEV 感知 + nuScenes 数据集为贯穿案例
+style_hint: vivid_gradient
+brand_hint: iq_light
+page_hint: "16:9"
+meta:
+  doc_id: STANDARDS-TRILOGY-RICH-001
+  source: knowledge/standards + data/work-products
+  author: agent
+footer:
+  left: 汽车 AI 三标准实践（加强版）· BEV + nuScenes
+  right: STANDARDS-TRILOGY-RICH-001
+
+slides:
+  # ===================================================== 开篇 5 页
+  - layout: cover
+    kicker: AUTOMOTIVE AI · 3 STANDARDS · DEEP DIVE
+    title: 汽车 AI 三标准实践
+    subtitle: 过程 · 数据 · 安全 —— BEV 感知 + nuScenes 贯穿案例（加强版）
+
+  - layout: kpi_cards
+    kicker: THE BIG PICTURE
+    title: 三个标准，回答三个递进的问题
+    cards:
+      - {num: "01", label: "ASPICE MLE/SUP.11：ML 该怎么做（过程）", icon: process}
+      - {num: "02", label: "ISO/IEC 5259：数据要多好（质量）", icon: dataset}
+      - {num: "03", label: "ISO/PAS 8800：怎样才安全（安全）", icon: shield}
+      - {num: "1 套", label: "BEV + nuScenes 同一案例贯穿三标准", icon: link}
+
+  - layout: process
+    kicker: HOW THEY STACK
+    title: 逐层递进：同一个项目，三层要求
+    steps:
+      - {no: "1", name: 过程层 ASPICE, desc: "把 ML 需求工程化为可追溯的模型（怎么做出来）", icon: process}
+      - {no: "2", name: 数据层 5259, desc: "用质量特性度量并管控训练数据（数据多好）", icon: metric}
+      - {no: "3", name: 安全层 8800, desc: "为 AI 感知建立安全论据与运行措施（多安全）", icon: shield_check}
+
+  - layout: two_column
+    kicker: THE RUNNING CASE · ALGORITHM
+    title: 贯穿案例 ①：BEV 感知算法（目标系统）
+    left:
+      heading: 它解决什么
+      bullets:
+        - "把 6 路环视相机的 2D 图像，统一变换到鸟瞰图(BEV)坐标系"
+        - "在 BEV 网格上直接做 3D 目标检测、跟踪与地图分割"
+        - "纯视觉路线即可逼近 LiDAR 级精度，是量产感知主流"
+    right:
+      heading: 代表方法 BEVFormer 四段
+      bullets:
+        - "主干网络：6 图各自提多尺度特征"
+        - "BEV 查询：预设 200×200 网格 learnable query"
+        - "空间交叉注意力：每个 query 聚合对应相机区域特征"
+        - "时序自注意力 + 检测头：融合历史帧 → 输出 3D 框/分割"
+
+  - layout: two_column
+    kicker: THE RUNNING CASE · DATASET
+    title: 贯穿案例 ②：nuScenes 数据集（训练数据）
+    left:
+      heading: 规模与传感器
+      bullets:
+        - "1000 个 20 秒驾驶场景，波士顿 + 新加坡城市道路"
+        - "6 相机 360° + 1 个 32 线激光 + 5 毫米波 + GPS/IMU"
+        - "覆盖昼/夜、晴/雨、不同交通密度，含左舵/右舵"
+    right:
+      heading: 标注与划分
+      bullets:
+        - "2Hz 关键帧标注 23 类 3D 框（8 属性 + 可见性）"
+        - "32 类 lidarseg 点级语义标注"
+        - "按场景不重叠划分 train/val/test/mini，token 关联"
+
+  # ===================================================== 标准一 ASPICE 14 页
+  - layout: section
+    kicker: STANDARD 01 · PROCESS
+    no: "01"
+    title: ASPICE MLE / SUP.11
+    subtitle: 机器学习工程过程组 —— ML 该怎么做
+
+  - layout: two_column
+    kicker: 1·1 简介 / OVERVIEW
+    title: ASPICE MLE 定位与范围
+    left:
+      heading: 它是什么
+      bullets:
+        - "Automotive SPICE 4.0 新增过程组，专为含 ML 组件的汽车软件"
+        - "与传统软件工程 SWE 并行，复用同一套过程能力评估框架"
+        - "把『学出来的模型』纳入与『写出来的代码』同等的工程约束"
+    right:
+      heading: 覆盖范围
+      bullets:
+        - "MLE.1–MLE.4：ML 需求 → 架构 → 训练 → 测试 主链"
+        - "SUP.11：ML 数据管理（支持过程，独立供数）"
+        - "贯穿：需求/架构/数据/测试间建立双向可追溯"
+
+  - layout: process
+    kicker: 1·2 流程活动 / MLE.1→MLE.4
+    title: MLE 四个工程过程（主链）
+    steps:
+      - {no: "1", name: ML 需求分析, desc: "软件需求细化为功能/非功能 ML 需求并排优先级", icon: search}
+      - {no: "2", name: ML 架构, desc: "定义模型、前后处理、超参范围、接口与资源目标", icon: network}
+      - {no: "3", name: ML 训练, desc: "依架构选数据、训练优化模型以满足 ML 需求", icon: model}
+      - {no: "4", name: ML 模型测试, desc: "独立测试集验证训练态/部署态模型符合性", icon: shield_check}
+
+  - layout: two_column
+    kicker: 1·2 流程活动 / MLE.1 & MLE.2
+    title: 活动详解：需求分析 与 架构
+    left:
+      heading: MLE.1 ML 需求分析
+      bullets:
+        - "从软件需求识别功能与非功能 ML 需求"
+        - "对需求排优先级、做可行性与可测试性分析"
+        - "分析对接口与 ML 运行环境的影响"
+        - "与软件需求、ML 数据需求建立双向可追溯"
+    right:
+      heading: MLE.2 ML 架构
+      bullets:
+        - "定义 ML 架构元素：模型、前处理、后处理"
+        - "确定超参数范围与初始值，作为训练基线"
+        - "定义内外部接口与资源消耗目标（训练+部署）"
+        - "按既定准则评估架构，保持与需求可追溯"
+
+  - layout: two_column
+    kicker: 1·2 流程活动 / MLE.3 & MLE.4
+    title: 活动详解：训练 与 模型测试
+    left:
+      heading: MLE.3 ML 训练
+      bullets:
+        - "定义含进入/退出准则的训练与验证方法"
+        - "从 SUP.11 数据集合选取训练/验证数据"
+        - "按架构创建模型并训练，优化以满足 ML 需求"
+        - "训练/验证数据与 ML 数据需求保持可追溯"
+    right:
+      heading: MLE.4 ML 模型测试
+      bullets:
+        - "定义可提供符合性证据的测试方法"
+        - "从 SUP.11 构造独立测试集（区别于训练/验证）"
+        - "测训练态模型 → 派生部署态模型 → 再测部署态"
+        - "记录评估测试结果，与 ML 需求双向可追溯"
+
+  - layout: bullet_list
+    kicker: 1·2 流程活动 / SUP.11
+    title: 支持过程详解：SUP.11 ML 数据管理
+    bullets:
+      - "建立 ML 数据管理系统：覆盖数据源、数据生命周期与数据质量准则"
+      - "制定数据质量方法：基于既定质量准则分析数据并安排改进活动"
+      - "识别并持续监控原始数据源，按 ML 数据需求采集原始数据"
+      - "对原始数据加工：标注、分析、结构化，使其符合 ML 数据需求"
+      - "执行质量活动确保数据达标，并将处理后数据交付各 MLE 过程使用"
+    note: SUP.11 是 MLE 主链的"数据供应商"，让数据与模型解耦、各自可控
+
+  - layout: image
+    kicker: 1·2 流程活动 / DATA FLOW
+    title: MLE 主链与 SUP.11 数据流
+    image: data/work-products/ppt/media/rich-aspice-mle-flow.png
+    placeholder: （配图占位 IMG-01）MLE.1→MLE.2→MLE.3→MLE.4 主链 + SUP.11 在下方为训练/验证/测试供数并回流数据质量
+    caption: 软件需求 → MLE.1→2→3→4 → 验证后的部署模型；SUP.11 在下方供数并接收质量反馈
+
+  - layout: image
+    kicker: 1·3 应用示例 / BEVFORMER
+    title: 示例：把 BEVFormer 映射到 MLE 架构
+    image: data/work-products/ppt/media/rich-bevformer-arch.png
+    placeholder: （配图占位 IMG-02）BEVFormer 内部结构图：6 相机→主干→BEV 查询→空间交叉注意力→时序自注意力→检测头；标注哪些对应 MLE.2 架构元素
+    caption: MLE.2 要求的"模型/前处理/后处理/超参"在 BEVFormer 上具体是什么，一图对应
+
+  - layout: two_column
+    kicker: 1·3 应用示例 / WALKTHROUGH
+    title: 示例：用 ASPICE 走一遍 BEV 开发
+    left:
+      heading: 标准要求 → 本项目怎么做
+      bullets:
+        - "MLE.1：把『环视 3D 检测』写成 ML 需求——类别覆盖、最大作用距离、各类召回目标"
+        - "MLE.2：选 BEVFormer，定 BEV 网格 200×200、主干 ResNet/V2-99、超参范围"
+        - "MLE.3：从 nuScenes(SUP.11) 取 train/val，训练并按验证指标优化"
+    right:
+      heading: 产出（全程可追溯）
+      bullets:
+        - "MLE.4：在独立 test 上评 mAP/NDS，逐项记录通过/失败判据"
+        - "SUP.11：管理 nuScenes 版本、场景划分、标注质量并供数"
+        - "追溯链：ML 需求 ↔ 架构 ↔ 数据版本 ↔ 测试结果"
+    note: 一句话：ASPICE 让"BEV 模型怎么来的"每一步都说得清、查得到
+
+  - layout: image
+    kicker: 1·3 应用示例 / WORKFLOW
+    title: 示例：BEV 开发的 MLE 工作流
+    image: data/work-products/ppt/media/rich-aspice-bev-workflow.png
+    placeholder: （配图占位 IMG-03）四步流程图：写 ML 需求 → 搭 BEVFormer 架构 → 用 nuScenes 训练 → 独立测试，下方 SUP.11 供数
+    caption: 同一条 MLE 主链落到 BEV 项目：需求→架构→训练→测试，每步连回 nuScenes 数据
+
+  - layout: table
+    kicker: 1·SUMMARY
+    title: ASPICE 在 BEV 项目上的活动产出
+    columns: [活动, 在 BEV 项目上做什么, 关键产出]
+    rows:
+      - ["MLE.1 需求分析", "定义环视 3D 检测的功能/非功能需求", "ML 需求规格 + 优先级"]
+      - ["MLE.2 架构", "选 BEVFormer，定网格/主干/超参", "ML 架构 + 超参基线"]
+      - ["MLE.3 训练", "取 nuScenes 训练/验证集训练优化", "训练态模型 + 训练记录"]
+      - ["MLE.4 测试", "独立测试集评 mAP/NDS 判通过", "测试报告 + 部署态模型"]
+      - ["SUP.11 数据管理", "管理 nuScenes 版本/划分/标注质量", "受控数据集 + 质量记录"]
+
+  # ===================================================== 标准二 5259 14 页
+  - layout: section
+    kicker: STANDARD 02 · DATA QUALITY
+    no: "02"
+    title: ISO/IEC 5259
+    subtitle: 面向分析与机器学习的数据质量 —— 数据要多好
+
+  - layout: two_column
+    kicker: 2·1 简介 / OVERVIEW
+    title: ISO/IEC 5259 定位与范围
+    left:
+      heading: 它是什么
+      bullets:
+        - "AI 数据质量国际标准系列，覆盖分析与 ML 全数据生命周期"
+        - "递进于 ASPICE：SUP.11 说『要管数据』，5259 说『好不好、怎么量』"
+        - "把模糊的『数据好』拆成可度量、可验收的质量特性"
+    right:
+      heading: 分册构成
+      bullets:
+        - "−1 概述与术语；−2 数据质量度量（特性）"
+        - "−3 数据质量管理要求与指南"
+        - "−4 数据质量过程框架(DQPF)；−5 数据质量治理"
+
+  - layout: process
+    kicker: 2·2 流程活动 / DATA LIFE CYCLE
+    title: 数据质量管理：贯穿生命周期
+    steps:
+      - {no: "1", name: 定义需求, desc: "定义 ML 任务、ODD 与数据质量目标", icon: target}
+      - {no: "2", name: 采集, desc: "按需求采集多模态数据并记录元数据", icon: database}
+      - {no: "3", name: 校验, desc: "完整性/一致性/标定校验，设质量门禁", icon: audit}
+      - {no: "4", name: 标注, desc: "按规范标注并做多轮质检", icon: format}
+      - {no: "5", name: 发布, desc: "去识别、划分、随附文档与版本", icon: roadmap}
+
+  - layout: kpi_cards
+    kicker: 2·2 流程活动 / CHARACTERISTICS
+    title: 核心数据质量特性（一）
+    cards:
+      - {num: "准确", label: "Accuracy 标注/取值是否正确", icon: target_check}
+      - {num: "完整", label: "Completeness 该有的模态/标注是否齐", icon: check}
+      - {num: "一致", label: "Consistency 跨源/时空是否不矛盾", icon: compare}
+      - {num: "可信", label: "Credibility 来源与采集是否可靠", icon: handshake}
+
+  - layout: kpi_cards
+    kicker: 2·2 流程活动 / CHARACTERISTICS
+    title: 核心数据质量特性（二）
+    cards:
+      - {num: "代表", label: "Representativeness 是否覆盖 ODD 分布", icon: scale}
+      - {num: "多样", label: "Diversity 场景/类别是否足够多样", icon: layers}
+      - {num: "均衡", label: "Balance 类别/工况分布是否均衡", icon: metric}
+      - {num: "可追", label: "Traceability 数据血缘是否可追溯", icon: link}
+
+  - layout: table
+    kicker: 2·2 关键内容 / QUANTITATIVE
+    title: 量化指标示例：把"数据好"变成数字
+    columns: [质量特性, 度量方式, 量化阈值示例]
+    rows:
+      - ["完整性", "每关键帧到齐 6+1+5 路传感器比例", "= 100%（缺一即拒）"]
+      - ["时间一致性", "跨模态时间同步误差", "≤ 主流方案毫秒级容差"]
+      - ["标注准确性", "3D 框类别/属性质检正确率", "≥ 验收阈值（如 98%）"]
+      - ["标注一致性", "标注员间一致性 IAA", "≥ 既定 Kappa 阈值"]
+      - ["代表性", "ODD 各工况（夜/雨）覆盖占比", "每工况 ≥ 目标最低占比"]
+      - ["划分纯净", "train/test 场景重叠率（防泄漏）", "= 0%（按场景隔离）"]
+
+  - layout: bullet_list
+    kicker: 2·2 关键内容 / FMEA
+    title: 数据失效模式（ML-FMEA 高风险项）
+    bullets:
+      - "ODD 过窄漏工况（如夜间/雨天）→ 部署该工况失效：全工况覆盖 + 代表性目标"
+      - "标注漏标/欠标（行人、骑行者）→ 假阴性、漏检安全危害：设召回门限 + 漏标率上限"
+      - "划分泄漏（场景跨 train/test）→ 评估虚高、过拟合未发现：按场景隔离 + 自动校验"
+      - "跨模态时间超差未检出 → 标签噪声、精度下降：设同步容差并校验"
+      - "标注员间不一致(低 IAA) → 标签噪声：度量并控制一致性"
+    note: 高风险集中在 代表性/ODD 覆盖、数据泄漏、标注完整性与一致性 三类
+
+  - layout: image
+    kicker: 2·2 关键内容 / DATA LIFE CYCLE
+    title: 数据质量过程框架（DQPF）
+    image: data/work-products/ppt/media/rich-5259-dqpf.png
+    placeholder: （配图占位 IMG-04）数据生命周期环：定义→采集→校验→标注→发布，每阶段挂一个"质量门禁"图标，旁注质量特性
+    caption: 5259 把质量管理挂到生命周期每一阶段，门禁不过不流入下一步
+
+  - layout: image
+    kicker: 2·3 应用示例 / ANNOTATION
+    title: 示例：nuScenes 标注怎么按 5259 做
+    image: data/work-products/ppt/media/rich-5259-annotation-scene.png
+    placeholder: （配图占位 IMG-05）街景：多车/行人/骑行者被蓝色 3D 框标注，框上小标签显示 class + 属性 + 距离 + 可见性，角落图例列出标注字段
+    caption: 准确+完整+一致 落到一帧：每个目标都有正确类别、齐全属性、跨帧一致实例 ID
+
+  - layout: two_column
+    kicker: 2·3 应用示例 / GATES
+    title: 示例：nuScenes 数据质量管控步骤
+    left:
+      heading: 标准要求 → 本项目怎么做
+      bullets:
+        - "完整性：每关键帧校验 6 相机+1 激光+5 毫米波是否齐全（缺一即拒）"
+        - "一致性：校验跨模态时间同步、token 引用闭合、时间戳单调"
+        - "准确性：3D 框类别/属性多轮质检，度量标注员一致性 IAA"
+    right:
+      heading: 产出（量化门禁）
+      bullets:
+        - "代表性：按 ODD 统计昼夜/晴雨/密度覆盖占比，补采长尾"
+        - "划分：按场景隔离 train/val/test，自动校验 0 重叠"
+        - "每项设阈值，未过门禁的数据不进训练集"
+    note: 一句话：5259 让 nuScenes"够不够好训出安全模型"有量化答案
+
+  - layout: table
+    kicker: 2·SUMMARY
+    title: 5259 在 nuScenes 上的质量分工
+    columns: [生命周期阶段, 质量动作, 量化判据示例]
+    rows:
+      - ["采集", "多模态齐采 + 记录标定/位姿", "传感器齐备率 100%"]
+      - ["校验", "完整性/一致性/标定门禁", "同步误差 ≤ 容差"]
+      - ["标注", "3D 框 + 点级语义 + 多轮质检", "正确率/IAA ≥ 阈值"]
+      - ["发布", "去识别 + 按场景划分 + 文档", "划分重叠率 0%"]
+
+  # ===================================================== 标准三 8800 14 页
+  - layout: section
+    kicker: STANDARD 03 · AI SAFETY
+    no: "03"
+    title: ISO/PAS 8800
+    subtitle: 道路车辆 · 安全与人工智能 —— 怎样才安全
+
+  - layout: two_column
+    kicker: 3·1 简介 / OVERVIEW
+    title: ISO/PAS 8800 定位与范围
+    left:
+      heading: 它是什么
+      bullets:
+        - "道路车辆 AI 安全标准，桥接功能安全(26262)与 SOTIF(21448)"
+        - "递进于 5259：数据好之后，回答『整个 AI 系统安全吗』"
+        - "面向 AI 错误（误检/漏检/分布外）建立系统化安全保障"
+    right:
+      heading: 覆盖的活动域
+      bullets:
+        - "AI 安全管理、安全论据(assurance argument)"
+        - "安全需求派生、架构与开发措施、数据考量"
+        - "验证与确认、安全分析、运行期措施"
+
+  - layout: process
+    kicker: 3·2 流程活动 / SAFETY LIFECYCLE
+    title: AI 安全生命周期四个关键活动
+    steps:
+      - {no: "1", name: AI 架构设计, desc: "分配安全需求，定义架构措施(监督器/冗余/OOD)", icon: network}
+      - {no: "2", name: 模型设计, desc: "论证模型能在 ODD 内满足安全需求，内建不确定性", icon: model}
+      - {no: "3", name: 模型训练, desc: "用质量管控、代表性数据训练，可追溯可复现", icon: dataset}
+      - {no: "4", name: 调优与验证, desc: "独立数据验收，闭环管理已知不足", icon: shield_check}
+
+  - layout: two_column
+    kicker: 3·2 流程活动 / ACT.1 & ACT.2
+    title: 活动详解：架构设计 与 模型设计
+    left:
+      heading: 活动 1 · AI 架构设计
+      bullets:
+        - "把系统级安全需求逐项分配到各 AI 组件"
+        - "针对 AI 错误定义架构措施：安全监督器、冗余/多样、合理性检查、OOD 检测"
+        - "识别开发环境与目标环境差异（算力/算子/量化/时序）"
+        - "对 AI 输出做安全分析，确认分配的安全需求可达成"
+    right:
+      heading: 活动 2 · 模型设计
+      bullets:
+        - "论证所选模型类型/方法能在 ODD 内满足安全需求"
+        - "内建支撑安全的设计：不确定性估计、OOD/新颖性检测"
+        - "提供可解释输出接口，供运行期监控与降级使用"
+        - "形成可评审的设计论据"
+
+  - layout: two_column
+    kicker: 3·2 流程活动 / ACT.3 & ACT.4
+    title: 活动详解：训练 与 调优验证
+    left:
+      heading: 活动 3 · 模型训练
+      bullets:
+        - "用经质量管控、对 ODD 代表充分的数据训练"
+        - "训练/验证/测试集按来源/场景隔离，避免泄漏"
+        - "记录数据集版本、超参、随机种子、训练环境"
+        - "建立 模型产物 ↔ 训练配置 ↔ 数据集版本 追溯链"
+    right:
+      heading: 活动 4 · 调优与验证
+      bullets:
+        - "定义客观可评估的性能与安全验收准则（逐用例判据）"
+        - "在独立数据上评估，覆盖边界/罕见/分布外场景"
+        - "验证无非预期功能/性质"
+        - "已知不足→记录、评残余风险→定运行期措施或再迭代"
+
+  - layout: image
+    kicker: 3·2 关键内容 / SAFETY MONITOR
+    title: 关键措施：AI 输出 + 安全监督器
+    image: data/work-products/ppt/media/rich-8800-safety-monitor.png
+    placeholder: （配图占位 IMG-06）框图：BEV 模型输出 → 安全监督器(合理性检查/OOD 检测/不确定性) → 安全决策；旁路冗余/多样通道
+    caption: 8800 不只看模型本身，更要求架构措施把 AI 错误的残余风险降到可接受
+
+  - layout: image
+    kicker: 3·2 关键内容 / ASSURANCE
+    title: 安全论据：从需求到证据的论证树
+    image: data/work-products/ppt/media/rich-8800-assurance-tree.png
+    placeholder: （配图占位 IMG-07）安全论据树：顶层声明"BEV 感知足够安全" → 分解为 子声明(漏检率达标/OOD 可控/数据代表) → 各挂证据(测试/分析/数据记录)
+    caption: 8800 要求把"为什么安全"组织成可评审的论据树：声明—论证—证据层层支撑
+
+  - layout: two_column
+    kicker: 3·3 应用示例 / SAFETY CASE
+    title: 示例：BEV 感知怎么按 8800 做安全
+    left:
+      heading: 标准要求 → 本项目怎么做
+      bullets:
+        - "派生安全需求：BEV 对行人/骑行者漏检率 ≤ 阈值"
+        - "架构措施：BEV 输出加合理性检查 + OOD 检测 + 时序一致性"
+        - "数据：训练集对 ODD 代表充分，train/test 按场景隔离"
+    right:
+      heading: 产出（安全论据）
+      bullets:
+        - "V&V：在罕见/边界/OOD 场景独立测试，逐用例判通过"
+        - "安全分析：评估残余风险，已知不足→定运行期降级措施"
+        - "汇总成可评审的安全论据(assurance argument)"
+    note: 一句话：8800 让"BEV 能安全上路"有一套可论证、可审查的证据链
+
+  - layout: image
+    kicker: 3·3 应用示例 / OOD
+    title: 示例：漏检/分布外 的安全兜底
+    image: data/work-products/ppt/media/rich-8800-ood-scene.png
+    placeholder: （配图占位 IMG-08）街景：常见目标被蓝实线框正常检出；分布外/被遮挡目标被监督器标蓝虚线框+"低置信·需降级"，角标"安全监督器激活"
+    caption: 即便模型可能漏检，安全监督器识别低置信/OOD 并触发降级，体现 8800 运行期安全措施
+
+  - layout: table
+    kicker: 3·SUMMARY
+    title: 8800 在 BEV 项目上的活动产出
+    columns: [安全活动, 在 BEV 项目上做什么, 关键产出]
+    rows:
+      - ["架构设计", "分配安全需求 + 定义安全监督器", "AI 安全架构"]
+      - ["模型设计", "论证 BEVFormer + 内建不确定性/OOD", "模型设计论据"]
+      - ["模型训练", "代表性数据 + 隔离划分 + 可追溯", "可复现训练记录"]
+      - ["调优验证", "罕见/OOD 独立测试 + 闭环已知不足", "V&V 报告 + 安全论据"]
+
+  # ===================================================== 收口 3 页
+  - layout: table
+    kicker: SUMMARY
+    title: 三标准在 BEV + nuScenes 上的分工
+    columns: [标准, 回答的问题, 在本案例上的落地]
+    rows:
+      - ["ASPICE MLE/SUP.11", "怎么做（过程）", "BEV 需求→架构→训练→测试，nuScenes 供数全程可追溯"]
+      - ["ISO/IEC 5259", "数据多好（质量）", "nuScenes 按质量特性量化度量+门禁，量化是否够训"]
+      - ["ISO/PAS 8800", "多安全（安全）", "BEV 加安全需求+监督器+V&V，形成安全论据"]
+
+  - layout: process
+    kicker: KEY TAKEAWAYS
+    title: 三句话记住三标准
+    steps:
+      - {no: "1", name: 过程立信, desc: "ASPICE 让模型的每一步可追溯、可评估", icon: process}
+      - {no: "2", name: 数据立基, desc: "5259 让训练数据的质量可量化、可验收", icon: metric}
+      - {no: "3", name: 安全立命, desc: "8800 让 AI 感知的安全可论证、可审查", icon: shield_check}
+
+  - layout: closing
+    title: 过程立信 · 数据立基 · 安全立命
+    subtitle: 同一个 BEV + nuScenes 项目，被三标准逐层"工程化、质量化、安全化"
+    contacts:
+      - {label: 标准, value: "ASPICE 4.0 · ISO/IEC 5259 · ISO/PAS 8800"}
+      - {label: 案例, value: "BEV 多相机感知 + nuScenes"}
+      - {label: 文档, value: STANDARDS-TRILOGY-RICH-001}

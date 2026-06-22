@@ -1,0 +1,156 @@
+{
+  "standard": "ML Safety Standard (Draft)",
+  "edition": "2026",
+  "title": "Machine Learning Safety Standard for Automotive Applications",
+  "note": "本文档定义了汽车领域机器学习系统的安全要求框架。目标(objectives)参考ISO/PAS 8800:2024和ISO 26262系列标准的结构，每个章节定义其预期达成的目标，为需求提供上下文和意图说明。",
+  "chapter_objectives": [
+    {
+      "chapter": "1",
+      "title": "AI safety management",
+      "aspice_processes": [],
+      "objectives": [
+        "To establish organizational governance and management processes for AI safety throughout the system lifecycle",
+        "To define management responsibilities, authorities, and accountabilities for AI safety activities",
+        "To ensure adequate competence and resources are allocated to AI safety management",
+        "To establish risk management processes that address AI-specific hazards and uncertainties",
+        "To implement configuration management and change control for AI system artifacts (data, models, code)",
+        "To ensure traceability and auditability of AI safety management decisions"
+      ]
+    },
+    {
+      "chapter": "2",
+      "title": "Assurance arguments for AI systems",
+      "aspice_processes": [],
+      "objectives": [
+        "To provide a structured framework for demonstrating that AI systems meet their safety requirements",
+        "To establish clear safety claims and decompose them into verifiable sub-claims",
+        "To link evidence from lifecycle work products to safety claims through explicit argumentation",
+        "To make assumptions, limitations, and contextual dependencies explicit in the assurance case",
+        "To enable systematic review and assessment of AI system safety arguments",
+        "To address challenges of demonstrating safety in the presence of ML uncertainty and opacity"
+      ]
+    },
+    {
+      "chapter": "3",
+      "title": "AI system definition",
+      "aspice_processes": ["SWE.1"],
+      "objectives": [
+        "To specify functional and non-functional requirements for the AI system including ML-specific requirements",
+        "To define the operational design domain (ODD) and input space boundaries",
+        "To identify and specify ML data requirements necessary to fulfill system requirements",
+        "To analyze requirements for correctness, consistency, verifiability, and feasibility",
+        "To establish bidirectional traceability between system requirements, software requirements, and ML requirements",
+        "To ensure requirements adequately address safety-related aspects of AI system behavior"
+      ]
+    },
+    {
+      "chapter": "4",
+      "title": "AI system architectural design",
+      "aspice_processes": ["SWE.2"],
+      "objectives": [
+        "To design an AI system architecture that fulfills safety requirements through appropriate technical solutions",
+        "To allocate safety requirements to architectural elements (AI components, supervisory components, fallback mechanisms)",
+        "To justify the selection of AI technology and model architecture based on safety impact analysis",
+        "To define architectural safety measures that mitigate AI-specific failure modes",
+        "To specify interfaces between AI components and between AI and non-AI components",
+        "To establish resource consumption targets for training and deployment phases",
+        "To ensure the architecture supports monitoring, explainability, and controllability"
+      ]
+    },
+    {
+      "chapter": "5",
+      "title": "AI model design and implementation",
+      "aspice_processes": ["MLE.1", "MLE.2", "MLE.3"],
+      "objectives": [
+        "To implement ML models that fulfill architectural design specifications and safety requirements",
+        "To establish controlled and reproducible training and validation methods",
+        "To create training, validation, and test datasets that meet data quality requirements",
+        "To ensure data representativeness, accuracy, completeness, and consistency throughout the data lifecycle",
+        "To train and optimize models systematically to meet ML requirements while avoiding safety-related defects",
+        "To select model architectures that balance performance, interpretability, and safety considerations",
+        "To establish data provenance, traceability, and version control for all data artifacts",
+        "To verify robustness of trained models against adversarial inputs and distribution shifts"
+      ]
+    },
+    {
+      "chapter": "6",
+      "title": "Verification and validation",
+      "aspice_processes": ["MLE.4", "SWE.5", "SWE.6"],
+      "objectives": [
+        "To verify that AI system implementation correctly realizes design specifications",
+        "To validate that the AI system operates safely within its operational design domain",
+        "To define comprehensive test methods and test datasets for ML model verification",
+        "To ensure test datasets are independent from training data and representative of the ODD",
+        "To verify AI components at unit, integration, and system levels with appropriate test coverage",
+        "To establish pass/fail criteria for each verification activity based on safety requirements",
+        "To verify deployment models match trained models and account for target platform differences",
+        "To validate that integrated AI systems meet allocated safety requirements in realistic operational scenarios",
+        "To establish bidirectional traceability between test specifications, test cases, requirements, and test results"
+      ]
+    },
+    {
+      "chapter": "7",
+      "title": "Measures during operation",
+      "aspice_processes": [],
+      "objectives": [
+        "To maintain AI system safety throughout the operational lifetime",
+        "To monitor AI system behavior and performance degradation in real-time (on-board measures)",
+        "To collect and analyze field data for continuous safety assessment (off-board measures)",
+        "To detect and respond to anomalous behavior, input distribution shifts, and concept drift",
+        "To manage continuous learning systems within defined behavioral boundaries",
+        "To evaluate field incidents and take corrective actions when safety risks become unacceptable",
+        "To establish feedback loops between operational experience and development lifecycle phases",
+        "To ensure ongoing validity of safety assurance arguments throughout operation"
+      ]
+    },
+    {
+      "chapter": "8",
+      "title": "Data consideration",
+      "aspice_processes": [],
+      "objectives": [
+        "To establish comprehensive data quality management across the entire data lifecycle",
+        "To specify data requirements that ensure fitness for safety-critical ML applications",
+        "To implement systematic data collection methods that address representativeness and bias",
+        "To perform data preprocessing, cleaning, and augmentation with documented quality controls",
+        "To establish data annotation and labeling processes that ensure label accuracy and consistency",
+        "To measure and evaluate data quality using appropriate metrics aligned with ISO/IEC 5259 series",
+        "To ensure data provenance, lineage, and auditability throughout acquisition, processing, and usage",
+        "To manage data retirement including handling of deletion requests while maintaining compliance",
+        "To address privacy, security, and ethical considerations in data handling"
+      ]
+    },
+    {
+      "chapter": "9",
+      "title": "Confidence in the use of software tools and AI-based tools",
+      "aspice_processes": ["SUP.8"],
+      "objectives": [
+        "To ensure that software tools used in AI system development, verification, and deployment do not introduce safety-related errors",
+        "To classify tools based on their potential impact on work product quality and safety",
+        "To assess and establish appropriate confidence levels for tools using ISO 26262-8 tool qualification principles",
+        "To identify potential error modes introduced by data processing, training, and evaluation tools",
+        "To apply appropriate measures (qualification, validation, or increased confidence from use) to demonstrate tool reliability",
+        "To address specific risks when AI-based tools are used in the development process",
+        "To ensure tools support traceability, reproducibility, and auditability requirements",
+        "To prevent safety-related errors from AI development tools from propagating to the final system"
+      ]
+    }
+  ],
+  "cross_cutting_objectives": {
+    "description": "跨章节的通用目标，适用于所有技术活动",
+    "objectives": [
+      "To ensure all activities produce work products with sufficient quality and completeness for their intended use",
+      "To maintain traceability between requirements, design, implementation, and verification artifacts",
+      "To document rationales for key technical decisions and trade-offs",
+      "To enable independent assessment and audit of safety-related activities",
+      "To address AI-specific challenges including uncertainty, opacity, and data dependency",
+      "To integrate AI safety activities with existing functional safety (ISO 26262) and SOTIF (ISO 21448) processes"
+    ]
+  },
+  "alignment_notes": {
+    "iso_pas_8800": "Objectives structure aligned with ISO/PAS 8800:2024 Clauses 7-15, adapted for comprehensive ML safety coverage",
+    "iso_26262": "Management and verification objectives aligned with ISO 26262 Part 2 (Management) and Parts 4/6 (System/Software development)",
+    "iso_iec_5259": "Data consideration objectives aligned with ISO/IEC 5259-3:2024 data quality management requirements",
+    "aspice_4_0": "Technical chapters mapped to Automotive SPICE 4.0 MLE and SWE processes with corresponding process outcomes reflected in objectives",
+    "iso_iec_ts_22440": "AI-specific technical objectives incorporate ISO/IEC TS 22440-1:2025 three-stage analysis and failure mode considerations"
+  }
+}

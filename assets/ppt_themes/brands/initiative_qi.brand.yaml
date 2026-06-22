@@ -1,0 +1,20 @@
+# 纯品牌色调：先起公司蓝（迁移自原 build_ppt.py 硬编码设计系统）
+name: initiative_qi
+description: 先起公司 Initiative-QI 品牌蓝 #0921B7
+page_size: null              # null=跟随 style.page.default_size
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#0921B7"        # 主题色
+  primary_dark: "#071A93"   # 深主色（封面装饰/卡片）
+  primary_light: "#E8EAF7"  # 主色浅底
+  primary_mid: "#6B78D6"    # 中间调（箭头等）
+  ink: "#1A1A2E"            # 正文深色
+  gray: "#666670"           # 次要灰
+  line: "#D8D8E0"           # 分隔线
+  surface: "#FFFFFF"        # 卡片/页面底
+  on_primary: "#FFFFFF"     # 主色块上的文字
+  placeholder: "#EFF0F6"    # 占位色块底
+  placeholder_line: "#B9C0E6"
+logo: null

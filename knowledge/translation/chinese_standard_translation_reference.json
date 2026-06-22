@@ -1,0 +1,397 @@
+{
+  "reference_standard": "GB/T 34590 series (ISO 26262 Chinese version)",
+  "purpose": "中文标准句式、语法和术语参考库，用于将英文标准内容翻译为符合中国标准规范的中文表述",
+  "note": "本参考库基于ISO 26262中文版GB/T 34590系列和其他中文标准的典型表述模式整理，用于辅助ML安全标准中文内容生成",
+
+  "modal_verbs": {
+    "description": "情态动词的标准中文表达",
+    "mappings": [
+      {
+        "english": "shall",
+        "chinese": "应",
+        "usage": "强制性要求",
+        "example_en": "The organization shall establish a safety plan",
+        "example_cn": "组织应建立安全计划"
+      },
+      {
+        "english": "should",
+        "chinese": "宜",
+        "usage": "推荐性要求",
+        "example_en": "The organization should document the rationale",
+        "example_cn": "组织宜记录理由"
+      },
+      {
+        "english": "may",
+        "chinese": "可",
+        "usage": "允许性表述",
+        "example_en": "The organization may use alternative methods",
+        "example_cn": "组织可使用替代方法"
+      },
+      {
+        "english": "must",
+        "chinese": "必须",
+        "usage": "强制性要求（强于shall）",
+        "example_en": "Safety-critical data must be verified",
+        "example_cn": "安全关键数据必须经过验证"
+      }
+    ]
+  },
+
+  "sentence_patterns": {
+    "description": "标准文档中的典型句式模式",
+    "patterns": [
+      {
+        "pattern_name": "目标陈述",
+        "structure_cn": "为了{目的}",
+        "structure_en": "in order to {purpose}",
+        "examples": [
+          {
+            "en": "in order to ensure safety",
+            "cn": "为了确保安全"
+          },
+          {
+            "en": "in order to identify hazards",
+            "cn": "为了识别危害"
+          }
+        ]
+      },
+      {
+        "pattern_name": "要求陈述",
+        "structure_cn": "{主语}应{动词}{宾语}",
+        "structure_en": "{subject} shall {verb} {object}",
+        "examples": [
+          {
+            "en": "The organization shall establish processes",
+            "cn": "组织应建立过程"
+          },
+          {
+            "en": "The system shall meet requirements",
+            "cn": "系统应满足要求"
+          }
+        ]
+      },
+      {
+        "pattern_name": "条件陈述",
+        "structure_cn": "当{条件}时，{结果}",
+        "structure_en": "when {condition}, {result}",
+        "examples": [
+          {
+            "en": "When a hazard is identified, mitigation measures shall be defined",
+            "cn": "当识别出危害时，应定义缓解措施"
+          }
+        ]
+      },
+      {
+        "pattern_name": "列举陈述",
+        "structure_cn": "{前置}包括：a) {项1}；b) {项2}；c) {项3}",
+        "structure_en": "{intro} including: a) {item1}; b) {item2}; c) {item3}",
+        "examples": [
+          {
+            "en": "Safety activities including: a) hazard analysis; b) risk assessment; c) verification",
+            "cn": "安全活动包括：a) 危害分析；b) 风险评估；c) 验证"
+          }
+        ]
+      },
+      {
+        "pattern_name": "因果陈述",
+        "structure_cn": "以便{结果}",
+        "structure_en": "so that {result}",
+        "examples": [
+          {
+            "en": "Document shall be reviewed so that consistency is ensured",
+            "cn": "应评审文档以便确保一致性"
+          }
+        ]
+      }
+    ]
+  },
+
+  "terminology_patterns": {
+    "description": "标准术语的中文翻译规范",
+    "categories": [
+      {
+        "category": "安全术语",
+        "terms": [
+          {"en": "functional safety", "cn": "功能安全"},
+          {"en": "safety goal", "cn": "安全目标"},
+          {"en": "safety requirement", "cn": "安全需求"},
+          {"en": "safety plan", "cn": "安全计划"},
+          {"en": "safety case", "cn": "安全论证"},
+          {"en": "hazard", "cn": "危害"},
+          {"en": "risk", "cn": "风险"},
+          {"en": "mitigation", "cn": "缓解"},
+          {"en": "safety integrity level", "cn": "安全完整性等级"},
+          {"en": "ASIL", "cn": "ASIL", "note": "保持英文缩写"}
+        ]
+      },
+      {
+        "category": "管理术语",
+        "terms": [
+          {"en": "organization", "cn": "组织"},
+          {"en": "project", "cn": "项目"},
+          {"en": "process", "cn": "过程"},
+          {"en": "activity", "cn": "活动"},
+          {"en": "work product", "cn": "工作产物"},
+          {"en": "lifecycle", "cn": "生命周期"},
+          {"en": "phase", "cn": "阶段"},
+          {"en": "governance", "cn": "治理"}
+        ]
+      },
+      {
+        "category": "验证与确认",
+        "terms": [
+          {"en": "verification", "cn": "验证"},
+          {"en": "validation", "cn": "确认"},
+          {"en": "testing", "cn": "测试"},
+          {"en": "review", "cn": "评审"},
+          {"en": "audit", "cn": "审计"},
+          {"en": "assessment", "cn": "评估"},
+          {"en": "confirmation", "cn": "确认"},
+          {"en": "traceability", "cn": "可追溯性"}
+        ]
+      },
+      {
+        "category": "AI/ML特定术语",
+        "terms": [
+          {"en": "machine learning", "cn": "机器学习"},
+          {"en": "artificial intelligence", "cn": "人工智能"},
+          {"en": "neural network", "cn": "神经网络"},
+          {"en": "training dataset", "cn": "训练数据集"},
+          {"en": "validation dataset", "cn": "验证数据集"},
+          {"en": "test dataset", "cn": "测试数据集"},
+          {"en": "model", "cn": "模型"},
+          {"en": "architecture", "cn": "架构"},
+          {"en": "hyperparameter", "cn": "超参数"},
+          {"en": "overfitting", "cn": "过拟合"},
+          {"en": "underfitting", "cn": "欠拟合"},
+          {"en": "data quality", "cn": "数据质量"},
+          {"en": "data governance", "cn": "数据治理"},
+          {"en": "operational design domain", "cn": "运行设计域"},
+          {"en": "ODD", "cn": "ODD", "note": "保持英文缩写"},
+          {"en": "distribution shift", "cn": "分布偏移"},
+          {"en": "data drift", "cn": "数据漂移"},
+          {"en": "concept drift", "cn": "概念漂移"},
+          {"en": "uncertainty quantification", "cn": "不确定性量化"},
+          {"en": "robustness", "cn": "鲁棒性"},
+          {"en": "adversarial", "cn": "对抗性"},
+          {"en": "explainability", "cn": "可解释性"}
+        ]
+      },
+      {
+        "category": "数据相关术语",
+        "terms": [
+          {"en": "dataset", "cn": "数据集"},
+          {"en": "data collection", "cn": "数据采集"},
+          {"en": "data preprocessing", "cn": "数据预处理"},
+          {"en": "data augmentation", "cn": "数据增强"},
+          {"en": "labeling", "cn": "标注"},
+          {"en": "annotation", "cn": "标注"},
+          {"en": "ground truth", "cn": "真值"},
+          {"en": "data provenance", "cn": "数据溯源"},
+          {"en": "data lineage", "cn": "数据血缘"},
+          {"en": "representativeness", "cn": "代表性"},
+          {"en": "completeness", "cn": "完备性"},
+          {"en": "accuracy", "cn": "准确性"},
+          {"en": "bias", "cn": "偏差"}
+        ]
+      }
+    ]
+  },
+
+  "document_structure_terms": {
+    "description": "文档结构相关术语",
+    "terms": [
+      {"en": "Clause", "cn": "章"},
+      {"en": "Subclause", "cn": "条"},
+      {"en": "Objective", "cn": "目标"},
+      {"en": "Scope", "cn": "范围"},
+      {"en": "Terms and definitions", "cn": "术语和定义"},
+      {"en": "Requirements", "cn": "要求"},
+      {"en": "Guidelines", "cn": "指南"},
+      {"en": "Note", "cn": "注"},
+      {"en": "Example", "cn": "示例"},
+      {"en": "Annex", "cn": "附录"},
+      {"en": "Normative", "cn": "规范性"},
+      {"en": "Informative", "cn": "资料性"}
+    ]
+  },
+
+  "objectives_translation_patterns": {
+    "description": "目标(objectives)章节的翻译模式",
+    "patterns": [
+      {
+        "pattern": "动词不定式开头",
+        "en_structure": "to {verb} {object}",
+        "cn_structure": "{动词}{宾语}",
+        "examples": [
+          {
+            "en": "to establish safety processes",
+            "cn": "建立安全过程"
+          },
+          {
+            "en": "to identify hazards",
+            "cn": "识别危害"
+          },
+          {
+            "en": "to ensure data quality",
+            "cn": "确保数据质量"
+          }
+        ]
+      },
+      {
+        "pattern": "复合目标",
+        "en_structure": "to {verb1} {object1} and {verb2} {object2}",
+        "cn_structure": "{动词1}{宾语1}并{动词2}{宾语2}",
+        "examples": [
+          {
+            "en": "to develop and maintain documentation",
+            "cn": "开发并维护文档"
+          }
+        ]
+      },
+      {
+        "pattern": "目的+手段",
+        "en_structure": "to {purpose} by {means}",
+        "cn_structure": "通过{手段}实现{目的}",
+        "examples": [
+          {
+            "en": "to ensure safety by implementing measures",
+            "cn": "通过实施措施确保安全"
+          }
+        ]
+      }
+    ]
+  },
+
+  "requirements_translation_patterns": {
+    "description": "需求条款的翻译模式",
+    "patterns": [
+      {
+        "pattern": "shall要求",
+        "examples": [
+          {
+            "en": "The organization shall establish a safety management system",
+            "cn": "组织应建立安全管理体系"
+          },
+          {
+            "en": "Safety requirements shall be traceable to safety goals",
+            "cn": "安全需求应可追溯至安全目标"
+          },
+          {
+            "en": "Test datasets shall be independent from training datasets",
+            "cn": "测试数据集应独立于训练数据集"
+          }
+        ]
+      },
+      {
+        "pattern": "条件+要求",
+        "examples": [
+          {
+            "en": "When a hazard is identified, mitigation measures shall be defined",
+            "cn": "当识别出危害时，应定义缓解措施"
+          },
+          {
+            "en": "If data quality is insufficient, additional data collection shall be performed",
+            "cn": "如果数据质量不充分，应执行额外的数据采集"
+          }
+        ]
+      },
+      {
+        "pattern": "多项要求列举",
+        "examples": [
+          {
+            "en": "The safety plan shall include: a) safety goals; b) safety requirements; c) verification methods",
+            "cn": "安全计划应包括：a) 安全目标；b) 安全需求；c) 验证方法"
+          }
+        ]
+      }
+    ]
+  },
+
+  "common_phrases": {
+    "description": "标准文档中的常用短语",
+    "phrases": [
+      {"en": "in accordance with", "cn": "按照"},
+      {"en": "with respect to", "cn": "关于"},
+      {"en": "in order to", "cn": "为了"},
+      {"en": "so that", "cn": "以便"},
+      {"en": "as appropriate", "cn": "适当时"},
+      {"en": "where applicable", "cn": "适用时"},
+      {"en": "if necessary", "cn": "必要时"},
+      {"en": "as defined in", "cn": "如...所定义"},
+      {"en": "taking into account", "cn": "考虑"},
+      {"en": "based on", "cn": "基于"},
+      {"en": "in the context of", "cn": "在...的背景下"},
+      {"en": "with regard to", "cn": "关于"},
+      {"en": "for the purpose of", "cn": "为了"},
+      {"en": "in compliance with", "cn": "符合"},
+      {"en": "throughout the lifecycle", "cn": "在整个生命周期中"},
+      {"en": "at each phase", "cn": "在各阶段"},
+      {"en": "prior to", "cn": "在...之前"},
+      {"en": "subsequent to", "cn": "在...之后"}
+    ]
+  },
+
+  "style_guidelines": {
+    "description": "中文标准文档的风格指南",
+    "rules": [
+      {
+        "rule": "使用第三人称",
+        "explanation": "标准文档使用第三人称而非第一/第二人称",
+        "example": "组织应... （而非：我们应...）"
+      },
+      {
+        "rule": "使用被动语态（适度）",
+        "explanation": "中文标准适度使用被动语态，但不如英文频繁",
+        "example": "应执行验证（而非：验证应被执行）"
+      },
+      {
+        "rule": "简洁明确",
+        "explanation": "避免冗余表述，直接陈述要求",
+        "example": "应建立过程（而非：应当建立起相关的过程）"
+      },
+      {
+        "rule": "标点符号",
+        "explanation": "列举使用中文标点：a) 项1；b) 项2；c) 项3",
+        "example": "活动包括：a) 分析；b) 设计；c) 验证"
+      },
+      {
+        "rule": "数字和单位",
+        "explanation": "数字使用阿拉伯数字，单位保持英文或使用标准中文",
+        "example": "10个样本，95%置信度"
+      }
+    ]
+  },
+
+  "translation_best_practices": {
+    "description": "翻译最佳实践",
+    "practices": [
+      {
+        "practice": "术语一致性",
+        "description": "同一术语在文档中保持译法一致",
+        "example": "verification统一译为'验证'，不混用'核实'等"
+      },
+      {
+        "practice": "上下文适配",
+        "description": "根据上下文选择最恰当的表述",
+        "example": "shall根据语境可译为'应'或'必须'"
+      },
+      {
+        "practice": "保留技术术语",
+        "description": "专业技术术语可保留英文或给出中英对照",
+        "example": "ASIL(汽车安全完整性等级)、ODD(运行设计域)"
+      },
+      {
+        "practice": "参考权威译法",
+        "description": "优先参考GB/T标准的官方译法",
+        "example": "functional safety → 功能安全（GB/T 34590)"
+      }
+    ]
+  },
+
+  "usage_notes": {
+    "for_ml_standard": "本参考库专门用于ML安全标准的中文生成，需要结合ML/AI领域特定术语",
+    "adaptation": "实际使用时应根据具体上下文调整，保持表述的专业性和准确性",
+    "quality_control": "翻译后需进行一致性检查，确保术语统一、句式规范"
+  }
+}

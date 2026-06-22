@@ -1,0 +1,401 @@
+{
+  "title": "EU AI Act 合规追溯矩阵",
+  "description": "三层追溯：EU AI Act 法律要求（做什么）↔ 技术标准实现（怎么做）↔ ML安全框架章节，并标注覆盖状态与合规证据。状态：covered 已覆盖 / partial 部分覆盖 / gap 缺口（法律有要求但现有技术标准未覆盖）。",
+  "date": "2026-06-07",
+  "legend": {
+    "covered": "现有技术标准充分支撑该法律要求",
+    "partial": "部分支撑，需补充措施或标准",
+    "gap": "现有技术标准未覆盖，属合规缺口（多为伦理/权利/行政或大模型新领域）"
+  },
+  "summary": {
+    "gap": 11,
+    "partial": 13,
+    "covered": 8
+  },
+  "rows": [
+    {
+      "eu_clause": "Art.5",
+      "eu_clause_count": 15,
+      "legal_requirement_cn": "禁止的AI行为（潜意识操纵、脆弱性利用、社会评分、实时远程生物识别等）",
+      "technical_standards": [
+        "（无直接技术标准对应——属法律红线）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "禁止行为合规核查清单、用例排查记录",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.6",
+      "eu_clause_count": 8,
+      "legal_requirement_cn": "高风险AI系统分类规则（安全部件 / Annex III 用例）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.6（AI安全相关性判定）",
+        "ISO 26262-3 危害分析与风险评估"
+      ],
+      "framework_chapter": "Ch1/Ch3",
+      "compliance_evidence_cn": "高风险分类判定记录、危害分析报告",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.7",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "Annex III 高风险清单的修订机制",
+      "technical_standards": [
+        "（监管程序，无技术标准对应）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "—",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.8",
+      "eu_clause_count": 2,
+      "legal_requirement_cn": "高风险AI系统应满足第2节全部要求（符合性）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.5（符合性要求）",
+        "ISO 26262-2 Cl.4"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "符合性声明、需求覆盖矩阵",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.9",
+      "eu_clause_count": 10,
+      "legal_requirement_cn": "全生命周期迭代风险管理系统（识别/评估/缓解/残余风险可接受）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.7 AI安全管理",
+        "ISO 26262-2 安全管理",
+        "ISO 26262-3 HARA",
+        "ISO/IEC TS 22440-1 Cl.8/9 失效模式与缓解"
+      ],
+      "framework_chapter": "Ch1/Ch2",
+      "compliance_evidence_cn": "风险管理计划、HARA、残余风险评估报告、保证论证",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.10",
+      "eu_clause_count": 6,
+      "legal_requirement_cn": "数据与数据治理（训练/验证/测试集质量、偏差检测、代表性/完备性）",
+      "technical_standards": [
+        "ISO/IEC 5259-3 数据质量管理",
+        "ISO/IEC 5259-2 数据质量度量",
+        "ISO/IEC 5259-4 数据过程框架",
+        "ISO/PAS 8800 Cl.11 数据相关考量",
+        "ASPICE SUP.11 ML数据管理"
+      ],
+      "framework_chapter": "Ch8",
+      "compliance_evidence_cn": "数据质量报告、偏差分析、数据治理记录、数据集安全分析",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.11",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "技术文档（上市前编制并保持更新，详见 Annex IV）",
+      "technical_standards": [
+        "ISO/PAS 8800 工作产物要求",
+        "ASPICE 信息项(Information Items)",
+        "ISO 26262-2 文档管理"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "技术文档包、工作产物清单",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.12",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "记录保存（自动日志记录能力）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.14 运行期措施",
+        "ASPICE SUP.8 配置管理"
+      ],
+      "framework_chapter": "Ch7",
+      "compliance_evidence_cn": "日志记录设计规格、可追溯记录",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.13",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "透明度与向部署者提供信息（使用说明）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.8 保证论证",
+        "ISO/IEC 22989 透明度概念"
+      ],
+      "framework_chapter": "Ch2/Ch3",
+      "compliance_evidence_cn": "使用说明书、系统能力与局限声明",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.14",
+      "eu_clause_count": 5,
+      "legal_requirement_cn": "人类监督（设计阶段嵌入有效人类监督措施）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.10 架构与开发措施",
+        "ISO 26262-6 Cl.7 软件架构设计"
+      ],
+      "framework_chapter": "Ch4",
+      "compliance_evidence_cn": "架构设计文档、人类监督机制规格",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.15",
+      "eu_clause_count": 5,
+      "legal_requirement_cn": "准确性、鲁棒性与网络安全（性能指标声明、对抗防护）",
+      "technical_standards": [
+        "ISO/IEC TS 22440-1 Cl.8 失效模式",
+        "ISO/PAS 8800 Cl.12 V&V",
+        "ISO 26262-6 Cl.9/10 验证",
+        "ISO/IEC 5259-2 度量"
+      ],
+      "framework_chapter": "Ch5/Ch6",
+      "compliance_evidence_cn": "性能指标声明、鲁棒性/对抗测试报告、网络安全评估",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.16",
+      "eu_clause_count": 12,
+      "legal_requirement_cn": "提供者义务（QMS、技术文档、合格评定、CE标志、纠正措施等）",
+      "technical_standards": [
+        "ASPICE SUP.1 质量保证",
+        "ISO 26262-2 安全管理",
+        "ISO/PAS 8800 Cl.7"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "QMS文档、合格评定记录、CE符合性声明",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.17",
+      "eu_clause_count": 4,
+      "legal_requirement_cn": "质量管理体系（QMS）",
+      "technical_standards": [
+        "ASPICE（过程能力）",
+        "ISO 26262-2 Cl.5 整体安全管理"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "QMS手册、过程定义、合规策略",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.18",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "文档保存（合格评定后10年）",
+      "technical_standards": [
+        "ASPICE SUP.8 配置管理"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "文档归档记录",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.19",
+      "eu_clause_count": 2,
+      "legal_requirement_cn": "自动生成日志的保存",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.14",
+        "ASPICE SUP.8"
+      ],
+      "framework_chapter": "Ch7",
+      "compliance_evidence_cn": "日志保存策略",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.20",
+      "eu_clause_count": 2,
+      "legal_requirement_cn": "纠正措施与信息义务",
+      "technical_standards": [
+        "ASPICE SUP.9 问题解决",
+        "ASPICE SUP.10 变更管理",
+        "ISO/PAS 8800 Cl.14"
+      ],
+      "framework_chapter": "Ch7",
+      "compliance_evidence_cn": "纠正措施记录、召回流程",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.21",
+      "eu_clause_count": 1,
+      "legal_requirement_cn": "与主管机关合作",
+      "technical_standards": [
+        "（行政义务，无技术标准对应）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "信息提供记录",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.22",
+      "eu_clause_count": 4,
+      "legal_requirement_cn": "提供者授权代表",
+      "technical_standards": [
+        "（行政/法律义务）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "授权委托书",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.23",
+      "eu_clause_count": 7,
+      "legal_requirement_cn": "进口商义务",
+      "technical_standards": [
+        "（供应链合规，部分对应 ASPICE ACQ）"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "进口合规核查记录",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.24",
+      "eu_clause_count": 6,
+      "legal_requirement_cn": "分销商义务",
+      "technical_standards": [
+        "（供应链合规）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "分销合规核查",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.25",
+      "eu_clause_count": 5,
+      "legal_requirement_cn": "AI价值链责任",
+      "technical_standards": [
+        "ASPICE ACQ.4 供应商监督",
+        "ISO 26262-2 DIA(开发接口协议)"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "价值链协议、接口责任划分",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.26",
+      "eu_clause_count": 11,
+      "legal_requirement_cn": "部署者义务（按说明使用、人类监督、输入数据、监测）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.14 运行期",
+        "ISO/IEC 22989 生命周期"
+      ],
+      "framework_chapter": "Ch7",
+      "compliance_evidence_cn": "部署使用记录、监测记录",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.27",
+      "eu_clause_count": 5,
+      "legal_requirement_cn": "基本权利影响评估（FRIA）",
+      "technical_standards": [
+        "（无直接技术标准对应——AI伦理/权利领域）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "FRIA报告",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.51",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "GPAI模型系统性风险分类（算力阈值）",
+      "technical_standards": [
+        "ISO/IEC TS 22440-1 Cl.6 分类方案（部分相关）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "GPAI能力评估、算力记录",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.52",
+      "eu_clause_count": 6,
+      "legal_requirement_cn": "GPAI系统性风险分类程序",
+      "technical_standards": [
+        "（监管程序）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "通知记录",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.53",
+      "eu_clause_count": 7,
+      "legal_requirement_cn": "GPAI模型提供者义务（技术文档、版权、训练内容摘要）",
+      "technical_standards": [
+        "ISO/PAS 8800（部分，未覆盖大模型）",
+        "ISO/IEC 22989 AI概念"
+      ],
+      "framework_chapter": "Ch9",
+      "compliance_evidence_cn": "GPAI技术文档、版权合规策略",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.54",
+      "eu_clause_count": 6,
+      "legal_requirement_cn": "GPAI提供者授权代表",
+      "technical_standards": [
+        "（法律义务）"
+      ],
+      "framework_chapter": "—",
+      "compliance_evidence_cn": "授权委托书",
+      "coverage_status": "gap"
+    },
+    {
+      "eu_clause": "Art.55",
+      "eu_clause_count": 3,
+      "legal_requirement_cn": "系统性风险GPAI额外义务（模型评估、对抗测试、事件报告、网络安全）",
+      "technical_standards": [
+        "ISO/IEC TS 22440-1 Cl.10 验证确认与监控（部分）",
+        "ISO/PAS 8800 Cl.12 V&V（部分）"
+      ],
+      "framework_chapter": "Ch6",
+      "compliance_evidence_cn": "模型评估报告、对抗测试、事件报告流程",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "Art.72",
+      "eu_clause_count": 4,
+      "legal_requirement_cn": "提供者上市后监测与监测计划",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.14 运行期措施",
+        "ISO/IEC TS 22440-1 Cl.10 监控",
+        "ISO/IEC 5259-3 数据维护"
+      ],
+      "framework_chapter": "Ch7",
+      "compliance_evidence_cn": "上市后监测计划、现场数据分析报告",
+      "coverage_status": "covered"
+    },
+    {
+      "eu_clause": "Art.73",
+      "eu_clause_count": 11,
+      "legal_requirement_cn": "严重事件报告",
+      "technical_standards": [
+        "ASPICE SUP.9 问题解决",
+        "ISO 26262-7 运行期（生产运行）"
+      ],
+      "framework_chapter": "Ch7",
+      "compliance_evidence_cn": "严重事件报告流程与记录",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "AnnexIII",
+      "eu_clause_count": 8,
+      "legal_requirement_cn": "高风险AI用例清单（8大领域）",
+      "technical_standards": [
+        "ISO/PAS 8800 Cl.6 安全相关性判定"
+      ],
+      "framework_chapter": "Ch1/Ch3",
+      "compliance_evidence_cn": "高风险用例适用性判定",
+      "coverage_status": "partial"
+    },
+    {
+      "eu_clause": "AnnexIV",
+      "eu_clause_count": 9,
+      "legal_requirement_cn": "技术文档内容清单",
+      "technical_standards": [
+        "ISO/PAS 8800 工作产物",
+        "ASPICE 信息项",
+        "ISO 26262-2 文档"
+      ],
+      "framework_chapter": "Ch1",
+      "compliance_evidence_cn": "技术文档包(按Annex IV 9项)",
+      "coverage_status": "covered"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Deck",
+  "description": "PPT 内容大纲（与风格/品牌解耦的纯内容真源）。由 agent 从输入文件转换得到，renderer 据此渲染为 pptx。",
+  "type": "object",
+  "required": ["title", "slides"],
+  "properties": {
+    "title": {"type": "string", "description": "整套 PPT 标题"},
+    "subtitle": {"type": "string", "description": "副标题（可选）"},
+    "style_hint": {"type": "string", "description": "建议使用的风格名（可被请求覆盖）"},
+    "brand_hint": {"type": "string", "description": "建议使用的品牌名（可被请求覆盖）"},
+    "page_hint": {"type": "string", "enum": ["16:9", "a4", "a4_portrait"], "description": "建议页面尺寸"},
+    "meta": {
+      "type": "object",
+      "description": "可追溯信息",
+      "properties": {
+        "doc_id": {"type": "string"},
+        "source": {"type": "string", "description": "输入文件路径"},
+        "author": {"type": "string"}
+      }
+    },
+    "footer": {
+      "type": "object",
+      "properties": {
+        "left": {"type": "string"},
+        "right": {"type": "string"}
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/definitions/slide"}
+    }
+  },
+  "definitions": {
+    "slide": {
+      "type": "object",
+      "required": ["layout"],
+      "properties": {
+        "layout": {
+          "type": "string",
+          "enum": ["cover", "toc", "section", "bullet_list", "kpi_cards", "two_column", "process", "table", "closing", "timeline", "image"]
+        },
+        "title": {"type": "string"},
+        "subtitle": {"type": "string"},
+        "kicker": {"type": "string", "description": "标题上方的小标签（英文/分类）"},
+        "no": {"type": "string", "description": "section 用；章节序号，启用 style.effects.ghost_number 时作为超大幽灵水印"},
+        "index": {"type": "string", "description": "section 用；no 的别名"},
+        "items": {
+          "type": "array",
+          "description": "toc 用；目录条目，字符串或 {text}",
+          "items": {
+            "oneOf": [
+              {"type": "string"},
+              {"type": "object", "required": ["text"], "properties": {"text": {"type": "string"}}}
+            ]
+          }
+        },
+        "bullets": {
+          "type": "array",
+          "description": "bullet_list 用；元素为字符串或 {text, level}",
+          "items": {
+            "oneOf": [
+              {"type": "string"},
+              {"type": "object", "required": ["text"], "properties": {"text": {"type": "string"}, "level": {"type": "integer"}}}
+            ]
+          }
+        },
+        "cards": {
+          "type": "array",
+          "description": "kpi_cards 用",
+          "items": {
+            "type": "object",
+            "required": ["num"],
+            "properties": {
+              "num": {"type": "string"},
+              "label": {"type": "string"},
+              "sub": {"type": "string"},
+              "icon": {"type": "string", "description": "卡片顶部图标名（见 assets/ppt_themes/icons/，如 shield/check/database/chart/gear/target/clock/users/lock/flag 等）；需 style.effects.icons=true"}
+            }
+          }
+        },
+        "left": {"$ref": "#/definitions/column"},
+        "right": {"$ref": "#/definitions/column"},
+        "steps": {
+          "type": "array",
+          "description": "process 用",
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "no": {"type": "string"},
+              "name": {"type": "string"},
+              "desc": {"type": "string"},
+              "icon": {"type": "string", "description": "步骤图标名（替代序号圆里的数字）；见 assets/ppt_themes/icons/"}
+            }
+          }
+        },
+        "columns": {"type": "array", "items": {"type": "string"}, "description": "table 表头"},
+        "rows": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}, "description": "table 行"},
+        "nodes": {
+          "type": "array",
+          "description": "timeline 用；时间轴节点（最多 7 个）",
+          "items": {
+            "type": "object",
+            "required": ["date"],
+            "properties": {
+              "date": {"type": "string", "description": "节点时间/里程碑标签"},
+              "name": {"type": "string", "description": "节点名称"},
+              "desc": {"type": "string", "description": "节点说明"}
+            }
+          }
+        },
+        "image": {"type": "string", "description": "image 用；图片文件路径（绝对或相对工作区）"},
+        "caption": {"type": "string", "description": "image 用；图注"},
+        "placeholder": {"type": "string", "description": "image 用；缺图时占位提示文字"},
+        "contacts": {
+          "type": "array",
+          "description": "closing 用",
+          "items": {
+            "type": "object",
+            "properties": {"label": {"type": "string"}, "value": {"type": "string"}}
+          }
+        },
+        "note": {"type": "string", "description": "底部一句话强调（band）"}
+      }
+    },
+    "column": {
+      "type": "object",
+      "properties": {
+        "heading": {"type": "string"},
+        "bullets": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

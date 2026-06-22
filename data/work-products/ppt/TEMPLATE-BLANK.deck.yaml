@@ -1,0 +1,113 @@
+# 空白模板示例 Deck —— 演示完整结构：封面 / 目录 / 内容页 / 封底。
+# 用法：复制本文件，把「占位」文字替换为你的内容；--style/--brand 随意切换。
+# schema 见 assets/ppt_themes/schemas/deck.schema.json
+title: 演示文稿标题（占位）
+subtitle: 副标题占位 · 用于说明主题与场景
+style_hint: business_elegant
+brand_hint: neutral_gray
+page_hint: "16:9"
+meta:
+  doc_id: TEMPLATE-BLANK
+  author: agent
+footer:
+  left: 演示文稿标题（占位）
+  right: 模板
+
+slides:
+  # ---------- 封面 ----------
+  - layout: cover
+    kicker: SUBTITLE / KICKER
+    title: 演示文稿标题（占位）
+    subtitle: 副标题占位 · 汇报人 / 日期
+
+  # ---------- 目录 ----------
+  - layout: toc
+    kicker: CONTENTS
+    title: 目录
+    items:
+      - 第一章 · 概述（占位）
+      - 第二章 · 现状与数据（占位）
+      - 第三章 · 方案与流程（占位）
+      - 第四章 · 汇总与计划（占位）
+
+  # ---------- 第一章：分节页 + 要点页 ----------
+  - layout: section
+    kicker: CHAPTER 01
+    title: 第一章 · 概述（占位）
+
+  - layout: bullet_list
+    kicker: OVERVIEW
+    title: 要点列表（占位）
+    bullets:
+      - 要点一占位：用一句话概括核心信息
+      - 要点二占位：支撑论据或关键事实
+      - 要点三占位：可补充数据、范围或边界
+      - 要点四占位：每页建议不超过 6 条
+
+  # ---------- 第二章：分节页 + KPI + 两栏 ----------
+  - layout: section
+    kicker: CHAPTER 02
+    title: 第二章 · 现状与数据（占位）
+
+  - layout: kpi_cards
+    kicker: KEY METRICS
+    title: 关键指标（占位）
+    cards:
+      - {num: "00", label: 指标一（占位）}
+      - {num: "00", label: 指标二（占位）}
+      - {num: "00", label: 指标三（占位）}
+      - {num: "00", label: 指标四（占位）}
+
+  - layout: two_column
+    kicker: COMPARISON
+    title: 两栏对比（占位）
+    left:
+      heading: 左栏标题（占位）
+      bullets:
+        - 左栏要点一占位
+        - 左栏要点二占位
+        - 左栏要点三占位
+    right:
+      heading: 右栏标题（占位）
+      bullets:
+        - 右栏要点一占位
+        - 右栏要点二占位
+        - 右栏要点三占位
+
+  # ---------- 第三章：分节页 + 流程 ----------
+  - layout: section
+    kicker: CHAPTER 03
+    title: 第三章 · 方案与流程（占位）
+
+  - layout: process
+    kicker: PROCESS
+    title: 步骤流程（占位）
+    steps:
+      - {no: "01", name: 步骤一（占位）, desc: 简述该步骤}
+      - {no: "02", name: 步骤二（占位）, desc: 简述该步骤}
+      - {no: "03", name: 步骤三（占位）, desc: 简述该步骤}
+      - {no: "04", name: 步骤四（占位）, desc: 简述该步骤}
+
+  # ---------- 第四章：分节页 + 表格 ----------
+  - layout: section
+    kicker: CHAPTER 04
+    title: 第四章 · 汇总与计划（占位）
+
+  - layout: table
+    kicker: SUMMARY
+    title: 汇总表（占位）
+    columns: [项目（占位）, 说明（占位）, 备注（占位）]
+    rows:
+      - ["行一占位", "说明占位", "备注占位"]
+      - ["行二占位", "说明占位", "备注占位"]
+      - ["行三占位", "说明占位", "备注占位"]
+      - ["行四占位", "说明占位", "备注占位"]
+
+  # ---------- 封底 ----------
+  - layout: closing
+    title: 谢谢
+    subtitle: 结束语占位 · 期待交流与反馈
+    contacts:
+      - {label: 联系人, value: 姓名占位}
+      - {label: 邮箱, value: email@占位.com}
+      - {label: 备注, value: 其他信息占位}

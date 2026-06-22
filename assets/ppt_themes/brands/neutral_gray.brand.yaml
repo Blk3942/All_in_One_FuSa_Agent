@@ -1,0 +1,20 @@
+# 纯品牌色调：中性石墨灰（克制、通用）
+name: neutral_gray
+description: 中性石墨灰，正式、低饱和，通用场景
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#33384A"
+  primary_dark: "#23283A"
+  primary_light: "#ECEEF2"
+  primary_mid: "#7A8194"
+  ink: "#1C1F29"
+  gray: "#6B7280"
+  line: "#DADDE4"
+  surface: "#FFFFFF"
+  on_primary: "#FFFFFF"
+  placeholder: "#F0F1F4"
+  placeholder_line: "#C2C7D2"
+logo: null

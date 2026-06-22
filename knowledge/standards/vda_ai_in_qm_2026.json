@@ -1,0 +1,1154 @@
+{
+  "standard": "VDA AI in QM",
+  "edition": "1st edition, March 2026",
+  "title": "Quality Management in the Automotive Industry — Artificial Intelligence in Quality Management (VDA Yellow Volume)",
+  "note": "VDA 黄皮书《质量管理中的人工智能》（2026年3月第1版，VDA QMC）。提取范围 P0-P2：P0 第2章 AI 与 QM 术语（2.3 基础术语 + 2.4 QM 专属术语 + 2.5 监管术语），P1 第5.2.2 节 AI 系统审批的评估要求清单（11个过程阶段共37条，标注适用风险等级 AIQM-1/2/3 与典型工作产物），P2 第5.1 节项目风险分级方法（7个风险组 × AIQM-1/2/3）。本卷为非约束性技术指南，不替代法律评估与监管分类；条款为内部检索用改写，权威文本以 VDA 原版德文为准。",
+  "source_pdf": "VDA-AI-in-QM_Yellow-Volume.pdf (1st edition, March 2026)",
+  "requirements": [
+    {
+      "id": "VDA AI in QM:2026#5.2.2-1.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 1: Application area"],
+        "clause_id": "5.2.2-1.1"
+      },
+      "text": "[Phase 1 Application area | Q1.1 | Applies to AIQM-1/2/3] Have you defined an application area and a realistic goal for the AI application? The application area and use of the AI application are defined and aligned with the (company/IT) strategy. Measurable goals and use cases are defined mathematically, via example data, or semantically/verbally (e.g. scenario catalogue, deliberately limited operational scope). Scalability is defined where possible (lines, plants, IT systems); robustness and IT-security requirements are described if necessary; ROI/benchmarking analysis and cost-allocation models (licenses, tokens) are prepared where required by internal specifications; end-of-life/archiving requirements are integrated into the application area. Generative AI: clear content-generation specifications and use-case restrictions are required, including which high-risk content (e.g. violence, hate) must be filtered. Typical work products: project description, contracting, specification, objective achievement sheet.",
+      "text_cn": "[阶段1 应用领域 | 问题1.1 | 适用 AIQM-1/2/3] 是否已定义 AI 应用的应用领域与现实可行的目标？应用领域与用途已定义并与（公司/IT）战略对齐。已通过数学方式、示例数据或语义/口头方式（如场景目录、刻意限定的运行范围）定义可度量目标与用例。在可能情况下定义可扩展性（产线、工厂、IT 系统）；必要时描述鲁棒性与 IT 安全要求；当内部规范要求时编制 ROI/对标分析与成本分摊模型（许可、token）；将停用/归档要求纳入应用领域。生成式 AI：需明确内容生成规范与用例限制，包括须过滤的高风险内容（如暴力、仇恨）。典型工作产物：项目说明、立项、规范、目标达成表。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application area"},
+      "references": [],
+      "terms_used": ["robustness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-1.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 1: Application area"],
+        "clause_id": "5.2.2-1.2"
+      },
+      "text": "[Phase 1 Application area | Q1.2 | Applies to AIQM-2/3] Have special requirements for the explainability of the expected AI behavior been defined? The desired/expected AI behavior (explainability) is described, documented and traceable; the input-output relationship can be described at a level of detail appropriate to the task. System limits and foreseeable misuse are taken into account. The influence of AI outputs on other processes or decisions is considered. Any necessary verification of AI outputs is planned (e.g. human-in-the-loop). Note: under EU AI Act Art. 50, transparency is required regarding explainability and traceability. Generative AI: explainability is challenging but essential for understanding outputs and building trust. Typical work products: project description, contracting, specification, objective achievement sheet.",
+      "text_cn": "[阶段1 应用领域 | 问题1.2 | 适用 AIQM-2/3] 是否已为预期 AI 行为的可解释性定义专门要求？已描述、记录并可追溯期望/预期的 AI 行为（可解释性）；可按任务所需的详细程度描述输入与输出之间的关系。已考虑系统边界与可预见的误用。已考虑 AI 输出对其他流程或决策的影响。已规划对 AI 输出的必要验证（如人在环 human-in-the-loop）。注：依据 EU AI Act 第50条，对可解释性与可追溯性有透明性要求。生成式 AI：可解释性有挑战，但对理解输出与建立信任至关重要。典型工作产物：项目说明、立项、规范、目标达成表。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application area"},
+      "references": ["EU AI Act Art.50"],
+      "terms_used": ["explainability"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-1.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 1: Application area"],
+        "clause_id": "5.2.2-1.3"
+      },
+      "text": "[Phase 1 Application area | Q1.3 | Applies to AIQM-1/2/3] Have all relevant roles been defined and the necessary competences ensured for a smooth project start? A project manager/principal owner and relevant experts for software, AI, systems and domains are involved with sufficient capacity. Required competences are ensured (including AI literacy per the EU AI Act). Additional roles may be required: open source officer, legal department, cyber security department, data protection officer, product compliance. Typical work products: project description, contracting, organization chart, training matrices.",
+      "text_cn": "[阶段1 应用领域 | 问题1.3 | 适用 AIQM-1/2/3] 是否已定义所有相关角色并确保必要能力以顺利启动项目？项目经理/主责人及软件、AI、系统与领域专家以充足产能参与。已确保所需能力（含依据 EU AI Act 的 AI 素养 AI literacy）。可能需要的附加角色：开源负责人、法务、网络安全、数据保护官、产品合规。典型工作产物：项目说明、立项、组织架构图、培训矩阵。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application area"},
+      "references": ["EU AI Act"],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-1.4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 1: Application area"],
+        "clause_id": "5.2.2-1.4"
+      },
+      "text": "[Phase 1 Application area | Q1.4 | Applies to AIQM-1/2/3] Has the use of the AI system been coordinated with the customer? The use of the AI system is clarified and agreed with the customer/stakeholder at an early stage if required. Monitoring during the period of use and, if necessary, the updating concept are coordinated with the customer/stakeholder. EU AI Act Art. 50: there is a transparency obligation for all AI systems intended for direct interaction with persons; for high-risk AI systems transparency is required in all cases. Typical work products: project description, contracting, contract, specification.",
+      "text_cn": "[阶段1 应用领域 | 问题1.4 | 适用 AIQM-1/2/3] AI 系统的使用是否已与客户协调？如有需要，早期即与客户/相关方澄清并就 AI 系统使用达成一致。使用期内的监测，以及必要时的更新方案，已与客户/相关方协调。EU AI Act 第50条：所有面向人员直接交互的 AI 系统负有透明性义务；高风险 AI 系统在任何情况下都需透明。典型工作产物：项目说明、立项、合同、规范。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application area"},
+      "references": ["EU AI Act Art.50"],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-1.5",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 1: Application area"],
+        "clause_id": "5.2.2-1.5"
+      },
+      "text": "[Phase 1 Application area | Q1.5 | Applies to AIQM-1/2/3] Are relevant regulatory requirements, internal/external standards and contractual agreements known and adhered to? Data and algorithms must be owned by, licensed to, or freely usable for commercial use by the company. Liability for the AI's behavior must be clarified in contracts (e.g. with suppliers); additional requirements such as safety standards and product liability must be clarified. At minimum check: EU AI Act and other target-market regulations; export control; GDPR/regional data protection (erasure concepts and rights, retention policies); data law (e.g. EU Data Act, Chinese Data Security Law); software and dataset licensing; open source software management; patent search (no patents infringed); legal usability of existing/incoming data (copyrights, GDPR). Where applicable, ethical principles and fairness criteria are taken into account. Typical work products: project description, contracting, contract, specification.",
+      "text_cn": "[阶段1 应用领域 | 问题1.5 | 适用 AIQM-1/2/3] 相关法规要求、内外部标准与合同约定是否已知并被遵守？数据与算法须为公司所有、获许可或可自由商用。须在合同中澄清 AI 行为的责任（如与供应商）；须澄清安全标准、产品责任等附加要求。至少需核查：EU AI Act 及目标市场其他法规；出口管制；GDPR/区域数据保护（删除机制与权利、留存策略）；数据法（如欧盟数据法、中国数据安全法）；软件与数据集许可；开源软件管理；专利检索（不侵犯专利）；现有/新增数据的合法可用性（版权、GDPR）。适用时考虑伦理原则与公平性准则。典型工作产物：项目说明、立项、合同、规范。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application area"},
+      "references": ["EU AI Act"],
+      "terms_used": ["fairness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-2.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 2: Understanding of data"],
+        "clause_id": "5.2.2-2.1"
+      },
+      "text": "[Phase 2 Understanding of data | Q2.1 | Applies to AIQM-1/2/3] Has it been determined which data is required to develop the AI system for the desired business purpose? The data required for training, testing, validation and operation is determined, with particular attention to: type, scope and variations (e.g. timeliness); data formats; expected data transfer rates; data schemas; attribution/indexing; metadata; origin of data (sources technically accessible and documented; license conditions and rights of use documented for third-party sources); raw data stored unchanged and versioned in unalterable storage for complete traceability; archiving requirements; data compression vs. loss of data. Typical work products: specification, overview of data formats and contents.",
+      "text_cn": "[阶段2 数据理解 | 问题2.1 | 适用 AIQM-1/2/3] 是否已确定为实现期望业务目的开发 AI 系统所需的数据？已确定训练、测试、验证与运行所需数据，并特别关注：数据类型、规模与变体（如时效性）；数据格式；预期数据传输速率；数据模式 schema；归属/索引；元数据；数据来源（来源在技术上可访问并有记录；第三方来源的许可条件与使用权有记录）；原始数据以不可更改存储原样保存并版本化以保证完整可追溯；归档要求；数据压缩与数据损失权衡。典型工作产物：规范、数据格式与内容概览。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "understanding of data"},
+      "references": [],
+      "terms_used": ["ground truth", "data quality"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-3.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 3: Data collection"],
+        "clause_id": "5.2.2-3.1"
+      },
+      "text": "[Phase 3 Data collection | Q3.1 | Applies to AIQM-2/3] Is the collection of data sufficiently documented so that it can be reproduced? The methodology and system for collecting data are fully described and traceably documented. Procedures for collecting and annotating data are specified. The reproducibility of data collection is guaranteed. Typical work products: specification, work instruction, overview of data formats/sources/contents.",
+      "text_cn": "[阶段3 数据采集 | 问题3.1 | 适用 AIQM-2/3] 数据采集是否充分记录以可复现？采集数据的方法与系统已完整描述并可追溯记录。已规定数据采集与标注的程序。已保证数据采集的可复现性。典型工作产物：规范、作业指导书、数据格式/来源/内容概览。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data collection"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-3.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 3: Data collection"],
+        "clause_id": "5.2.2-3.2"
+      },
+      "text": "[Phase 3 Data collection | Q3.2 | Applies to AIQM-1/2/3] Does the data meet the requirements of the task? The collected data is suitable for fulfilling the AI system's defined purpose, in particular for training, testing/verification and performance validation. If additional data is required, synthetic data generation is possible under conditions: simulate data (e.g. defective parts) using available data and domain expertise (e.g. physical models), with domain experts documenting reasons for using synthetic data and differences from real data (see VDA 5.3 ch.6); synthetic data must not be generated by the AI system that is to be trained or tested (risk of bias); synthetic data must be checked before use. Typical work products: overview of data formats/sources/contents, risk assessment, result of data examination.",
+      "text_cn": "[阶段3 数据采集 | 问题3.2 | 适用 AIQM-1/2/3] 数据是否满足任务要求？所采集数据适合实现 AI 系统既定目的，尤其用于训练、测试/验证与性能验证。若需补充数据，可在条件下生成合成数据：用现有数据与领域专长（如物理模型）模拟数据（如缺陷件），由领域专家记录使用合成数据的理由及与真实数据的差异（参见 VDA 5.3 第6章）；合成数据不得由待训练或待测试的 AI 系统生成（偏差风险）；合成数据使用前须检查。典型工作产物：数据格式/来源/内容概览、风险评估、数据检查结果。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data collection"},
+      "references": [],
+      "terms_used": ["bias"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-3.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 3: Data collection"],
+        "clause_id": "5.2.2-3.3"
+      },
+      "text": "[Phase 3 Data collection | Q3.3 | Applies to AIQM-3] Has data versioning been ensured? Any changes to the datasets or raw data are transparently tracked and documented by an established versioning system. Typical work products: work instruction, database or data fields for version data.",
+      "text_cn": "[阶段3 数据采集 | 问题3.3 | 适用 AIQM-3] 是否已确保数据版本管理？数据集或原始数据的任何更改通过既有版本管理系统透明跟踪并记录。典型工作产物：作业指导书、用于版本数据的数据库或数据字段。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data collection"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-3.4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 3: Data collection"],
+        "clause_id": "5.2.2-3.4"
+      },
+      "text": "[Phase 3 Data collection | Q3.4 | Applies to AIQM-2/3] Have relevant stakeholders been involved in data collection? The relevant stakeholders (e.g. data protection officers, customers, internal departments) were informed about and involved in the data collection. Typical work products: contracting, contract, organization chart, proof of notification (e.g. e-mail).",
+      "text_cn": "[阶段3 数据采集 | 问题3.4 | 适用 AIQM-2/3] 相关方是否已参与数据采集？相关方（如数据保护官、客户、内部部门）已被告知并参与数据采集。典型工作产物：立项、合同、组织架构图、通知证据（如邮件）。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data collection"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-4.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 4: Data preparation"],
+        "clause_id": "5.2.2-4.1"
+      },
+      "text": "[Phase 4 Data preparation | Q4.1 | Applies to AIQM-1/2/3] Is the data provided complete, accurate and consistent to enable trustworthy modeling, testing and validation? Once collected, the data is checked for: completeness (sufficient data, gaps identified); uniqueness (each data point/dataset identifiable and assignable, duplicates recognized); consistency (value ranges, formats); and quality limits for data are defined and documented. Typical work products: inspection report with result, definition of data quality limits, automated checks during collection/processing.",
+      "text_cn": "[阶段4 数据准备 | 问题4.1 | 适用 AIQM-1/2/3] 所提供数据是否完整、准确、一致，足以支撑可信的建模、测试与验证？采集后检查：完整性（数据充足、识别缺口）；唯一性（每个数据点/数据集可识别可归属，识别重复）；一致性（取值范围、格式）；并定义记录数据质量上下限。典型工作产物：含结果的检查报告、数据质量限值定义、采集/处理期间的自动校验。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data preparation"},
+      "references": [],
+      "terms_used": ["data quality"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-4.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 4: Data preparation"],
+        "clause_id": "5.2.2-4.2"
+      },
+      "text": "[Phase 4 Data preparation | Q4.2 | Applies to AIQM-3] Has it been ensured that the data is fair and representative and that relevant bias is reduced to an acceptable level? A bias analysis has been carried out and documented. Datasets represent the target population (distributions documented). Bias-reduction measures are defined and implemented. Fairness metrics are defined and fulfilled. Typical work products: analysis report with results, documentation of measures (responsibilities, deadline, status), effectiveness of measures, definition of fairness metrics, automated checks.",
+      "text_cn": "[阶段4 数据准备 | 问题4.2 | 适用 AIQM-3] 是否确保数据公平且具代表性，并将相关偏差降至可接受水平？已开展并记录偏差分析。数据集代表目标总体（分布有记录）。已定义并实施偏差削减措施。已定义并满足公平性指标。典型工作产物：含结果的分析报告、措施文档（责任人、期限、状态）、措施有效性、公平性指标定义、自动校验。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data preparation"},
+      "references": [],
+      "terms_used": ["bias", "fairness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-4.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 4: Data preparation"],
+        "clause_id": "5.2.2-4.3"
+      },
+      "text": "[Phase 4 Data preparation | Q4.3 | Applies to AIQM-2/3] Are the data preparation steps reproducible, traceable and technically correct? All changes to the dataset are recorded traceably. Outlier analyses are in place and evaluated. Feature selection and generation are justified and documented. Typical work products: documentation of changes, result of outlier analysis, documentation of feature selection and generation.",
+      "text_cn": "[阶段4 数据准备 | 问题4.3 | 适用 AIQM-2/3] 数据准备步骤是否可复现、可追溯且技术正确？数据集的所有更改可追溯记录。已开展并评估离群值分析。特征选择与生成有依据并有记录。典型工作产物：更改记录、离群分析结果、特征选择与生成文档。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data preparation"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-4.4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 4: Data preparation"],
+        "clause_id": "5.2.2-4.4"
+      },
+      "text": "[Phase 4 Data preparation | Q4.4 | Applies to AIQM-3] Have data processing and security-critical aspects been taken into account? Safety-critical data referring to special characteristics (see IATF 16949) are secured with special test measures. Typical work products: list of special characteristics per IATF 16949, documentation of measures (responsibility, deadline, status), effectiveness of measures.",
+      "text_cn": "[阶段4 数据准备 | 问题4.4 | 适用 AIQM-3] 是否已考虑数据处理与安全关键方面？涉及特殊特性（参见 IATF 16949）的安全关键数据以专门测试措施加以保障。典型工作产物：IATF 16949 特殊特性清单、措施文档（责任、期限、状态）、措施有效性。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "data preparation"},
+      "references": ["IATF 16949"],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-5.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 5: AI modeling"],
+        "clause_id": "5.2.2-5.1"
+      },
+      "text": "[Phase 5 AI modeling | Q5.1 | Applies to AIQM-1/2/3] Is the training deterministically configured and reproducible? Deterministic processes are implemented (e.g. seed management). Training processes are reproducibly validated on different development environments. Reproducibility and traceability are ensured (e.g. storage of hyperparameters, tool-supported documentation). Generative AI: these requirements cannot be implemented; additional measures (e.g. monitoring and testing) must be provided. Typical work products: result of tests, documentation of hyperparameters.",
+      "text_cn": "[阶段5 AI 建模 | 问题5.1 | 适用 AIQM-1/2/3] 训练是否确定性配置且可复现？已实现确定性过程（如随机种子管理）。训练过程在不同开发环境上可复现验证。已确保可复现与可追溯（如保存超参数、工具支持的文档）。生成式 AI：上述要求无法实现，须提供附加措施（如监测与测试）。典型工作产物：测试结果、超参数文档。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "ai modeling"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-5.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 5: AI modeling"],
+        "clause_id": "5.2.2-5.2"
+      },
+      "text": "[Phase 5 AI modeling | Q5.2 | Applies to AIQM-2/3] Is there a model calibration in place that reflects the uncertainties? Suitable calibration methods have been applied and documented. Evaluation of prediction uncertainties has been carried out. Calibration is regularly checked and updated. Generative AI: these requirements cannot be implemented; additional measures must be provided. Typical work products: calibration methods (e.g. Platt scaling, isotonic regression, temperature/matrix scaling, label smoothing), evaluation of prediction uncertainty, documentation of calibration.",
+      "text_cn": "[阶段5 AI 建模 | 问题5.2 | 适用 AIQM-2/3] 是否存在反映不确定性的模型校准？已应用并记录合适的校准方法。已开展预测不确定性评估。定期检查并更新校准。生成式 AI：无法实现，须提供附加措施。典型工作产物：校准方法（如 Platt 缩放、等渗回归、温度/矩阵缩放、标签平滑）、预测不确定性评估、校准文档。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "ai modeling"},
+      "references": [],
+      "terms_used": ["confidence score"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-5.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 5: AI modeling"],
+        "clause_id": "5.2.2-5.3"
+      },
+      "text": "[Phase 5 AI modeling | Q5.3 | Applies to AIQM-3] Is the training fully documented, including procedures, performance limits and restrictions? Suitable training and test procedures are in place and their results documented. Performance metrics and their limits are documented. Known limitations and risks are explicitly described. Generative AI: additional measures must be provided. Typical work products: procedural instructions, performance metrics, risk assessment, description of the application area, specification.",
+      "text_cn": "[阶段5 AI 建模 | 问题5.3 | 适用 AIQM-3] 训练是否完整记录，包含程序、性能限值与限制？已具备合适的训练与测试程序并记录其结果。已记录性能指标及其限值。已明确描述已知限制与风险。生成式 AI：须提供附加措施。典型工作产物：程序指导书、性能指标、风险评估、应用领域描述、规范。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "ai modeling"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-6.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 6: Evaluation/test"],
+        "clause_id": "5.2.2-6.1"
+      },
+      "text": "[Phase 6 Evaluation/test | Q6.1 | Applies to AIQM-3] Does the model concept ensure explainability and interpretability for relevant stakeholders? Requirements for explainability are checked and fulfilled. Interpretability methods (e.g. SHAP, LIME) are specified and documented. Critical features and their influence are traceably presented. Typical work products: list of explainability requirements (e.g. safety, EU AI Act), list of critical features.",
+      "text_cn": "[阶段6 评估/测试 | 问题6.1 | 适用 AIQM-3] 模型方案是否确保面向相关方的可解释性与可解读性？已检查并满足可解释性要求。已规定并记录可解读性方法（如 SHAP、LIME）。关键特征及其影响可追溯呈现。典型工作产物：可解释性要求清单（如安全、EU AI Act）、关键特征清单。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "evaluation/test"},
+      "references": ["EU AI Act"],
+      "terms_used": ["explainability"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-6.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 6: Evaluation/test"],
+        "clause_id": "5.2.2-6.2"
+      },
+      "text": "[Phase 6 Evaluation/test | Q6.2 | Applies to AIQM-2/3] Are there metrics in place for reproducibility, system fairness, monitoring, legal compliance and GDPR compliance of the AI tests? Clear, quantifiable performance metrics for supervised and unsupervised procedures are defined and validated on benchmark datasets. A detailed model bias analysis is performed on clearly defined groups (data coverage and sample sizes checked). Fairness metrics are recorded and evaluated. The evaluation process is standardized with visualization of group disparities and peer review. Typical work products: supervised metrics (F1, precision, recall, accuracy), unsupervised metrics (silhouette, Davies-Bouldin), model bias analysis result, fairness metric results (error-rate differences, disparate impact/disparity index, demographic parity gap, equalized odds, calibration gap), evaluation result, peer-review participants.",
+      "text_cn": "[阶段6 评估/测试 | 问题6.2 | 适用 AIQM-2/3] 是否具备针对 AI 测试的可复现性、系统公平性、监测、法律合规与 GDPR 合规的指标？为有监督与无监督方法定义清晰可量化的性能指标，并在基准数据集上验证。在明确定义的群体上开展详细的模型偏差分析（核查数据覆盖与样本量）。记录并评估公平性指标。评估过程标准化，含群体差异可视化与同行评审。典型工作产物：监督指标（F1、精确率、召回率、准确率）、无监督指标（轮廓系数、Davies-Bouldin）、模型偏差分析结果、公平性指标结果（错误率差、差异影响/差异指数、人口均等差、均等几率、校准差）、评估结果、同行评审参与者。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "evaluation/test"},
+      "references": [],
+      "terms_used": ["bias", "fairness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-6.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 6: Evaluation/test"],
+        "clause_id": "5.2.2-6.3"
+      },
+      "text": "[Phase 6 Evaluation/test | Q6.3 | Applies to AIQM-2/3] Are robustness, edge case and sensitivity tests systematic, measurable and documented? Standardized sensitivity analyses are systematically introduced with measurable KPIs. Edge case tests under extreme inputs are carried out and evaluated. Typical work products: definition of KPIs and acceptance criteria, reports of tests and analyses.",
+      "text_cn": "[阶段6 评估/测试 | 问题6.3 | 适用 AIQM-2/3] 鲁棒性、边界用例与敏感性测试是否系统、可度量并有记录？系统性引入带可度量 KPI 的标准化敏感性分析。在极端输入下开展并评估边界用例测试。典型工作产物：KPI 与验收准则定义、测试与分析报告。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "evaluation/test"},
+      "references": [],
+      "terms_used": ["robustness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-6.4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 6: Evaluation/test"],
+        "clause_id": "5.2.2-6.4"
+      },
+      "text": "[Phase 6 Evaluation/test | Q6.4 | Applies to AIQM-3] Are tests, KPIs and reports in place to ensure functional equivalence, consistency and compliance? Tests demonstrate the functional equivalence of the AI model using clearly defined input/output sets (where available or feasible). Consistency metrics/KPIs are continuously monitored: deviation, error rate and response times are within defined tolerances. Typical work products: definition of KPIs and acceptance criteria, KPI tracking, reports of tests and analyses.",
+      "text_cn": "[阶段6 评估/测试 | 问题6.4 | 适用 AIQM-3] 是否具备确保功能等价性、一致性与合规性的测试、KPI 与报告？测试用清晰定义的输入/输出集证明 AI 模型的功能等价性（在可得或可行时）。持续监测一致性指标/KPI：偏差、错误率、响应时间在规定容差内。典型工作产物：KPI 与验收准则定义、KPI 跟踪、测试与分析报告。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "evaluation/test"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-6.5",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 6: Evaluation/test"],
+        "clause_id": "5.2.2-6.5"
+      },
+      "text": "[Phase 6 Evaluation/test | Q6.5 | Applies to AIQM-3] Are incorrect responses in systems with generative AI reduced to an acceptable level? Special tests for creativity, consistency and plausibility (benchmarking) are integrated for generative AI. There is an additional check of generated content for stereotypical or unintentional prejudices (bias). Typical work products: definition of KPIs and acceptance criteria, KPI tracking, reports of tests and analyses.",
+      "text_cn": "[阶段6 评估/测试 | 问题6.5 | 适用 AIQM-3] 生成式 AI 系统中的错误回答是否降至可接受水平？为生成式 AI 集成针对创造性、一致性与合理性的专门测试（基准测试）。对生成内容额外检查刻板或非预期偏见（偏差）。典型工作产物：KPI 与验收准则定义、KPI 跟踪、测试与分析报告。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "evaluation/test"},
+      "references": [],
+      "terms_used": ["hallucination", "bias"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-7.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 7: Preparation for use"],
+        "clause_id": "5.2.2-7.1"
+      },
+      "text": "[Phase 7 Preparation for use | Q7.1 | Applies to AIQM-1/2/3] Have IT security and cyber security issues been taken into account? Where necessary, measures ensure the integrity, robustness and general cybersecurity of the AI system/application against attacks throughout its life cycle. Cybersecurity officers are involved where there is an AI security risk. Possible risks include: prompt injection (direct/indirect), data poisoning, evasion/circumvention, model extraction, membership inference, sensitive information disclosure, model denial of service, supply-chain vulnerabilities (third-party datasets, pre-trained models, plugins), and over-reliance on LLMs. Typical work products: cybersecurity risk analysis.",
+      "text_cn": "[阶段7 使用准备 | 问题7.1 | 适用 AIQM-1/2/3] 是否已考虑 IT 安全与网络安全？必要时采取措施在全生命周期内保障 AI 系统/应用免受攻击的完整性、鲁棒性与总体网络安全。存在 AI 安全风险时引入网络安全负责人。可能风险包括：提示注入（直接/间接）、数据投毒、规避/绕过、模型抽取、成员推断、敏感信息泄露、模型拒绝服务、供应链漏洞（第三方数据集、预训练模型、插件）、对 LLM 的过度依赖。典型工作产物：网络安全风险分析。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "preparation for use"},
+      "references": [],
+      "terms_used": ["robustness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-7.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 7: Preparation for use"],
+        "clause_id": "5.2.2-7.2"
+      },
+      "text": "[Phase 7 Preparation for use | Q7.2 | Applies to AIQM-1/2/3] Has an operational concept including escalation and contingency concepts been drawn up and agreed? An operational concept for the planned use must be drawn up, taking into account: escalation and contingency processes for incidents (per security risk); a contingency plan; a support and maintenance plan; defined responsible persons (RASIC) and contracts with suppliers/service providers; update strategy; monitoring concept; feedback/information channel on system properties; rollback conditions; maintenance strategy after approval; handover/handshakes to service providers; documentation of approval-time status as reference for later updates; availability of product licenses. Typical work products: agreed operating concept, maintenance schedules, contingency plans, responsibilities, authorizations.",
+      "text_cn": "[阶段7 使用准备 | 问题7.2 | 适用 AIQM-1/2/3] 是否已编制并商定含升级与应急方案的运营概念？须为计划使用编制运营概念，考虑：依安全风险定义并实施事件升级与应急流程；应急计划；支持与维护计划；明确责任人（RASIC）及与供应商/服务商的合同；更新策略；监测概念；系统特性的反馈/信息渠道；回滚条件；批准后维护策略；向服务商的交接与握手；将批准时状态文档化作为后续更新基线；产品许可可用性。典型工作产物：商定的运营概念、维护计划、应急计划、责任、授权。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "preparation for use"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-7.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 7: Preparation for use"],
+        "clause_id": "5.2.2-7.3"
+      },
+      "text": "[Phase 7 Preparation for use | Q7.3 | Applies to AIQM-2/3] Is a secure rollout process planned? A rollout process for the AI system must be created, taking into account: the IT infrastructure of the future live system (including protection of the cloud against data outflow/loss), a training concept, rollout planning, responsibilities and authorizations. Typical work products: IT infrastructure planning, training.",
+      "text_cn": "[阶段7 使用准备 | 问题7.3 | 适用 AIQM-2/3] 是否已规划安全的上线流程？须为 AI 系统创建上线流程，考虑：未来生产系统的 IT 基础设施（含云端防数据外流/丢失保护）、培训方案、上线规划、责任与授权。典型工作产物：IT 基础设施规划、培训。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "preparation for use"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-8.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 8: Application integration"],
+        "clause_id": "5.2.2-8.1"
+      },
+      "text": "[Phase 8 Application integration | Q8.1 | Applies to AIQM-3] Has an access and identity management plan been defined and implemented for the AI system, the AI application and relevant datasets? Access rights and identity management for the AI system are defined and implemented in a plan, taking particular account of roles, AI application, datasets and documentation (e.g. who accesses training data, confidentiality level, who modifies hyperparameters or conducts training); GDPR requirements must be ensured. Typical work products: overview of roles and persons, responsibilities, authorizations, examples of access rights and identity management.",
+      "text_cn": "[阶段8 应用集成 | 问题8.1 | 适用 AIQM-3] 是否已为 AI 系统、AI 应用与相关数据集定义并实施访问与身份管理计划？在访问与身份管理计划中定义并实施 AI 系统的访问权限与身份管理，特别考虑角色、AI 应用、数据集与文档（如谁可访问训练数据、保密级别、谁修改超参数或执行训练）；须确保 GDPR 要求。典型工作产物：角色与人员概览、责任、授权、访问权限与身份管理示例。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application integration"},
+      "references": ["GDPR"],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-8.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 8: Application integration"],
+        "clause_id": "5.2.2-8.2"
+      },
+      "text": "[Phase 8 Application integration | Q8.2 | Applies to AIQM-3] Has the documentation for data, algorithm, hardware and software been created and is versioning ensured? Documentation of data, algorithms, hardware and software is completed, including code/package versions of the final operational AI solution; scope depends on the risk assessment and the ability to recreate the solution from the test/training datasets used for approval; documentation must be complete; the current operational version is documented for each period. Key aspects: data origin and characteristics (structured data sheets), AI system characteristics, architecture/model graph (layers, parameters, connectivity, I/O dimensions), expected input/output data, parameter precision (e.g. 8/16/32 bit), hardware requirements, training method (online/offline), system architecture, information flow. Typical work products: documentation of the AI system.",
+      "text_cn": "[阶段8 应用集成 | 问题8.2 | 适用 AIQM-3] 是否已创建数据、算法、硬件与软件的文档并确保版本管理？已完成数据、算法、硬件与软件文档，含最终运行 AI 方案所用代码/包版本；范围取决于风险评估及依审批所用测试/训练数据集重建方案的能力；文档须完整；每个时期均记录当前运行版本。关键方面：数据来源与特征（结构化数据表）、AI 系统特征、架构/模型图（层数、参数、连接、输入输出维度）、预期输入/输出数据、参数精度（如 8/16/32 位）、硬件要求、训练方式（在线/离线）、系统架构、信息流。典型工作产物：AI 系统文档。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "application integration"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-9.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 9: Verification of performance"],
+        "clause_id": "5.2.2-9.1"
+      },
+      "text": "[Phase 9 Verification of performance | Q9.1 | Applies to AIQM-1/2/3] Is the planned application area fulfilled by the AI system? It must be determined whether and how the AI system fulfills the functions and objectives planned (see Q1.1). Verification is carried out on suitable datasets independent of the test and verification data. The achieved results are compared with the planned results per the application area and evaluated. Typical work products: test results, reports, assessment of deviations.",
+      "text_cn": "[阶段9 性能验证 | 问题9.1 | 适用 AIQM-1/2/3] AI 系统是否实现计划的应用领域？须确定 AI 系统是否以及如何实现所计划的功能与目标（参见问题1.1）。在独立于测试与验证数据的合适数据集上进行验证。将达成结果与按应用领域计划的结果对比并评估。典型工作产物：测试结果、报告、偏差评估。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "verification of performance"},
+      "references": ["VDA AI in QM:2026#5.2.2-1.1"],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-9.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 9: Verification of performance"],
+        "clause_id": "5.2.2-9.2"
+      },
+      "text": "[Phase 9 Verification of performance | Q9.2 | Applies to AIQM-2/3] How robustly does the AI system react under extreme loads? Are system limits defined and monitored? Stress tests are documented. Recommended tests: infrastructure stress, model performance under extreme conditions, borderline and edge cases, and adversarial examples specifically designed to confuse the model. Typical work products: test results, assessment of robustness.",
+      "text_cn": "[阶段9 性能验证 | 问题9.2 | 适用 AIQM-2/3] AI 系统在极端负载下反应是否鲁棒？是否定义并监测系统边界？已记录压力测试。建议测试：基础设施压力、极端条件下的模型性能、临界与边界用例、专门设计以混淆模型的对抗样本。典型工作产物：测试结果、鲁棒性评估。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "verification of performance"},
+      "references": [],
+      "terms_used": ["robustness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-9.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 9: Verification of performance"],
+        "clause_id": "5.2.2-9.3"
+      },
+      "text": "[Phase 9 Verification of performance | Q9.3 | Applies to AIQM-2/3] Is the performance of the AI system verified under normal conditions and taking into account different test methods? Test plans are created and implemented: supervised testing, unsupervised testing, and comparison with reference systems. Deviations have been addressed. Typical work products: test plans with acceptance criteria, test results, measures with responsibilities/deadlines/status.",
+      "text_cn": "[阶段9 性能验证 | 问题9.3 | 适用 AIQM-2/3] 是否在正常条件下并考虑不同测试方法验证 AI 系统性能？已创建并实施测试计划：有监督测试、无监督测试、与参考系统对比。已处理偏差。典型工作产物：含验收准则的测试计划、测试结果、含责任/期限/状态的措施。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "verification of performance"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-9.4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 9: Verification of performance"],
+        "clause_id": "5.2.2-9.4"
+      },
+      "text": "[Phase 9 Verification of performance | Q9.4 | Applies to AIQM-3] Are verification results for each AI system version documented in a complete, traceable and auditable manner? Complete, auditable documentation is available for all verification results, metrics, explanation activities and fairness activities. Typical work products: documentation of the verification results, e.g. in a model card.",
+      "text_cn": "[阶段9 性能验证 | 问题9.4 | 适用 AIQM-3] 每个 AI 系统版本的验证结果是否以完整、可追溯、可审计的方式记录？所有验证结果、指标、解释活动与公平性活动均有完整、可审计的文档。典型工作产物：验证结果文档，如模型卡 model card。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "verification of performance"},
+      "references": [],
+      "terms_used": ["auditability", "fairness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-10.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 10: Go-live"],
+        "clause_id": "5.2.2-10.1"
+      },
+      "text": "[Phase 10 Go-live | Q10.1 | Applies to AIQM-1/2/3] Has responsibility for the AI system been transferred to the customer? Inform the customer about the use of AI, depending on company focus and legal requirements. Ensure the customer handover complies with the transparency requirements of the EU AI Act and provides clear, understandable information about functionality, limitations and potential risks; establish agreed procedures for customer support. If the AI system or AI outputs are reused, customers and their use of the outputs in the new context must be covered by the AI system specification. Typical work products: documentation of the AI system, documentation of transfer of responsibility (e.g. contract, handover report).",
+      "text_cn": "[阶段10 上线 | 问题10.1 | 适用 AIQM-1/2/3] AI 系统的责任是否已移交客户？依公司侧重与法律要求告知客户 AI 的使用。确保客户交接符合 EU AI Act 的透明性要求，提供关于功能、局限与潜在风险的清晰易懂信息；建立约定的客户支持流程。若 AI 系统或 AI 输出被复用，须在 AI 系统规范中涵盖客户及其在新场景中对输出的使用。典型工作产物：AI 系统文档、责任移交文档（如合同、交接报告）。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "go-live"},
+      "references": ["EU AI Act Art.50"],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-11.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 11: Continuous improvement"],
+        "clause_id": "5.2.2-11.1"
+      },
+      "text": "[Phase 11 Continuous improvement | Q11.1 | Applies to AIQM-2/3] Has data monitoring been set up? A data monitoring process is in place for the outputs of the AI system and is active. Metrics for data quality, target values and mechanisms for implementing corrective measures in the event of deviations are defined. Typical work products: process description, definition of KPIs and targets.",
+      "text_cn": "[阶段11 持续改进 | 问题11.1 | 适用 AIQM-2/3] 是否已建立数据监测？针对 AI 系统输出的数据监测流程已就绪并运行。已定义数据质量指标、目标值以及偏差时实施纠正措施的机制。典型工作产物：流程描述、KPI 与目标定义。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "continuous improvement"},
+      "references": [],
+      "terms_used": ["data quality", "drift"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-11.2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 11: Continuous improvement"],
+        "clause_id": "5.2.2-11.2"
+      },
+      "text": "[Phase 11 Continuous improvement | Q11.2 | Applies to AIQM-3] Has model monitoring been set up? A model monitoring process is in place for the AI system and is active. Metrics for model quality, target values and mechanisms for implementing corrective measures in the event of deviations are defined. Typical work products: process description, definition of KPIs and targets.",
+      "text_cn": "[阶段11 持续改进 | 问题11.2 | 适用 AIQM-3] 是否已建立模型监测？针对 AI 系统的模型监测流程已就绪并运行。已定义模型质量指标、目标值以及偏差时实施纠正措施的机制。典型工作产物：流程描述、KPI 与目标定义。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "continuous improvement"},
+      "references": [],
+      "terms_used": ["drift"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-11.3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 11: Continuous improvement"],
+        "clause_id": "5.2.2-11.3"
+      },
+      "text": "[Phase 11 Continuous improvement | Q11.3 | Applies to AIQM-2/3] Has performance monitoring been set up for the runtime environment in live operation? A performance monitoring process for the runtime environment in live operation is in place and active. Performance metrics, target values and mechanisms for implementing corrective measures in the event of deviations in the runtime environment are defined. Typical work products: process description, definition of KPIs and targets.",
+      "text_cn": "[阶段11 持续改进 | 问题11.3 | 适用 AIQM-2/3] 是否已为实时运行的运行时环境建立性能监测？实时运行环境的性能监测流程已就绪并运行。已定义运行时环境的性能指标、目标值以及偏差时实施纠正措施的机制。典型工作产物：流程描述、KPI 与目标定义。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "continuous improvement"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-11.4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 11: Continuous improvement"],
+        "clause_id": "5.2.2-11.4"
+      },
+      "text": "[Phase 11 Continuous improvement | Q11.4 | Applies to AIQM-2/3] Has a change management system been set up? Changes to the operational AI system are made in accordance with a defined change process and a rollout plan. A rollback to the previous version is possible at any time. Typical work products: process description, defined procedure for rollback, roles and authorizations.",
+      "text_cn": "[阶段11 持续改进 | 问题11.4 | 适用 AIQM-2/3] 是否已建立变更管理系统？运行中的 AI 系统变更按既定变更流程与上线计划进行。可随时回滚至前一版本。典型工作产物：流程描述、既定回滚程序、角色与授权。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "continuous improvement"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.2.2-11.5",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.2 Step 2: Risk assessment of the AI system", "5.2.2 Assessment-relevant requirements", "Process phase 11: Continuous improvement"],
+        "clause_id": "5.2.2-11.5"
+      },
+      "text": "[Phase 11 Continuous improvement | Q11.5 | Applies to AIQM-2/3] Is a monitoring and retraining/update procedure in place? Define or estimate how often the process changes and how often the model should be updated or tested. Check whether the input data is still within the defined data distribution. Updating means the model must be retrained or replaced. A model update is typically required when the database and/or system has changed, e.g.: change in the computing environment/measurement system, machine firmware update, introduction of new technologies, change in KPIs, or security/privacy enhancements due to new customer/regulatory requirements or cybersecurity findings. Generative AI: models must adapt to evolving data, requiring retraining strategies and degradation monitoring. Typical work products: process description, defined procedure for rollback, roles and authorizations.",
+      "text_cn": "[阶段11 持续改进 | 问题11.5 | 适用 AIQM-2/3] 是否具备监测与再训练/更新程序？定义或估计过程多久变化一次、模型应多久更新或测试一次。检查输入数据是否仍处于既定数据分布内。更新意味着模型须再训练或替换。通常在数据库和/或系统发生变化时需要更新，如：计算环境/测量系统变化、机器固件更新、引入新技术、KPI 变化、因新客户/法规要求或网络安全发现而需的安全与隐私增强。生成式 AI：模型须适应不断演变的数据，需要再训练策略与退化监测。典型工作产物：流程描述、既定回滚程序、角色与授权。",
+      "statement_type": "requirement",
+      "modal_verb": "shall",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "lifecycle_phase": "continuous improvement"},
+      "references": [],
+      "terms_used": ["drift"]
+    }
+  ],
+  "classification_rules": [
+    {
+      "id": "VDA AI in QM:2026#5.1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class"],
+        "clause_id": "5.1"
+      },
+      "text": "Step 1 — Determining the project risk class (AIQM). The AIQM project risk class is determined from seven risk groups, each assessed as high (AIQM-3), moderate (AIQM-2) or low (AIQM-1). The overall project risk class equals the highest risk level across all seven groups (e.g. one group AIQM-3, two AIQM-2, the rest AIQM-1 => overall AIQM-3). The risk class defines the scope of assessment-relevant requirements (Step 2) to be evaluated. The seven risk groups are: 1. AI regulations; 2. Data protection law; 3. Bias & fairness; 4. Transparency; 5. Financial risk; 6. Reputational risk; 7. Product characteristics.",
+      "text_cn": "第一步——确定项目风险等级（AIQM）。AIQM 项目风险等级由七个风险组确定，每组评定为高（AIQM-3）、中（AIQM-2）或低（AIQM-1）。总体项目风险等级取七组中的最高风险等级（例如一组 AIQM-3、两组 AIQM-2、其余 AIQM-1 => 总体 AIQM-3）。风险等级决定第二步需评估的评估相关要求范围。七个风险组为：1. AI 法规；2. 数据保护法；3. 偏差与公平；4. 透明性；5. 财务风险；6. 声誉风险；7. 产品特性。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process"},
+      "references": [],
+      "terms_used": ["high-risk AI system"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G1",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 1: AI regulations"],
+        "clause_id": "5.1-G1"
+      },
+      "text": "Risk group 1 — AI regulations. AIQM-3 (high): EU = high-risk AI system per the EU AI Act (even with established control mechanisms or specific homologation requirements); other markets = high regulatory requirements of the respective target markets. AIQM-2 (moderate): moderate regulatory requirements and/or GPAI; EU = subject to transparency obligations under EU AI Act Art. 50. AIQM-1 (low): low regulatory requirements; EU = not a high-risk AI system and not subject to special requirements (see Art. 95).",
+      "text_cn": "风险组1——AI 法规。AIQM-3（高）：欧盟=依 EU AI Act 属高风险 AI 系统（即使已有控制机制或特定型式认证要求）；其他市场=相应目标市场的高监管要求。AIQM-2（中）：中等监管要求和/或通用目的 AI（GPAI）；欧盟=受 EU AI Act 第50条透明性义务约束。AIQM-1（低）：低监管要求；欧盟=非高风险 AI 系统且不受特殊要求约束（参见第95条）。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process", "ai_category": "high-risk"},
+      "references": ["EU AI Act Art.50", "EU AI Act Art.95"],
+      "terms_used": ["high-risk AI system"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G2",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 2: Data protection law"],
+        "clause_id": "5.1-G2"
+      },
+      "text": "Risk group 2 — Data protection law. AIQM-3 (high): data is personal and sensitive, or third-party data rights could be violated; high risk from using personal/highly protected data (information may leak or cause unintended consequences) or third-party data. AIQM-2 (moderate): pseudonymized data with low risk due to technical and organizational measures. AIQM-1 (low): no personal or sensitive data processed; only anonymized or synthetic data used.",
+      "text_cn": "风险组2——数据保护法。AIQM-3（高）：数据为个人且敏感，或可能侵犯第三方数据权利；使用个人/高保护级数据（信息可能泄露或导致非预期后果）或第三方数据存在高风险。AIQM-2（中）：经假名化的数据，因技术与组织措施而风险较低。AIQM-1（低）：不处理个人或敏感数据；仅使用匿名或合成数据。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process"},
+      "references": ["GDPR"],
+      "terms_used": ["data quality"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G3",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 3: Bias & fairness"],
+        "clause_id": "5.1-G3"
+      },
+      "text": "Risk group 3 — Bias & fairness. AIQM-3 (high): fairness is violated or there is an undesirable bias; bias will most likely occur. AIQM-2 (moderate): fairness may be violated or bias may occur, but there are processes for detection and correction. AIQM-1 (low): no relevant evidence of bias or fairness violation; training data and model have an acceptable bias.",
+      "text_cn": "风险组3——偏差与公平。AIQM-3（高）：公平性被违反或存在不期望的偏差；很可能出现偏差。AIQM-2（中）：公平性可能被违反或可能出现偏差，但已有检测与纠正流程。AIQM-1（低）：无相关偏差或公平违反证据；训练数据与模型的偏差可接受。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process"},
+      "references": [],
+      "terms_used": ["bias", "fairness"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G4",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 4: Transparency"],
+        "clause_id": "5.1-G4"
+      },
+      "text": "Risk group 4 — Transparency. AIQM-3 (high): largely black box, largely not explainable; important decisions are largely untraceable. AIQM-2 (moderate): partially explainable, some black box aspects; some decisions are not traceable. AIQM-1 (low): model is largely explainable and documented; all decisions are traceable.",
+      "text_cn": "风险组4——透明性。AIQM-3（高）：基本为黑箱，基本不可解释；重要决策基本不可追溯。AIQM-2（中）：部分可解释，存在部分黑箱；部分决策不可追溯。AIQM-1（低）：模型基本可解释且有记录；所有决策可追溯。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process"},
+      "references": [],
+      "terms_used": ["black box", "explainability"]
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G5",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 5: Financial risk"],
+        "clause_id": "5.1-G5"
+      },
+      "text": "Risk group 5 — Financial risk. AIQM-3 (high): high economic losses due to incorrect outputs; incorrect outputs or failure of business processes (e.g. sales, maintenance) lead to considerable costs or misallocations. AIQM-2 (moderate): moderate economic impact; errors lead to increased costs but no critical losses. AIQM-1 (low): low economic impact; incorrect decisions lead to additional costs that are cushioned by processes or economically manageable.",
+      "text_cn": "风险组5——财务风险。AIQM-3（高）：因错误输出造成重大经济损失；错误输出或业务流程（如销售、维护）失效导致可观成本或资源错配。AIQM-2（中）：中等经济影响；错误导致成本上升但无关键损失。AIQM-1（低）：经济影响低；错误决策带来额外成本，但可被流程缓冲或在经济上可控。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G6",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 6: Reputational risk"],
+        "clause_id": "5.1-G6"
+      },
+      "text": "Risk group 6 — Reputational risk. AIQM-3 (high): high-profile incident with loss of confidence; the AI system causes scandal or discrimination, resulting in massive reputational damage. AIQM-2 (moderate): moderate reputational risks; affected stakeholders are brought on board, damage is limited and can be mitigated through open communication and problem-solving. AIQM-1 (low): no relevant or low reputational risk; the AI application is used only for internal purposes with no expected external impact.",
+      "text_cn": "风险组6——声誉风险。AIQM-3（高）：引发广泛关注的事件并丧失信任；AI 系统导致丑闻或歧视，造成重大声誉损害。AIQM-2（中）：中等声誉风险；将受影响相关方纳入，损害有限并可通过公开沟通与解决问题来缓解。AIQM-1（低）：无相关或低声誉风险；AI 应用仅用于内部，预计无对外影响。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "process"},
+      "references": [],
+      "terms_used": []
+    },
+    {
+      "id": "VDA AI in QM:2026#5.1-G7",
+      "source": {
+        "standard": "VDA AI in QM",
+        "edition": "2026",
+        "clause_path": ["5 Approving AI systems in QM", "5.1 Step 1: Determining the project risk class", "Risk group 7: Product characteristics"],
+        "clause_id": "5.1-G7"
+      },
+      "text": "Risk group 7 — Product characteristics. Assessment of functional safety (ISO 26262) or safety of the intended functionality (ISO 21448), special characteristics (IATF 16949) and cyber security (CS). AIQM-3 (high): functional safety ASIL D/C, ISO 21448 type 3/4, or a special characteristic, or components with active communication (CS requirements). AIQM-2 (moderate): functional safety ASIL B/A, ISO 21448 type 2, not a special characteristic and low CS relevance. AIQM-1 (low): functional safety ASIL QM, ISO 21448 type 1, not a special characteristic and no CS relevance.",
+      "text_cn": "风险组7——产品特性。评估功能安全（ISO 26262）或预期功能安全（ISO 21448）、特殊特性（IATF 16949）与网络安全（CS）。AIQM-3（高）：功能安全 ASIL D/C、ISO 21448 类型 3/4，或特殊特性，或具备主动通信的部件（CS 要求）。AIQM-2（中）：功能安全 ASIL B/A、ISO 21448 类型 2，非特殊特性且 CS 相关性低。AIQM-1（低）：功能安全 ASIL QM、ISO 21448 类型 1，非特殊特性且无 CS 相关性。",
+      "statement_type": "classification",
+      "modal_verb": "none",
+      "content_type": "normative",
+      "applicability": {"object_type": "product"},
+      "references": ["ISO 26262", "ISO 21448", "IATF 16949"],
+      "terms_used": []
+    }
+  ],
+  "terminology": [
+    {
+      "id": "VDA AI in QM:2026#2.3.1-AI",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.1 AI, ML and DL"], "clause_id": "2.3.1"},
+      "term": "artificial intelligence",
+      "definition": "Machine-based systems designed for varying levels of autonomous operation, which infer from inputs how outputs such as predictions, content, recommendations or decisions are produced that may influence physical or virtual environments (cf. EU AI Act Art. 3 No. 1). In QM the term especially covers systems performing tasks typically requiring human intelligence (text/image generation, pattern recognition, decision-making).",
+      "abbreviation": "AI",
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "人工智能",
+      "definition_cn": "为不同程度自主运行而设计的机器系统，能从输入推断如何产生可影响物理或虚拟环境的输出（预测、内容、建议或决策）（参照 EU AI Act 第3条第1款）。在质量管理中，该术语尤指执行通常需要人类智能的任务的系统（文本/图像生成、模式识别、决策）。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.1-ML",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.1 AI, ML and DL"], "clause_id": "2.3.1"},
+      "term": "machine learning",
+      "definition": "A field of artificial intelligence in which systems learn from data without being explicitly programmed; ML models recognize patterns and make predictions based on historical data. In QM, ML can classify failure patterns, detect anomalies in process data or predict quality deviations.",
+      "abbreviation": "ML",
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "机器学习",
+      "definition_cn": "人工智能的一个分支，系统从数据中学习而无需显式编程；ML 模型基于历史数据识别模式并做出预测。在质量管理中，ML 可用于分类失效模式、检测过程数据异常或预测质量偏差。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.1-DL",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.1 AI, ML and DL"], "clause_id": "2.3.1"},
+      "term": "deep learning",
+      "definition": "A special form of machine learning based on artificial deep neural networks, often used for complex tasks such as image or speech recognition.",
+      "abbreviation": "DL",
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "深度学习",
+      "definition_cn": "基于人工深度神经网络的一种特殊机器学习形式，常用于图像或语音识别等复杂任务。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.2-training-data",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.2 Training data, models, inference and agents"], "clause_id": "2.3.2"},
+      "term": "training data",
+      "definition": "Structured or unstructured data used to train an AI model; its quality and representativeness are critical to the model's subsequent performance. Training data typically includes the ground truth needed to train and later validate the model.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.9"],
+      "term_cn": "训练数据",
+      "definition_cn": "用于训练 AI 模型的结构化或非结构化数据；其质量与代表性对模型后续性能至关重要。训练数据通常包含用于训练并稍后验证模型所需的真值（ground truth）。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.2-inference",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.2 Training data, models, inference and agents"], "clause_id": "2.3.2"},
+      "term": "inference",
+      "definition": "The process by which a trained model is applied to new, unknown data to produce a prediction or classification.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "推理",
+      "definition_cn": "将已训练模型应用于新的、未知数据以产生预测或分类的过程。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.2-agent",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.2 Training data, models, inference and agents"], "clause_id": "2.3.2"},
+      "term": "AI agent",
+      "definition": "Autonomous or semi-autonomous software components that perform tasks, make decisions or interact with their environment using trained models to process information and take targeted action. Multiple agents can communicate and collaborate to achieve an overarching goal.",
+      "abbreviation": null,
+      "synonyms": ["agent"],
+      "see_also": [],
+      "term_cn": "AI 智能体",
+      "definition_cn": "自主或半自主的软件组件，利用已训练模型处理信息并采取有针对性的行动，以执行任务、做出决策或与环境交互。多个智能体可相互通信协作以实现总体目标。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.3-supervised",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.3 Learning paradigms"], "clause_id": "2.3.3"},
+      "term": "supervised learning",
+      "definition": "A model is trained on data labeled with known outcomes (e.g. OK/NOK). Particularly relevant for classification tasks such as automated component evaluation.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "监督学习",
+      "definition_cn": "在标注了已知结果（如 OK/NOK）的数据上训练模型。尤其适用于分类任务，如自动化零件评估。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.3-unsupervised",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.3 Learning paradigms"], "clause_id": "2.3.3"},
+      "term": "unsupervised learning",
+      "definition": "A model is trained on unlabeled data to detect patterns or structures (e.g. clustering in process data). Useful for anomaly detection, e.g. with sensor readings.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "无监督学习",
+      "definition_cn": "在无标注数据上训练模型以发现模式或结构（如过程数据聚类）。适用于异常检测，如传感器读数。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.3-semi-supervised",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.3 Learning paradigms"], "clause_id": "2.3.3"},
+      "term": "semi-supervised learning",
+      "definition": "A model is trained on a combination of labeled and unlabeled data, using the few labels to recognize patterns in the unlabeled data; useful when manual labeling is expensive or time-consuming (e.g. new product variants).",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "半监督学习",
+      "definition_cn": "在标注与未标注数据的组合上训练模型，利用少量标签识别未标注数据中的模式；当人工标注昂贵或耗时时很有用（如新产品变体）。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.3-reinforcement",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.3 Learning paradigms"], "clause_id": "2.3.3"},
+      "term": "reinforcement learning",
+      "definition": "The agent learns by trial and error, receiving feedback from its environment and the operator, e.g. to optimize testing strategies or dynamically adapt quality processes.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "强化学习",
+      "definition_cn": "智能体通过试错学习，从环境与操作者获取反馈，例如用于优化测试策略或动态调整质量流程。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.4-nlp",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.4 NLP, language models and RAG"], "clause_id": "2.3.4"},
+      "term": "natural language processing",
+      "definition": "A branch of AI dealing with the automated processing, analysis and generation of natural language, enabling machines to understand and appropriately respond to human language in written and spoken form.",
+      "abbreviation": "NLP",
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "自然语言处理",
+      "definition_cn": "人工智能的一个分支，处理自然语言的自动化处理、分析与生成，使机器能够理解人类语言并以书面与口头形式恰当回应。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.4-llm",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.4 NLP, language models and RAG"], "clause_id": "2.3.4"},
+      "term": "large language model",
+      "definition": "An advanced, much larger form of language model trained on very large volumes of text, using deep neural networks to generate context-related answers, analyze texts or create content; LLMs form the basis for generative AI applications (GenAI).",
+      "abbreviation": "LLM",
+      "synonyms": ["language model"],
+      "see_also": [],
+      "term_cn": "大语言模型",
+      "definition_cn": "语言模型的高级且规模更大的形式，在超大文本量上训练，使用深度神经网络生成与上下文相关的答案、分析文本或创作内容；LLM 是生成式 AI 应用（GenAI）的基础。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.4-rag",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.4 NLP, language models and RAG"], "clause_id": "2.3.4"},
+      "term": "retrieval-augmented generation",
+      "definition": "Augments LLM capabilities by combining the generative component with targeted retrieval from external data sources (e.g. QM databases, standards documents, complaint histories), so answers are not only linguistically plausible but also correct in content and context.",
+      "abbreviation": "RAG",
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "检索增强生成",
+      "definition_cn": "通过将生成组件与从外部数据源（如 QM 数据库、标准文档、投诉历史）的定向检索相结合来增强 LLM 能力，使答案不仅在语言上合理，且在内容与上下文上正确。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.3.5-chatbot",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.3 Basic terms in artificial intelligence", "2.3.5 AI-powered dialog systems (chatbots)"], "clause_id": "2.3.5"},
+      "term": "AI-powered dialog system",
+      "definition": "A chatbot based on AI that, unlike rule-based chatbots with predefined decision trees, reacts flexibly and contextually to user input (using NLP, LLMs and RAG). In QM it supports tasks such as complaint processing, root cause analysis and documentation; care is needed regarding hallucinations, bias and traceability, and the boundary between assistance and automated decision-making must be clearly defined.",
+      "abbreviation": null,
+      "synonyms": ["chatbot"],
+      "see_also": ["VDA AI in QM:2026#2.4.10"],
+      "term_cn": "AI 对话系统（聊天机器人）",
+      "definition_cn": "基于 AI 的聊天机器人，与采用预定义决策树的规则型聊天机器人不同，能灵活地根据上下文响应用户输入（使用 NLP、LLM 与 RAG）。在质量管理中支持投诉处理、根因分析与记录等任务；需注意幻觉、偏差与可追溯性，并须明确界定辅助与自动决策之间的边界。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.1",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.1 Detection of anomalies"], "clause_id": "2.4.1"},
+      "term": "detection of anomalies",
+      "definition": "(per ISO/IEC 22989) The identification of data points, patterns or events that deviate from the expected norm, based on statistical methods, machine learning or hybrid approaches. In QM it helps detect unusual process flows, faulty components or sensor deviations early, and is useful in statistical process control (SPC).",
+      "abbreviation": null,
+      "synonyms": ["anomaly detection"],
+      "see_also": [],
+      "term_cn": "异常检测",
+      "definition_cn": "（依 ISO/IEC 22989）基于统计方法、机器学习或混合方法识别偏离预期规范的数据点、模式或事件。在质量管理中有助于及早发现异常过程流、缺陷部件或传感器偏差，对统计过程控制（SPC）很有用。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.2",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.2 Auditability"], "clause_id": "2.4.2"},
+      "term": "auditability",
+      "definition": "The ability to traceably document, evaluate and review the decisions, processes and outputs of an AI system, both internally and by external bodies (customers, certification bodies, authorities). A key principle in automotive audits (ISO 9001, IATF 16949, VDA 6.3 process audits, VDA 6.5 product audits) and a key EU AI Act requirement for high-risk systems.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.5.4"],
+      "term_cn": "可审计性",
+      "definition_cn": "对 AI 系统的决策、过程与输出进行可追溯记录、评估与审查的能力，既包括内部也包括外部机构（客户、认证机构、主管部门）。这是汽车审核（ISO 9001、IATF 16949、VDA 6.3 过程审核、VDA 6.5 产品审核）的关键原则，也是 EU AI Act 对高风险系统的关键要求。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.3",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.3 Bias"], "clause_id": "2.4.3"},
+      "term": "bias",
+      "definition": "(per ISO/IEC 22989) A systematic distortion in data, models or decision-making processes that can lead to incorrect or unfair outputs. In QM it appears as data/label bias, measurement/feature bias, algorithmic bias or feedback-loop/deployment bias. Note: distinct from the classical QM metrology meaning of bias (estimate of a systematic measurement error per the VDA QMC glossary).",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.8"],
+      "term_cn": "偏差",
+      "definition_cn": "（依 ISO/IEC 22989）数据、模型或决策过程中的系统性扭曲，可能导致错误或不公平的输出。在质量管理中表现为数据/标签偏差、测量/特征偏差、算法偏差或反馈回路/部署偏差。注：与经典质量管理计量学中的偏差含义（VDA QMC 词汇表中对系统测量误差的估计）不同。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.4",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.4 Black box"], "clause_id": "2.4.4"},
+      "term": "black box",
+      "definition": "An AI system whose internal functioning is not transparent or traceable to users: inputs and outputs are known but the decision logic remains hidden. Black box models (e.g. complex neural networks) impede auditability and root cause analysis and pose regulatory risks for high-risk systems.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.7"],
+      "term_cn": "黑箱",
+      "definition_cn": "其内部运作对用户不透明或不可追溯的 AI 系统：输入与输出已知，但决策逻辑隐藏。黑箱模型（如复杂神经网络）妨碍可审计性与根因分析，并对高风险系统构成监管风险。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.5",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.5 Confidence score"], "clause_id": "2.4.5"},
+      "term": "confidence score",
+      "definition": "A measure of how likely a model is to trust its own prediction (the higher the score, the lower the uncertainty). Important: confidence is not the same as accuracy — a model can predict with 99% confidence and still be wrong. In QM, low scores may require manual verification, especially for safety-critical components.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "置信度分数",
+      "definition_cn": "衡量模型对自身预测信任程度的指标（分数越高，不确定性越低）。重要：置信度不等于准确率——模型可以 99% 置信度做出预测却仍然错误。在质量管理中，低分数可能需要人工核验，尤其对安全关键部件。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.6",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.6 Drift"], "clause_id": "2.4.6"},
+      "term": "drift",
+      "definition": "(per ISO/IEC 22989) The change in data distributions or relationships over time that can affect AI model performance; a distinction is made between data drift (change in input data) and concept drift (change in the relationship between input and target). Distinct from the classical QM meaning of drift (physical/metrological changes such as wear).",
+      "abbreviation": null,
+      "synonyms": ["data drift", "concept drift"],
+      "see_also": [],
+      "term_cn": "漂移",
+      "definition_cn": "（依 ISO/IEC 22989）随时间发生的数据分布或关系变化，可能影响 AI 模型性能；区分数据漂移（输入数据变化）与概念漂移（输入与目标之间关系变化）。与经典质量管理中漂移的含义（如磨损等物理/计量变化）不同。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.7",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.7 Explainability"], "clause_id": "2.4.7"},
+      "term": "explainability",
+      "definition": "(per EU AI Act, ISO/IEC 24029) The ability to make an AI system's decisions understandable to humans. In audits or complaints it must be clear why an AI system classified a part as NOK; explainability is also a regulatory requirement for high-risk systems under the EU AI Act.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.4"],
+      "term_cn": "可解释性",
+      "definition_cn": "（依 EU AI Act、ISO/IEC 24029）使 AI 系统的决策对人类可理解的能力。在审核或投诉中，须能说明 AI 系统为何将零件判为 NOK；可解释性也是 EU AI Act 对高风险系统的监管要求。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.8",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.8 Fairness"], "clause_id": "2.4.8"},
+      "term": "fairness",
+      "definition": "(per ISO/IEC 22989) The property of an AI system that prevents it from systematically disadvantaging certain categories of data, groups or stakeholders; closely linked to bias and transparency. Distinct from bias: bias is a measurable distortion in data/models/processes, whereas fairness describes the fairness of outputs and is assessed via fairness metrics (e.g. equal opportunity, demographic parity).",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.3"],
+      "term_cn": "公平性",
+      "definition_cn": "（依 ISO/IEC 22989）AI 系统防止系统性地不利于某些数据类别、群体或相关方的属性；与偏差和透明性密切相关。与偏差的区别：偏差是数据/模型/过程中可测量的扭曲，而公平性描述输出的公平程度，通过公平性指标（如机会均等、人口均等）评估。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.9",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.9 Ground truth"], "clause_id": "2.4.9"},
+      "term": "ground truth",
+      "definition": "(per ISO/IEC 25012) Reference data considered correct and used to train or validate an AI model (e.g. manually tested failure patterns, measurement data from certified test equipment). Unlike training data (the entire dataset), ground truth refers to the correct reference values crucial for training, validation and auditing.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.3.2-training-data"],
+      "term_cn": "真值（基准真相）",
+      "definition_cn": "（依 ISO/IEC 25012）被视为正确并用于训练或验证 AI 模型的参考数据（如人工检验的失效模式、来自认证检测设备的测量数据）。与训练数据（整个数据集）不同，真值指对训练、验证与审计至关重要的正确参考值。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.10",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.10 Hallucination"], "clause_id": "2.4.10"},
+      "term": "hallucination",
+      "definition": "(per ISO/IEC 22989) The generation of outputs by an AI system that appear plausible but are factually incorrect, unfounded or not supported by the input data. In quality-critical applications this can produce incorrect recommendations or classifications, endangering process reliability and auditability.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "幻觉",
+      "definition_cn": "（依 ISO/IEC 22989）AI 系统生成看似合理但事实错误、无依据或不被输入数据支持的输出。在质量关键应用中可能产生错误建议或分类，危及过程可靠性与可审计性。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.11",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.11 Causal model"], "clause_id": "2.4.11"},
+      "term": "causal model",
+      "definition": "A model describing the causal relationships between variables in a system, represented as mathematical equations or diagrams (qualitatively and quantitatively). Combined with statistical data it enables causal inference beyond mere associations. QM methods such as FMEA and Ishikawa analysis are based on qualitative considerations of causal relationships.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "因果模型",
+      "definition_cn": "描述系统中变量之间因果关系的模型，可表示为数学方程或图示（定性与定量）。结合统计数据可实现超越单纯相关性的因果推断。FMEA 与石川图（鱼骨图）分析等质量管理方法即基于对因果关系的定性考量。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.12",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.12 Predictive quality"], "clause_id": "2.4.12"},
+      "term": "predictive quality",
+      "definition": "The use of data analysis and machine learning for the early prediction of product and process quality criteria, so that measures can be initiated before quality deviations lead to scrap, rework or complaints. Enables proactive quality assurance instead of reacting to errors. (Not yet formally standardized; used in Industry 4.0 practice.)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.13"],
+      "term_cn": "预测性质量",
+      "definition_cn": "运用数据分析与机器学习对产品与过程质量准则进行早期预测，以便在质量偏差导致废品、返工或投诉之前采取措施。实现主动式质量保证而非被动应对错误。（尚未正式标准化；用于工业 4.0 实践。）"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.13",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.13 Prescriptive quality"], "clause_id": "2.4.13"},
+      "term": "prescriptive quality",
+      "definition": "The use of data analysis, machine learning and optimization to predict quality deviations and derive concrete recommendations for action to prevent them. Unlike predictive quality (predictions only), it combines predictions with proposals for preventive measures implemented under human supervision.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.4.12"],
+      "term_cn": "处方性质量（规范性质量）",
+      "definition_cn": "运用数据分析、机器学习与优化方法预测质量偏差并推导出防止其发生的具体行动建议。与（仅做预测的）预测性质量不同，它将预测与可在人工监督下实施的预防措施建议相结合。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.14",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.14 Robustness"], "clause_id": "2.4.14"},
+      "term": "robustness",
+      "definition": "(per ISO/IEC 22989) The ability of an AI system to deliver stable and reliable outputs even under changing conditions, disruptions or outliers — i.e. resistance to data noise, fluctuating environments and new variants. Distinct from process robustness (VDA 'Robust Production Process'); a robust AI system supports but does not replace process robustness.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "鲁棒性",
+      "definition_cn": "（依 ISO/IEC 22989）AI 系统即使在条件变化、干扰或离群值下仍能提供稳定可靠输出的能力——即对数据噪声、波动环境与新变体的抗性。与过程鲁棒性（VDA《稳健生产过程》）不同；鲁棒的 AI 系统支持但不替代过程鲁棒性。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.4.15",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.4 AI-specific terms in quality management", "2.4.15 Trustworthiness"], "clause_id": "2.4.15"},
+      "term": "trustworthiness",
+      "definition": "(per ISO/IEC 22989) The property of an AI system designed to inspire justified trust among users and stakeholders, including transparency, robustness, fairness, reliability and traceability. In QM it is crucial for acceptance of AI systems and a prerequisite for audits and regulatory compliance (e.g. EU AI Act for high-risk systems).",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "可信性",
+      "definition_cn": "（依 ISO/IEC 22989）旨在使用户与相关方产生合理信任的 AI 系统属性，涵盖透明性、鲁棒性、公平性、可靠性与可追溯性。在质量管理中对 AI 系统的接受度至关重要，也是审核与监管合规（如 EU AI Act 对高风险系统）的前提。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.5.1",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.5 Regulatory terms in the context of AI systems", "2.5.1 High-risk AI system"], "clause_id": "2.5.1"},
+      "term": "high-risk AI system",
+      "definition": "(per EU AI Act Art. 6 & Annex III) An AI system that poses a high risk to health, safety or fundamental rights. 'High risk' is a legal classification (not a technical attribute) referring to the purpose and application environment; a technical system can be high-risk or non-high-risk depending on context.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": ["VDA AI in QM:2026#2.5.5"],
+      "term_cn": "高风险 AI 系统",
+      "definition_cn": "（依 EU AI Act 第6条及附件III）对健康、安全或基本权利构成高风险的 AI 系统。“高风险”是法律分类（而非技术属性），指其用途与应用环境；同一技术系统可因情境不同而属高风险或非高风险。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.5.2",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.5 Regulatory terms in the context of AI systems", "2.5.2 Conformity assessment"], "clause_id": "2.5.2"},
+      "term": "conformity assessment",
+      "definition": "(per EU AI Act Art. 19-24) A procedure for verifying whether an AI system meets the requirements of the AI Act. Familiar from product safety (e.g. CE marking) but applied to algorithmic systems; not the same as a classical QM audit — it also includes technical documentation, risk assessment and, if necessary, external audit bodies.",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": [],
+      "term_cn": "合格评定",
+      "definition_cn": "（依 EU AI Act 第19-24条）核查 AI 系统是否满足 AI 法案要求的程序。源自产品安全（如 CE 标志）但应用于算法系统；与经典质量管理审核不同——还包括技术文档、风险评估，必要时还包括外部审核机构。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.5.3",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.5 Regulatory terms in the context of AI systems", "2.5.3 Data quality and data governance"], "clause_id": "2.5.3"},
+      "term": "data quality and data governance",
+      "definition": "(per EU AI Act Art. 10) Requirements for the quality, representativeness and documentation of the data used. In the AI Act 'data quality' is not normatively defined but operationalized through specific requirements (e.g. 'free of errors', 'representative'); not identical to classical QM criteria such as measurement accuracy, precision, measurement uncertainty or calibration.",
+      "abbreviation": null,
+      "synonyms": ["data quality"],
+      "see_also": [],
+      "term_cn": "数据质量与数据治理",
+      "definition_cn": "（依 EU AI Act 第10条）对所用数据的质量、代表性与文档化的要求。在 AI 法案中“数据质量”未做规范性定义，而是通过具体要求（如“无错误”“具代表性”）来落地；与测量准确度、精密度、测量不确定度或校准等经典质量管理准则不同。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.5.4",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.5 Regulatory terms in the context of AI systems", "2.5.4 Auditability, traceability and transparency"], "clause_id": "2.5.4"},
+      "term": "auditability, traceability and transparency",
+      "definition": "(per EU AI Act) Differentiated regulatory terms: Auditability = capability of an AI system to be reviewed by external third parties (authorities, certification bodies); Traceability = ability to track data, models and decisions throughout the life cycle (data sources, model versions, labeling processes); Transparency = disclosure of the inner functioning, logic and limits of an AI system.",
+      "abbreviation": null,
+      "synonyms": ["traceability", "transparency"],
+      "see_also": ["VDA AI in QM:2026#2.4.2"],
+      "term_cn": "可审计性、可追溯性与透明性",
+      "definition_cn": "（依 EU AI Act）区分的监管术语：可审计性=AI 系统可由外部第三方（主管部门、认证机构）审查的能力；可追溯性=在整个生命周期跟踪数据、模型与决策的能力（数据来源、模型版本、标注过程）；透明性=披露 AI 系统的内部运作、逻辑与边界。"
+    },
+    {
+      "id": "VDA AI in QM:2026#2.5.5",
+      "source": {"standard": "VDA AI in QM", "edition": "2026", "clause_path": ["2 Terminology", "2.5 Regulatory terms in the context of AI systems", "2.5.5 Non-high-risk AI systems"], "clause_id": "2.5.5"},
+      "term": "non-high-risk AI system",
+      "definition": "(implicitly defined in the EU AI Act) AI systems not covered by Annex III and therefore not subject to the requirements for high-risk systems. There are no official terms such as 'low-risk' or 'unregulated AI'; in practice 'non-high-risk AI' or 'limited-risk AI' are used. Recommended phrasing: 'This system does not fall under the high-risk classification according to the AI Act.'",
+      "abbreviation": null,
+      "synonyms": ["limited-risk AI"],
+      "see_also": ["VDA AI in QM:2026#2.5.1"],
+      "term_cn": "非高风险 AI 系统",
+      "definition_cn": "（EU AI Act 中隐含定义）不属于附件III、因而不受高风险系统要求约束的 AI 系统。不存在“低风险”或“不受监管的 AI”等官方术语；实践中使用“非高风险 AI”或“有限风险 AI”。建议表述：“依据 AI 法案，本系统不属于高风险分类。”"
+    }
+  ],
+  "informative": [],
+  "drafting_patterns": []
+}

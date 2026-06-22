@@ -1,0 +1,47 @@
+# 纯风格：炫彩渐变（参考 SlidesRef "渐变炫彩风格参考" 提炼版式）
+# 只含版式/排版，不含任何颜色——深蓝底+暖金点缀的渐变视觉质感由配套 brand 注入。
+# 特征：宽展示字体（Albert Sans / SemiExpanded）、大标题戏剧化、渐变封面、圆形光晕背景。
+name: vivid_gradient
+description: 流光渐变风（深蓝底、暖金点缀、渐变光晕、戏剧大标题；参考 渐变炫彩风格参考）
+page:
+  default_size: "16:9"
+margins:
+  x: 0.85                    # 略密，承载宽展示字体的视觉重量
+  top: 0.5
+  footer: 0.5
+fonts:
+  sizes:                      # 戏剧化标题对比：封面大、正文适中
+    cover_title: 54           # 超大封面标题，配合宽体字形
+    cover_subtitle: 16
+    section_title: 38
+    h1: 26
+    kicker: 11
+    body: 13
+    bullet: 13
+    kpi_num: 38
+    kpi_label: 11
+    card_title: 15
+    table: 11
+    footer: 8.5
+  line_spacing: 1.2           # 宽体字自带宽松感，行距不须过大
+header:
+  style: underline            # 细下划线（配合渐变封面，内容页保持克制）
+  rule: true
+cards:
+  shape: rounded              # 圆角，柔和现代
+  top_band: true              # 顶部暖金色条（accent 强调）
+  border: false               # 无描边——渐变填充本身就是边界
+bullets:
+  char: "▸"                   # 实心三角，活力感
+decor:
+  cover: full_bleed           # 满铺渐变封面（主色→深色）
+  section: plain              # 渐变纯色分节页
+  closing: full_bleed
+  bg: circles                 # 背景大圆光晕（径向渐变晕染，炫彩感）
+effects:                      # 全开渐变效果，贴近炫彩参考模板
+  gradient: true              # 封面/分节/卡片 主色→深色渐变
+  gradient_to: primary_mid    # 满铺渐变终点改用邻近靛蓝，封面/分节出现可见 蓝→靛 纵深
+  shadow: true                # 卡片悬浮投影
+  alpha: true                 # 半透明叠色（光晕层次）
+  ghost_number: true          # KPI/分节 幽灵数字（增强视觉冲击）
+  icons: true

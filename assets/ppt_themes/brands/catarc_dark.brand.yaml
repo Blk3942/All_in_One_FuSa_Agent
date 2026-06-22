@@ -1,0 +1,23 @@
+# 纯品牌色调：CATARC 中汽研 · 深色（主题色 #0D3873 深蓝）
+# 深色：深蓝近黑底 + 提亮的同类蓝（保证白字对比），并引入互补琥珀色作点缀（流程箭头）。
+name: catarc_dark
+description: 中汽研深蓝 深色模板（深底，主题色提亮 + 琥珀互补点缀）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#2E6BD6"        # 同类·提亮（深底上承载白字的主色块）
+  primary_dark: "#1D4A97"   # 同类·中深（封面/结尾侧带装饰）
+  primary_light: "#BCD3F5"  # 同类·浅（主色块上的副文本，深底上仍清晰）
+  primary_mid: "#E6A93F"    # 互补·琥珀（流程箭头点缀，冷蓝↔暖橙对比）
+  ink: "#E9EEF8"            # 近白正文（深底可读）
+  gray: "#93A1BC"           # 次要浅灰（页脚）
+  line: "#2A3954"           # 深底上的细分隔线
+  surface: "#16243E"        # 卡片底（较 canvas 略提亮，形成层次）
+  canvas: "#0A1426"         # 整页深蓝近黑底
+  row_alt: "#1E2F4E"        # 表格隔行底（深，承载浅色正文）
+  on_primary: "#FFFFFF"     # 亮蓝主色块上的白字
+  placeholder: "#182843"
+  placeholder_line: "#36486C"
+logo: logos/catarc_blue_white.png   # 深底用白色剪影版（中汽研）

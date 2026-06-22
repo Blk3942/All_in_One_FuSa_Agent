@@ -1,0 +1,249 @@
+meta:
+  doc_id: ITEM-DOOR-HANDLE-001
+  title: 汽车门把手系统（Door Handle System）Item Definition（相关项定义）
+  work_product_type: item-definition
+  iso_ref:
+    - ISO 26262-3
+  asil: 待定
+  status: Draft
+  owner: 系统安全团队（待定）
+  reviewers: []
+  version: v0.1
+  baseline: 未基线
+  last_updated: 2026-04-01
+
+base:
+  purpose: 定义汽车门把手系统在项目中的功能边界、外部接口、运行场景与约束，作为后续 HARA 与 FSC 的上游输入。
+  scope_boundary:
+    system_function_boundary:
+      - 提供车外/车内开门的人机接口（门把手/拉手）与门锁/门闩（latch）系统的交互
+      - 支持机械式门把手（与锁机构机械连接）或电子式门把手（e-handle）+ 电子门闩（e-latch）的开门请求
+      - 涵盖门把手输入采集、开门请求输出、必要的互锁逻辑（例如车速互锁、儿童锁/安全锁、碰撞后解锁策略接口）与故障/降级提示（按架构）
+      - 不含门锁机构/车门结构的机械设计细节；不含整车防盗策略的完整定义（仅定义接口与依赖）
+    v_model_stage:
+      - 概念
+  inputs_references:
+    - id: PRD-DOOR-001
+      name: 车门进入/开门功能需求
+      version: v0.1
+      source: 产品需求文档
+      note: 待提供
+    - id: IF-SPEC-DOOR-001
+      name: 门把手/门锁对外接口说明
+      version: v0.1
+      source: 系统接口规范
+      note: 待提供
+    - id: SYS-ARCH-001
+      name: 系统架构说明
+      version: v0.4
+      source: 系统架构文档
+      note: 草案
+  standard_requirements:
+    - standard: ISO 26262
+      part_clause: Part 3（Concept Phase）
+      applicability: Item Definition 作为 HARA 输入，需明确功能边界、场景假设与接口
+      evidence_ref: SYS-REV-DOOR-ITEM-001（计划）
+  project_assumptions:
+    - id: ASM-DOOR-ITEM-001
+      assumption: 车门处于解锁状态且满足互锁条件时，门把手开门请求可触发门闩释放（机械或电控）
+      impact: 场景可控性与危害事件定义
+      risk_if_invalid: 互锁逻辑未覆盖导致非预期开门或无法开门
+      verification: 架构/接口评审 + 场景测试（计划）
+    - id: ASM-DOOR-ITEM-002
+      assumption: 车辆具备至少一种“车速/行驶状态”信号用于互锁（例如行驶中抑制开门释放，或限定车内开门策略）
+      impact: 行驶中非预期开门风险控制
+      risk_if_invalid: 车速信号缺失导致互锁无法实现或被高估
+      verification: 总线信号确认 + 集成测试（计划）
+    - id: ASM-DOOR-ITEM-003
+      assumption: 若为电子式门把手/电子门闩，门控 ECU（BCM/车门控制器）具备故障检测与诊断上报能力（通信/供电/执行器）
+      impact: 故障检测、降级与告警策略
+      risk_if_invalid: 故障不可检测导致“不可开门/误开门”风险上升
+      verification: 诊断规格评审 + 故障注入测试（计划）
+    - id: ASM-DOOR-ITEM-004
+      assumption: 车内机械开门（若存在）在断电场景下可作为最低可用的逃生路径之一；如不具备则需在本 Item 中明确并下游约束
+      impact: 安全状态/应急可达性
+      risk_if_invalid: 断电/碰撞后人员滞留风险被低估
+      verification: 架构确认 + 试验验证（计划）
+  traceability:
+    - item_id: ITM-DOOR-HANDLE-001
+      upstream: PRD-DOOR-001
+      downstream: HARA-DOOR-001（待建）/FSC-DOOR-001（待建）
+      verification_method: 评审
+      evidence_id: SYS-REV-DOOR-ITEM-001（计划）
+  open_verification_items:
+    - id: OVI-DOOR-ITEM-001
+      item: 本项目门把手形态确认（机械式 vs 电子式；是否采用电子门闩 e-latch；是否带电动弹出/隐藏式把手）
+      owner: 待定
+      due: 待定
+      status: Open
+    - id: OVI-DOOR-ITEM-002
+      item: 行驶中车内开门策略（允许/限制条件、二次确认、儿童锁/安全锁交互、紧急例外条件）
+      owner: 待定
+      due: 待定
+      status: Open
+    - id: OVI-DOOR-ITEM-003
+      item: 碰撞后解锁/断电/涉水等工况下的可达性与最小开门能力（逃生路径与责任边界）
+      owner: 待定
+      due: 待定
+      status: Open
+    - id: OVI-DOOR-ITEM-004
+      item: 防夹/误触/恶意拉拽等误用与性能局限的场景边界（与 ISO 21448 SOTIF/安防的划分）
+      owner: 待定
+      due: 待定
+      status: Open
+  review_approval:
+    - role: 作者
+      name: 系统安全工程师（待定）
+      conclusion: N/A
+      date: 2026-04-01
+    - role: 评审者
+      name: 系统工程负责人（待定）
+      conclusion: 待填写
+      date: 待填写
+    - role: 批准者
+      name: 功能安全经理（待定）
+      conclusion: 待填写
+      date: 待填写
+  change_history:
+    - version: v0.1
+      date: 2026-04-01
+      summary: 创建汽车门把手系统 Item Definition 草案
+      reason: 概念阶段初始化
+      author: AI Assistant
+  notes_boundary:
+    - 本文档为 Item Definition 草案，不构成 ASIL 等级最终结论。
+    - ASIL 定级需在 HARA 中按场景完成 S/E/C 评估并基于项目数据冻结。
+    - 对“无故障但性能不足/误用”引发的风险（例如误触、结冰导致操作力异常、传感器误判）可在 ISO 21448（SOTIF）中补充并与 ISO 26262 分开记录。
+    - 与安防（Security，例如无钥匙进入攻击）相关的威胁应在网络安全分析中单独处理；本文仅记录与功能安全相关的接口依赖与潜在影响。
+
+content:
+  item_overview:
+    item_name: 汽车门把手系统（Door Handle System）
+    functional_objective: 为乘员提供可控、可理解的开门操作入口，并在与门锁/门闩系统协同下实现“允许开门时可开、禁止开门时不可开”的目标；在故障或特定应急场景下提供约定的降级/提示或最小可用的逃生路径（按项目定义）。
+    non_safety_objectives:
+      - 提升用户体验（握持手感、响应一致性、夜间照明、隐藏式把手外观）
+      - 提升可靠性与耐久性（防水、防尘、抗结冰、抗腐蚀）
+      - 降低误触发与噪声（抑制颠簸/振动导致的误触发）
+  boundary_interfaces:
+    in_scope:
+      - 车外门把手拉动/触摸/接近（如有）信号采集与开门请求生成
+      - 车内拉手/内开门开关（如有电控）信号采集与开门请求生成
+      - 与门锁/门闩控制的互锁条件交互（车速/档位/上电状态/儿童锁等）
+      - 故障检测（卡滞、传感器异常、通信异常、供电异常、执行器异常）与降级策略（例如抑制开门、切换到机械路径、提示）
+      - 状态指示/提示接口（例如门解锁状态指示、故障提示、应急提示）
+    out_of_scope:
+      - 门锁机构与车门结构强度/碰撞结构设计
+      - 整车无钥匙进入/防盗策略的完整定义与验证
+      - 车门关闭/锁止后的密封、NVH 等性能目标
+    interfaces:
+      - id: IF-DOOR-001
+        object: 车外门把手（传感器/开关/机械拉动机构）
+        direction: 输入
+        signal: 拉动/触摸/接近（若配备）、位置/力反馈（若配备）
+        normal_range: 输入信号去抖与有效性满足规格；机械回位正常
+        abnormal_handling: 传感器异常时采用保守策略（例如仅允许机械路径或禁止电控释放并提示）（待定）
+      - id: IF-DOOR-002
+        object: 车内拉手/内开门开关（机械或电控）
+        direction: 输入
+        signal: 车内开门请求（一次/二次确认信号，若适用）
+        normal_range: 输入有效且符合互锁条件
+        abnormal_handling: 输入卡滞/抖动时抑制重复触发并记录故障（待定）
+      - id: IF-DOOR-003
+        object: 车门控制器/车身控制器（Door ECU/BCM/域控）
+        direction: 双向
+        signal: 开门请求、解锁状态、互锁条件、诊断/故障码、策略参数
+        normal_range: 通信周期/质量位满足控制闭环需求
+        abnormal_handling: 通信丢失时进入保守策略（例如禁止电控释放并提示，或保持当前状态）（待定）
+      - id: IF-DOOR-004
+        object: 门锁/门闩执行机构（Latch/Actuator）
+        direction: 输出
+        signal: 释放/锁止命令（若为电控），以及执行状态反馈（若有）
+        normal_range: 命令执行一致且反馈可信
+        abnormal_handling: 执行失败时提示并进入降级路径（例如允许机械开门或提示改用其他门）（待定）
+      - id: IF-DOOR-005
+        object: 车辆状态总线（CAN/Ethernet）
+        direction: 输入
+        signal: 车速、档位、点火/上电状态、碰撞信号（如有）、儿童锁/安全锁状态
+        normal_range: 关键状态信号周期与质量位有效
+        abnormal_handling: 关键状态不可用时采用保守互锁（待定）
+      - id: IF-DOOR-006
+        object: HMI/仪表/门板指示
+        direction: 输出
+        signal: 解锁/锁止指示、门未关好提示、故障/降级提示、应急提示
+        normal_range: 告警通路可用且优先级正确
+        abnormal_handling: HMI 不可用时按项目定义处理（待定）
+      - id: IF-DOOR-007
+        object: 供电与电源管理
+        direction: 输入
+        signal: 电源电压/上电策略/掉电策略
+        normal_range: 供电满足执行与检测需要
+        abnormal_handling: 欠压/掉电时切换到定义的最小功能（例如机械路径/锁止保持/提示）（待定）
+  operating_scenarios:
+    - id: SCN-DOOR-001
+      description: 停车状态，车外拉动门把手开门（正常）
+      conditions: 车速为 0，P 挡/驻车，车门已解锁
+      driver_state: 正常
+      note: 基线场景
+    - id: SCN-DOOR-002
+      description: 行驶中，乘员误触车内拉手/内开门开关
+      conditions: 低速/中速/高速（需覆盖边界），车辆处于行驶状态
+      driver_state: 可能分心，需要可控策略
+      note: 与“行驶中非预期开门”危害相关
+    - id: SCN-DOOR-003
+      description: 儿童锁/安全锁启用时，后排乘员尝试从车内开门
+      conditions: 儿童锁启用，车辆可静止或低速（按法规/策略）
+      driver_state: 需要避免误开门，同时需考虑应急例外
+      note: 互锁策略关键场景
+    - id: SCN-DOOR-004
+      description: 碰撞后/断电后，乘员需要从车内打开车门逃生
+      conditions: 可能掉电、网络中断、车身变形；可能存在自动解锁策略
+      driver_state: 应急
+      note: 需明确最低可用路径与责任边界
+    - id: SCN-DOOR-005
+      description: 结冰/低温导致门把手卡滞或操作力增大
+      conditions: 低温、雨雪结冰；外把手回位困难
+      driver_state: 正常/可能用力拉拽
+      note: 与 SOTIF/误用边界相关，也可能触发功能失效（failure）
+    - id: SCN-DOOR-006
+      description: 涉水/洗车后进水导致传感器异常或短时误触发
+      conditions: 高湿/进水，传感器噪声增加
+      driver_state: 正常
+      note: 需定义故障检测与抑制策略
+  dependencies_constraints:
+    - id: DEP-DOOR-001
+      dependency: 互锁条件信号（车速/档位/上电/儿童锁）
+      constraint: 互锁条件必须可用且可信；不可用时应进入保守策略
+      impact_if_failed: 行驶中误开门或静止时无法开门
+    - id: DEP-DOOR-002
+      dependency: 门闩执行机构与机械备份路径（若有）
+      constraint: 执行器需在规定时间内响应；若无机械备份需在需求中明确并下游论证应急可达性
+      impact_if_failed: 人员滞留或非预期开门
+    - id: DEP-DOOR-003
+      dependency: 电源策略（掉电/欠压/休眠唤醒）
+      constraint: 在欠压/掉电场景下的行为需可预测（保持锁止/允许逃生/提示）
+      impact_if_failed: 紧急情况下无法开门或产生误动作
+    - id: DEP-DOOR-004
+      dependency: HMI 提示与用户可理解性
+      constraint: 故障/降级提示需清晰、及时、与实际可用能力一致
+      impact_if_failed: 乘员误判导致风险加剧
+  known_failures_initial_concerns:
+    - id: CON-DOOR-001
+      concern: 行驶中门把手/车内开门输入被误触或误判，导致门闩释放或门未锁止（非预期开门）
+      source: 评审/经验
+      severity_preliminary: 待定
+      downstream: 输入 HARA 危害事件
+    - id: CON-DOOR-002
+      concern: 碰撞后/断电后无法从车内打开车门，导致人员滞留或救援受阻
+      source: 评审/经验
+      severity_preliminary: 待定
+      downstream: 输入 HARA 危害事件 + 需求约束
+    - id: CON-DOOR-003
+      concern: 传感器/通信故障导致门把手无响应（无法开门）或间歇误触发（误开门请求）
+      source: 评审
+      severity_preliminary: 待定
+      downstream: 输入 HARA / 诊断与降级策略
+    - id: CON-DOOR-004
+      concern: 结冰/卡滞导致门把手无法回位或持续触发输入，引发异常开门请求或电耗/热问题
+      source: 评审
+      severity_preliminary: 待定
+      downstream: 输入 HARA / SOTIF（边界）/ 耐久性验证

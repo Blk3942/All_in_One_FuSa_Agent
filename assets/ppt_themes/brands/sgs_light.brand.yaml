@@ -1,0 +1,23 @@
+# 纯品牌色调：SGS · 浅色（主题色 #FC7D35 橙）
+# 浅色：白底 + 橙主色同类（主色块用略深的烧橙以保证白字对比，品牌亮橙作点缀），不引入对比/互补色。
+name: sgs_light
+description: SGS 橙 浅色模板（白底，主题色同类；主色块用略深烧橙保白字可读）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#E5650F"        # 同类·烧橙（主色块底，白字对比达标）
+  primary_dark: "#B84D08"   # 同类·更深
+  primary_light: "#FFF1E5"  # 同类·极浅（主色块上的副文本）
+  primary_mid: "#FC7D35"    # 品牌亮橙（箭头/点缀）
+  ink: "#2B1C10"            # 暖调近黑正文
+  gray: "#6E6256"
+  line: "#F0DECE"
+  surface: "#FFFFFF"
+  canvas: "#FFFFFF"
+  row_alt: "#FFF2E8"
+  on_primary: "#FFFFFF"     # 烧橙主色块上的白字
+  placeholder: "#FDF0E6"
+  placeholder_line: "#F4C79E"
+logo: logos/sgs_color.png   # SGS 原色版（灰字+橙线，白底）

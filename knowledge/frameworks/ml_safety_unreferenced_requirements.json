@@ -1,0 +1,289 @@
+{
+  "title": "ML安全标准未关联需求条款清单",
+  "description": "以下为项目中已提取、但未被ML安全标准任何章节关联/引用的需求条款，已标注其来源标准与章节。",
+  "date": "2026-06-07",
+  "count": 20,
+  "note": "这些条款主要为硬件工程(HWE)过程，属于ML软件安全标准范围之外的内容。",
+  "unreferenced_clauses": [
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.1.BP1",
+      "source": "Automotive SPICE 4.0 HWE.1.BP1",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.1.BP1",
+      "source_clause_path": [
+        "HWE.1",
+        "Specify hardware requirements"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Use the system requirements and the system architecture including interface definitions to identify and document the functional and non-functional requirements of the hardware according to defined characteristics for requirements.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.1"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.1.BP2",
+      "source": "Automotive SPICE 4.0 HWE.1.BP2",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.1.BP2",
+      "source_clause_path": [
+        "HWE.1",
+        "Structure hardware requirements"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Structure and prioritize the hardware requirements.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.1"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.1.BP3",
+      "source": "Automotive SPICE 4.0 HWE.1.BP3",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.1.BP3",
+      "source_clause_path": [
+        "HWE.1",
+        "Analyze hardware requirements"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Analyze the specified hardware requirements including their interdependencies to ensure correctness, technical feasibility, and to support project management regarding project estimates.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.1"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.1.BP4",
+      "source": "Automotive SPICE 4.0 HWE.1.BP4",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.1.BP4",
+      "source_clause_path": [
+        "HWE.1",
+        "Analyze the impact on the operating environment"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Identify the interfaces between the specified hardware and other elements of the operating environment, and analyze the impact that the hardware requirements will have on these interfaces and the operating environment.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.1"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.1.BP5",
+      "source": "Automotive SPICE 4.0 HWE.1.BP5",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.1.BP5",
+      "source_clause_path": [
+        "HWE.1",
+        "Ensure consistency and establish bidirectional traceability"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Ensure consistency and establish traceability between hardware requirements and the system architecture, and between hardware requirements and system requirements.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.1"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.1.BP6",
+      "source": "Automotive SPICE 4.0 HWE.1.BP6",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.1.BP6",
+      "source_clause_path": [
+        "HWE.1",
+        "Communicate agreed hardware requirements and impact on the operating environment"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Communicate the agreed hardware requirements and results of the analysis of impact on the operating environment to all affected parties.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.1"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.2.BP1",
+      "source": "Automotive SPICE 4.0 HWE.2.BP1",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.2.BP1",
+      "source_clause_path": [
+        "HWE.2",
+        "Specify the hardware architecture"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Develop the hardware architecture that identifies the hardware components. Document the rationale for the defined hardware architecture.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.2"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.2.BP2",
+      "source": "Automotive SPICE 4.0 HWE.2.BP2",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.2.BP2",
+      "source_clause_path": [
+        "HWE.2",
+        "Specify the hardware detailed design"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Based on components identified in the hardware architecture, specify the detailed design description and schematics for the intended hardware variants, including interfaces between hardware elements. Derive the hardware layout, bill of materials, and production data.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.2"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.2.BP3",
+      "source": "Automotive SPICE 4.0 HWE.2.BP3",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.2.BP3",
+      "source_clause_path": [
+        "HWE.2",
+        "Specify dynamic aspects"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Evaluate and document the dynamic behavior of the relevant hardware elements and the interaction between them.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.2"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.2.BP4",
+      "source": "Automotive SPICE 4.0 HWE.2.BP4",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.2.BP4",
+      "source_clause_path": [
+        "HWE.2",
+        "Analyze the hardware architecture and the hardware detailed design"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Analyze the hardware architecture and hardware detailed design regarding relevant technical aspects, support project management regarding project estimates, and identify special characteristics.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.2"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.2.BP5",
+      "source": "Automotive SPICE 4.0 HWE.2.BP5",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.2.BP5",
+      "source_clause_path": [
+        "HWE.2",
+        "Ensure consistency and establish bidirectional traceability"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Ensure consistency and establish traceability between hardware elements and hardware requirements, and between the hardware detailed design and components of the hardware architecture.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.2"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.2.BP6",
+      "source": "Automotive SPICE 4.0 HWE.2.BP6",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.2.BP6",
+      "source_clause_path": [
+        "HWE.2",
+        "Communicate agreed hardware architecture and hardware detailed design"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Communicate the agreed hardware architecture and the hardware detailed design, including the special characteristics and relevant production data, to all affected parties.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.2"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.3.BP2",
+      "source": "Automotive SPICE 4.0 HWE.3.BP2",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.3.BP2",
+      "source_clause_path": [
+        "HWE.3",
+        "Ensure use of compliant samples"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Ensure that the samples used for verification against hardware design are compliant with the corresponding production data, including special characteristics. Ensure that deviations are documented and do not alter verification results.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.3"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.3.BP3",
+      "source": "Automotive SPICE 4.0 HWE.3.BP3",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.3.BP3",
+      "source_clause_path": [
+        "HWE.3",
+        "Select verification measures"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Document the selection of verification measures considering selection criteria including regression criteria, with sufficient coverage according to the release scope.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.3"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.3.BP5",
+      "source": "Automotive SPICE 4.0 HWE.3.BP5",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.3.BP5",
+      "source_clause_path": [
+        "HWE.3",
+        "Ensure consistency and establish bidirectional traceability"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Ensure consistency and establish bidirectional traceability between hardware elements and the verification measures, and between the verification measures and verification results.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.3"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.3.BP6",
+      "source": "Automotive SPICE 4.0 HWE.3.BP6",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.3.BP6",
+      "source_clause_path": [
+        "HWE.3",
+        "Summarize and communicate results"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Summarize the verification results and communicate them to all affected parties.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.3"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.4.BP2",
+      "source": "Automotive SPICE 4.0 HWE.4.BP2",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.4.BP2",
+      "source_clause_path": [
+        "HWE.4",
+        "Ensure use of compliant samples"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Ensure that the samples used for the verification against hardware requirements are compliant with the corresponding production data, including special characteristics, provided by hardware design.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.4"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.4.BP3",
+      "source": "Automotive SPICE 4.0 HWE.4.BP3",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.4.BP3",
+      "source_clause_path": [
+        "HWE.4",
+        "Select verification measures"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Document the selection of verification measures considering selection criteria including regression criteria, with sufficient coverage according to the release scope.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.4"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.4.BP5",
+      "source": "Automotive SPICE 4.0 HWE.4.BP5",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.4.BP5",
+      "source_clause_path": [
+        "HWE.4",
+        "Ensure consistency and establish bidirectional traceability"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Ensure consistency between hardware requirements and verification measures, establish bidirectional traceability between hardware requirements and verification measures, and between verification measures and verification results.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.4"
+    },
+    {
+      "requirement_id": "Automotive SPICE 4.0#HWE.4.BP6",
+      "source": "Automotive SPICE 4.0 HWE.4.BP6",
+      "source_standard": "Automotive SPICE 4.0",
+      "source_clause": "HWE.4.BP6",
+      "source_clause_path": [
+        "HWE.4",
+        "Summarize and communicate results"
+      ],
+      "statement_type": "base_practice",
+      "source_text_en": "Summarize the verification results and communicate them to all affected parties.",
+      "reason_not_referenced": "硬件工程(HWE)过程，超出ML软件安全标准范围",
+      "aspice_process": "HWE.4"
+    }
+  ]
+}

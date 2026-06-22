@@ -1,0 +1,46 @@
+# 纯风格：暗色极简（参考 SlidesRef "极简科技风格参考" 提炼版式）
+# 只含版式/排版，不含任何颜色——深灰阶 + 纯负空间的暗系极简由配套 brand 注入。
+# 特征：全大写标签、几何无衬线字体（Inter Tight）、极少装饰、线条分割、暗底白字。
+name: mono_dark
+description: 暗夜极简风（深底灰阶、全大写、纯负空间、点阵背景、无渐变；参考 极简科技风格参考）
+page:
+  default_size: "16:9"
+margins:
+  x: 1.0                     # 大留白，负空间是主角
+  top: 0.55
+  footer: 0.5
+fonts:
+  sizes:                      # Inter Tight 风格层级：大标题≤48，小 kicker 仅 9pt
+    cover_title: 48
+    cover_subtitle: 14
+    section_title: 32
+    h1: 24
+    kicker: 9                 # 全大写 kicker，字号极小，依靠间距撑开
+    body: 13
+    bullet: 12
+    kpi_num: 36
+    kpi_label: 10
+    card_title: 13
+    table: 10.5
+    footer: 8
+  line_spacing: 1.25          # 略紧凑，配合深色底的精致感
+header:
+  style: plain                # 无竖条/无下划线，靠全大写 kicker 区分层级
+  rule: true                  # 保留一条极细水平线
+cards:
+  shape: rect                 # 方角，硬朗
+  top_band: false             # 无色条，纯背景
+  border: true                # 细描边（深灰或半透明白）
+bullets:
+  char: "→"                   # 箭头，极简科技感
+decor:
+  cover: full_bleed           # 满铺深色封面
+  section: plain              # 纯色分节页
+  closing: full_bleed
+  bg: dots                    # 极细点阵（扫描线感，低调）
+effects:                      # 暗色极简：无渐变、无幽灵数字，保持纯净
+  gradient: false             # 不用渐变——灰阶色块已足够
+  shadow: false               # 暗底环境中投影不明显，省略
+  alpha: true                 # 半透明叠灰（营造深度层次）
+  ghost_number: false
+  icons: true

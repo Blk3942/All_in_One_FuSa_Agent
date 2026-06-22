@@ -1,0 +1,20 @@
+# 纯品牌色调：功能安全绿
+name: safety_green
+description: 沉稳安全绿，适合安全/合规类汇报
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#0E7C5A"
+  primary_dark: "#0A5C42"
+  primary_light: "#E3F3EC"
+  primary_mid: "#5FB394"
+  ink: "#16261F"
+  gray: "#5F6B66"
+  line: "#D5E2DB"
+  surface: "#FFFFFF"
+  on_primary: "#FFFFFF"
+  placeholder: "#EDF5F1"
+  placeholder_line: "#A9D3C1"
+logo: null

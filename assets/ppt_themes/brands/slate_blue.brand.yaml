@@ -1,0 +1,24 @@
+# 纯品牌色调：商业极简 · 浅色（提炼自「商业极简风格参考」模板）
+# 白底 + 板岩蓝灰主色 + 墨蓝近黑正文 + 长春花蓝点缀，克制干净。
+# 配 business_elegant 风格即得参考模板同款商务极简质感。
+name: slate_blue
+description: 商业极简 浅色模板（白底 + 板岩蓝灰主色 + 墨蓝正文 + 长春花蓝点缀）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: DM Sans
+colors:
+  primary: "#435D74"        # 板岩蓝灰（主色，取自模板）
+  primary_dark: "#0E2A47"   # 同类·墨蓝近黑
+  primary_light: "#E3E9ED"  # 同类·极浅灰蓝
+  primary_mid: "#87B1FF"    # 邻近·长春花蓝（箭头/点缀）
+  ink: "#1B2733"            # 蓝调近黑正文
+  gray: "#667E92"
+  line: "#CFD9E0"
+  surface: "#FFFFFF"
+  canvas: "#FFFFFF"
+  row_alt: "#EEF2F5"
+  on_primary: "#FFFFFF"
+  placeholder: "#EEF2F5"
+  placeholder_line: "#A5B7C5"
+logo: null                  # 来源：商业极简风格参考.pptx 提炼

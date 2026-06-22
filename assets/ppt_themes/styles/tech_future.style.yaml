@@ -1,0 +1,47 @@
+# 纯风格：科技未来风（参考 Slidesgo "Tech Startup" + SlidesRef 技术科幻 提炼版式）
+# 只含版式/排版，不含任何颜色——深色+霓虹的科技感由配套 brand 注入。
+# 特征：戏剧化大标题、紧凑行距、强左竖条页眉、圆角带色条卡片、满铺封面/分节、信息密度高。
+name: tech_future
+description: 科技未来风（深色霓虹、六边形、大标题、高密度 KPI；参考 Slidesgo Tech Startup）
+page:
+  default_size: "16:9"
+margins:
+  x: 0.8                     # 偏密的边距，承载更多信息
+  top: 0.55
+  footer: 0.5
+fonts:
+  min_body: 14                # 正文字号下限（renderer 强制）
+  sizes:                      # 大标题强对比，数字醒目（霓虹 KPI）
+    cover_title: 50
+    cover_subtitle: 16
+    section_title: 36
+    h1: 26
+    kicker: 11
+    body: 14
+    bullet: 14
+    kpi_num: 34
+    kpi_label: 14
+    card_title: 15
+    table: 14
+    footer: 8.5
+  line_spacing: 1.15          # 紧凑行距，硬朗科技感
+header:
+  style: bar                 # 强左竖条 + 标题
+  rule: true
+cards:
+  shape: rounded             # 圆角卡片
+  top_band: true             # 顶部色条（霓虹强调）
+  border: true
+bullets:
+  char: "▸"                  # 三角箭头，科技感
+decor:
+  cover: full_bleed          # 满铺主色封面（配深色 brand 即深色封面）
+  section: plain             # 满色分节页
+  closing: full_bleed
+  bg: hex                    # 背景六边形散布（技术科幻氛围）
+effects:                     # 贴近「技术科幻」参考模板的视觉质感
+  gradient: true             # 封面/分节/卡片 主色→深色线性渐变
+  shadow: true               # 卡片柔和投影（悬浮层次）
+  alpha: true                # 半透明叠色
+  ghost_number: true         # KPI/分节 超大幽灵数字水印
+  icons: true                # 渲染 deck 中的 icon 字段

@@ -1,0 +1,23 @@
+# 纯品牌色调：CATARC 中汽研 · 浅色（主题色 #0D3873 深蓝）
+# 浅色：白底 + 主题色及其同类色（深/浅同相）、邻近色（钢蓝），不引入对比/互补色。
+name: catarc_light
+description: 中汽研深蓝 浅色模板（白底，主题色同类/邻近）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#0D3873"        # 主题色（深蓝）
+  primary_dark: "#082A57"   # 同类·更深
+  primary_light: "#E5ECF6"  # 同类·极浅（主色块上的副文本/封面副标题）
+  primary_mid: "#4567A2"    # 邻近·钢蓝（流程箭头）
+  ink: "#15203A"            # 蓝调近黑正文
+  gray: "#5C6678"           # 次要灰（蓝调）
+  line: "#D2DCEA"           # 分隔线（蓝调浅灰）
+  surface: "#FFFFFF"        # 卡片底
+  canvas: "#FFFFFF"         # 整页底（浅色=白）
+  row_alt: "#ECF1F8"        # 表格隔行底
+  on_primary: "#FFFFFF"     # 主色块上的文字
+  placeholder: "#EEF3F9"
+  placeholder_line: "#B8C7DF"
+logo: logos/catarc_blue.png   # 相对 assets/ppt_themes/；中汽研蓝色版（透明底，配浅色模板）

@@ -1,0 +1,24 @@
+# 纯品牌色调：技术科幻 · 深色（提炼自「技术科幻风格参考」模板）
+# 深藏蓝近黑底 + 青色主色（霓虹）+ 紫色副调 + 珊瑚互补点缀，白字高对比。
+# 配 tech_future 风格即得参考模板同款科技质感。
+name: sci_cyan
+description: 技术科幻 深色模板（深藏蓝底 + 青霓虹主色 + 紫副调 + 珊瑚点缀）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: Inter
+colors:
+  primary: "#15D2CB"        # 青霓虹（主色）
+  primary_dark: "#0E7C8A"   # 同类·中深青
+  primary_light: "#A6E9E4"  # 同类·浅青（主色块副文本）
+  primary_mid: "#FF6B65"    # 互补·珊瑚（箭头/强调点缀）
+  ink: "#EAF6F5"            # 近白正文
+  gray: "#8FA2B8"
+  line: "#243056"
+  surface: "#161E40"        # 卡片底
+  canvas: "#091060"         # 整页深藏蓝底（取自模板）
+  row_alt: "#1E2A55"
+  on_primary: "#06223A"     # 青色块上的深字（青底浅色，深字更清晰）
+  placeholder: "#15204A"
+  placeholder_line: "#3A4A86"
+logo: null                  # 来源：技术科幻风格参考.pptx 提炼

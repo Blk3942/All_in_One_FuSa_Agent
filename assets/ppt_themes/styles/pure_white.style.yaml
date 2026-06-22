@@ -1,0 +1,44 @@
+# 纯风格：纯净留白风（不含任何颜色/品牌信息）
+name: pure_white
+description: 纯净留白风（下划线页眉、方角无色条卡片、留白大、字号克制、无背景装饰）
+page:
+  default_size: "16:9"
+margins:
+  x: 1.0
+  top: 0.6
+  footer: 0.5
+fonts:
+  sizes:
+    cover_title: 44
+    cover_subtitle: 15
+    section_title: 30
+    h1: 22
+    kicker: 10.5
+    body: 13
+    bullet: 12
+    kpi_num: 28
+    kpi_label: 10
+    card_title: 14
+    table: 10.5
+    footer: 8
+  line_spacing: 1.3
+header:
+  style: underline          # 仅一条下划线，无竖条
+  rule: false
+cards:
+  shape: rect               # 方角
+  top_band: false           # 无顶部色条
+  border: true
+bullets:
+  char: "—"
+decor:
+  cover: light              # 浅底封面（非满铺主色）
+  section: plain
+  closing: side_band
+  bg: none                  # 极简：不铺背景装饰，保留大留白
+effects:                    # 极简只取最克制的一项：卡片极轻投影
+  gradient: false
+  shadow: true
+  alpha: false
+  ghost_number: false
+  icons: true

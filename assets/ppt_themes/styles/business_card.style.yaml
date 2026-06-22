@@ -1,0 +1,44 @@
+# 纯风格：商务卡片风（不含任何颜色/品牌信息，颜色用语义名由 brand 注入）
+name: business_card
+description: 商务卡片风（左竖条页眉、圆角卡片、顶部色条，信息密度适中）
+page:
+  default_size: "16:9"      # 16:9 | a4 | a4_portrait（可被 brand/请求覆盖）
+margins:
+  x: 0.85                    # 左右页边距（英寸）
+  top: 0.50                  # 页眉上边距
+  footer: 0.55              # 底部页脚预留
+fonts:
+  sizes:
+    cover_title: 48
+    cover_subtitle: 16
+    section_title: 34
+    h1: 24
+    kicker: 11
+    body: 13.5
+    bullet: 12.5
+    kpi_num: 30
+    kpi_label: 10.5
+    card_title: 15
+    table: 11
+    footer: 8.5
+  line_spacing: 1.22
+header:
+  style: bar                # bar | underline | plain
+  rule: true                # 标题下分隔线
+cards:
+  shape: rounded            # rounded | rect
+  top_band: true            # 卡片顶部色条
+  border: true
+bullets:
+  char: "▪"
+decor:
+  cover: full_bleed         # full_bleed | side_band | light
+  section: side_band
+  closing: full_bleed
+  bg: none                  # 商务卡片保持干净，不铺背景装饰
+effects:                     # 适度增强：渐变封面 + 卡片轻投影，不过度花哨
+  gradient: true
+  shadow: true
+  alpha: false
+  ghost_number: false
+  icons: true

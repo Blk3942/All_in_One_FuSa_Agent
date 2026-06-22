@@ -1,0 +1,101 @@
+# ASPICE MLE 介绍 —— demo deck（优化版：提升密度+层次，配色统一品牌深宝蓝）
+# 内容真源，与风格/品牌解耦；渲染时叠加 style=vivid_gradient + brand=iq_light。
+# 来源：knowledge/standards/automotive_spice_4_0.json（MLE.1–4 / SUP.11）
+title: Automotive SPICE MLE 过程组简介
+subtitle: 机器学习工程（Machine Learning Engineering）与数据管理 SUP.11
+style_hint: vivid_gradient
+brand_hint: iq_light
+page_hint: "16:9"
+meta:
+  doc_id: ASPICE-MLE-DEMO-001
+  source: knowledge/standards/automotive_spice_4_0.json
+  author: agent
+footer:
+  left: Automotive SPICE 4.0 · MLE 过程组
+  right: ASPICE-MLE-DEMO-001
+
+slides:
+  - layout: cover
+    kicker: AUTOMOTIVE SPICE 4.0
+    title: MLE 机器学习工程过程组
+    subtitle: 把 ML 相关软件需求，工程化为可追溯、可验证的模型
+
+  - layout: kpi_cards
+    kicker: AT A GLANCE
+    title: MLE 过程组一览
+    cards:
+      - {num: "4+1", label: "4 个 MLE 过程 + SUP.11 数据管理", icon: layers}
+      - {num: "ML.1→4", label: "需求→架构→训练→测试 主链", icon: process}
+      - {num: "2 向", label: "需求/架构/数据全程双向可追溯", icon: link}
+      - {num: "v4.0", label: "Automotive SPICE 4.0 新增过程组", icon: standard}
+
+  - layout: two_column
+    kicker: WHAT & WHY
+    title: MLE 是什么 · 为何引入
+    left:
+      heading: 是什么
+      bullets:
+        - "Automotive SPICE 4.0 新增的 MLE 过程组，专为含 ML 组件的汽车软件而设"
+        - "与传统 SWE 软件工程系列并行，复用 ASPICE 的过程评估框架"
+        - "配套支持过程 SUP.11（ML 数据管理）独立管理数据生命周期与质量"
+    right:
+      heading: 为何需要
+      bullets:
+        - "ML 是数据驱动、含不确定性，普通代码评估方式不适用"
+        - "把『ML 相关软件需求』逐层细化为 ML 需求→架构→训练→测试"
+        - "运行环境（算力/算子/量化）差异需显式工程化管理"
+
+  - layout: process
+    kicker: MLE.1 → MLE.4
+    title: MLE 四个核心过程
+    steps:
+      - {no: "1", name: ML 需求分析, desc: "MLE.1：把 ML 相关软件需求细化为功能/非功能 ML 需求并排优先级", icon: search}
+      - {no: "2", name: ML 架构, desc: "MLE.2：定义模型、前后处理、超参范围、接口与资源目标", icon: network}
+      - {no: "3", name: ML 训练, desc: "MLE.3：依架构选数据、训练并优化模型以满足 ML 需求", icon: model}
+      - {no: "4", name: ML 模型测试, desc: "MLE.4：用独立测试集验证训练态与部署态模型的符合性", icon: shield_check}
+
+  - layout: two_column
+    kicker: PURPOSE
+    title: 各过程目的（Purpose）一览
+    left:
+      heading: MLE.1 / MLE.2
+      bullets:
+        - "MLE.1：将 ML 相关软件需求细化为一组 ML 需求"
+        - "MLE.2：建立支撑训练与部署、且与 ML 需求一致的 ML 架构，并按既定准则评估"
+        - "贯穿：与软件需求/架构建立双向可追溯"
+    right:
+      heading: MLE.3 / MLE.4
+      bullets:
+        - "MLE.3：优化 ML 模型以满足既定 ML 需求"
+        - "MLE.4：确保训练态与部署态模型符合 ML 需求"
+        - "数据来自 SUP.11 提供的 ML 数据集合（训练/验证/测试分离）"
+
+  - layout: image
+    kicker: ARCHITECTURE
+    title: MLE 过程组与 SUP.11 数据流示意
+    image: data/work-products/ppt/media/aspice-mle-flow.png
+    placeholder: （配图占位）MLE.1→MLE.2→MLE.3→MLE.4 主链 + SUP.11 数据管理供数闭环；出图后置于 media/aspice-mle-flow.png 重新渲染
+    caption: ML 需求 → 架构 → 训练 → 测试 主链，SUP.11 在下方为训练/验证/测试供数并回流数据质量
+
+  - layout: two_column
+    kicker: SUP.11
+    title: SUP.11 — ML 数据管理（支持过程）
+    left:
+      heading: 目的与系统
+      bullets:
+        - "依 ML 数据需求定义并对齐数据，维护数据完整性与质量并提供给相关方"
+        - "建立 ML 数据管理系统，覆盖数据源、生命周期与质量准则（BP1–BP2）"
+    right:
+      heading: 采集加工与交付
+      bullets:
+        - "持续识别/监控原始数据源，按 ML 数据需求采集（BP3）"
+        - "对原始数据标注、分析、结构化加工（BP4）"
+        - "执行质量活动确保达标，交付各 MLE 过程使用（BP5–BP6）"
+
+  - layout: closing
+    title: 数据供链 + 工程主链 = 可信 ML 组件
+    subtitle: MLE 让 ML 需求可追溯、可验证；SUP.11 让数据可控、可复现
+    contacts:
+      - {label: 标准, value: Automotive SPICE 4.0}
+      - {label: 过程组, value: "MLE.1–MLE.4 + SUP.11"}
+      - {label: 文档, value: ASPICE-MLE-DEMO-001}

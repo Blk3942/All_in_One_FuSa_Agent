@@ -1,0 +1,2623 @@
+{
+  "standard": "ISO/IEC 22989",
+  "edition": "2022",
+  "title": "Information technology — Artificial intelligence — Artificial intelligence concepts and terminology",
+  "note": "Part establishes AI terminology (Clause 3: 113 terms across 7 categories + Clause 4 abbreviations) and describes AI concepts (Clauses 5-10). requirements capture should-clauses from the lifecycle (Clause 6.2) and jurisdictional guidance (5.17); informative covers conceptual explanations. text is paraphrased for internal indexing; authoritative wording is the official ISO/IEC 22989:2022.",
+  "requirements": [
+    {
+      "id": "ISO/IEC 22989:2022#5.17",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.17 Jurisdictional issues"
+        ],
+        "clause_id": "5.17"
+      },
+      "text": "Developers and manufacturers of AI systems should be aware that applicable legal requirements can vary between jurisdictions, including requirements for the collection, use and disposal of data. They should note applicable requirements during the preparation phase and develop plans for compliance, monitoring of compliance, and responding to changes in legal requirements.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process"
+      },
+      "references": [],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.2 Inception"
+        ],
+        "clause_id": "6.2.2"
+      },
+      "text": "During inception: stakeholders should determine why the AI system is needed and assemble requirements spanning the full life cycle, ensuring requirements fulfil objectives and account for AI unpredictability; organisations should assess risks across the full life cycle and produce a risk treatment plan; organisations should identify potential harms and benefits (conferring with representative users) and refine discovered values into system requirements; stakeholders should record data provenance, validity of sources, risk mitigation efforts, processes and decisions for accountability; stakeholders should forecast life cycle costs and determine required resources for each stage.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "inception"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "artificial intelligence system",
+        "life cycle"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.3 Design and development"
+        ],
+        "clause_id": "6.2.3"
+      },
+      "text": "During design and development: stakeholders should ensure the AI system fulfils original objectives, requirements and targets identified in inception; stakeholders should determine and document the overall architecture; organisations should implement the processes and controls described in the risk treatment plan.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "design and development"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "artificial intelligence system",
+        "training data"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.4 Verification and Validation"
+        ],
+        "clause_id": "6.2.4"
+      },
+      "text": "During verification and validation: organisations should review test and validation results to be aware of events and conditions leading to risks according to the risk treatment plan.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "verification and validation"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "verification",
+        "validation",
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.5 Deployment"
+        ],
+        "clause_id": "6.2.5"
+      },
+      "text": "During deployment: organisations should review and improve processes and controls for risk management and potentially update the risk treatment plan.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "deployment"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.6 Operation and monitoring"
+        ],
+        "clause_id": "6.2.6"
+      },
+      "text": "During operation and monitoring: organisations should monitor AI systems to assure and improve the quality and effectiveness of the risk management process.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "operation and monitoring"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.7 Continuous validation"
+        ],
+        "clause_id": "6.2.7"
+      },
+      "text": "Continuous validation should also be used to enable continuous improvement of risk management processes.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "continuous validation"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "continuous learning"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.2.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.2 AI system life cycle stages and processes",
+          "6.2.8 Re-evaluation"
+        ],
+        "clause_id": "6.2.8"
+      },
+      "text": "During re-evaluation: results of the system in operation should be evaluated and assessed against the objectives and identified risks; organisations should monitor events and conditions leading to risks as described in the risk treatment plan.",
+      "statement_type": "recommendation",
+      "modal_verb": "should",
+      "content_type": "normative",
+      "applicability": {
+        "object_type": "process",
+        "lifecycle_phase": "re-evaluation"
+      },
+      "references": [
+        "ISO/IEC 23894"
+      ],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    }
+  ],
+  "informative": [
+    {
+      "id": "ISO/IEC 22989:2022#5.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.1 General"
+        ],
+        "clause_id": "5.1"
+      },
+      "text": "AI systems share features that distinguish them from conventional systems: interactive (inputs from sensors or human interaction, outputs to actuators or humans); contextual (drawing on multiple structured and unstructured sources); oversight-variable (operating with varying degrees of human control); and adaptive (some systems utilise dynamic real-time data and retrain on new data).",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#5.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.2 From strong and weak AI to general and narrow AI"
+        ],
+        "clause_id": "5.2"
+      },
+      "text": "Narrow AI solves defined tasks for a specific problem; general AI (AGI) addresses a broad range of tasks. All current AI systems are narrow. Weak AI processes symbols without understanding; strong AI truly understands. These philosophical distinctions are mostly irrelevant to AI practitioners.",
+      "statement_type": "rationale",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "general AI",
+        "narrow AI"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#5.11",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.11 Machine learning concepts"
+        ],
+        "clause_id": "5.11"
+      },
+      "text": "Machine learning paradigms: supervised (labelled data), unsupervised (unlabelled data), semi-supervised (both), reinforcement (reward signals from environment), transfer (knowledge from one domain applied to another). Training data should represent the target; validation data tunes hyperparameters; test data provides unbiased final evaluation. Retraining updates a trained model with new data. Common ML algorithms include neural networks, Bayesian networks, decision trees and SVMs.",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "machine learning",
+        "supervised learning",
+        "unsupervised learning",
+        "reinforcement learning",
+        "training data",
+        "validation data",
+        "test data",
+        "hyperparameter"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#5.15",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.15 Trustworthiness"
+        ],
+        "clause_id": "5.15"
+      },
+      "text": "AI trustworthiness characteristics: robustness (performance under any circumstances); reliability (consistent correct outputs during operation, supported by backup/fault tolerance); resilience (recovery from incidents, degraded operation may be acceptable); controllability (external agent can intervene, control hierarchy must be defined); explainability (important decision factors expressible in human-understandable terms, easier for rule-based/decision-tree than deep neural networks); predictability (reliable objective assumptions about output, statistical guarantees preferred over subjective human prediction); transparency (appropriate system information — goals, limitations, design choices, data sources — available to relevant stakeholders); bias and fairness (some bias is essential for ML; unwanted bias from human cognition, data or engineering should be detected and mitigated).",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "trustworthiness",
+        "robustness",
+        "reliability",
+        "resilience",
+        "controllability",
+        "explainability",
+        "predictability",
+        "transparency",
+        "bias"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#5.16",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.16 AI verification and validation"
+        ],
+        "clause_id": "5.16"
+      },
+      "text": "Verification confirms a system was built correctly and fulfils specified requirements. Validation confirms requirements for a specific intended use are fulfilled. Systems range from: completely verifiable; partially verifiable and partially validatable; unverifiable but validatable; unverifiable and partially validatable; to unverifiable and unvalidatable. The verifiability/validatability class is a key AI system characterisation.",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [
+        "ISO/IEC 22989:2022#6.2.4"
+      ],
+      "terms_used": [
+        "verification",
+        "validation",
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#5.18",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.18 Societal impact"
+        ],
+        "clause_id": "5.18"
+      },
+      "text": "AI risk level is determined by: type of action space (recommendations vs direct action); presence/type of external supervision (automated or manual); ethical relevance of the task/domain; transparency of decisions; and degree of automation. Low risk: recommendations only, no ethical relevance. High risk: direct impact on human lives, no supervision, opaque decision-making. Domain-specific legal requirements and standards can impose additional constraints.",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#5.19",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "5 AI concepts",
+          "5.19 AI stakeholder roles"
+        ],
+        "clause_id": "5.19"
+      },
+      "text": "AI stakeholder roles: AI provider (provides AI system to customer); AI producer (designs and builds AI systems); AI customer (acquires AI systems for deployment); AI partner (provides services/resources to producers); AI subject (individual or group affected by AI outputs); relevant authorities (regulatory or oversight power over AI). An organization can hold multiple roles simultaneously.",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "artificial intelligence system"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#6.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "6 AI system life cycle",
+          "6.1 AI system life cycle model"
+        ],
+        "clause_id": "6.1"
+      },
+      "text": "AI system life cycle stages: Inception (feasibility, risk assessment, requirements); Design and development (architecture, code, training data, risk treatment); Verification and validation (testing, acceptance); Deployment (release to target environment); Operation and monitoring (running, repair, update, support); Continuous validation (for systems with continuous learning); Re-evaluation (assess results, refine objectives/requirements); Retirement (decommission or replace). AI development is more iterative than conventional systems — operational experience is typically needed to meet objectives.",
+      "statement_type": "rationale",
+      "content_type": "informative",
+      "related_requirements": [
+        "ISO/IEC 22989:2022#6.2.2"
+      ],
+      "terms_used": [
+        "artificial intelligence system",
+        "life cycle",
+        "continuous learning",
+        "training data"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "7 AI system functional overview"
+        ],
+        "clause_id": "7"
+      },
+      "text": "Functionally, an AI system processes data and information, applies knowledge and learning to generate predictions, decisions and actions. Primary output is a prediction; decisions and actions can follow. Knowledge is encoded in models via training. AI systems may use specialised hardware (GPU, TPU, NPU, FPGA, ASIC) and can be deployed in cloud or edge environments.",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "artificial intelligence system",
+        "machine learning model",
+        "training",
+        "inference",
+        "prediction"
+      ]
+    },
+    {
+      "id": "ISO/IEC 22989:2022#9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "9 Fields of AI"
+        ],
+        "clause_id": "9"
+      },
+      "text": "Key AI application fields: computer vision and image recognition (classifying objects/patterns in images/video); natural language processing (understanding and generating human language — including NLU, NLG, NER, sentiment analysis, machine translation, speech recognition/synthesis, OCR); data mining (extracting patterns from large datasets); planning (composing action sequences to achieve goals); plus cross-cutting applications such as fraud detection, autonomous vehicles and predictive maintenance.",
+      "statement_type": "note",
+      "content_type": "informative",
+      "related_requirements": [],
+      "terms_used": [
+        "computer vision",
+        "natural language processing",
+        "data mining",
+        "planning"
+      ]
+    }
+  ],
+  "terminology": [
+    {
+      "id": "ISO/IEC 22989:2022#3.1.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.1"
+      },
+      "term": "AI agent",
+      "definition": "automated (3.1.7) entity that senses and responds to its environment and takes actions to achieve its goals",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.2"
+      },
+      "term": "AI component",
+      "definition": "functional element that constructs an AI system (3.1.4)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.3"
+      },
+      "term": "artificial intelligence",
+      "definition": "Note 1 to entry: Research and development can take place across any number of fields such as computer science, data science, humanities, mathematics and natural sciences.",
+      "abbreviation": "AI",
+      "synonyms": [
+        "<discipline> research and development of mechanisms and applications of AI systems (3.1.4)"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.4"
+      },
+      "term": "artificial intelligence system",
+      "definition": "engineered system that generates outputs such as content, forecasts, recommendations or decisions for a given set of human-defined objectives",
+      "abbreviation": null,
+      "synonyms": [
+        "AI system"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.5"
+      },
+      "term": "autonomy",
+      "definition": "autonomous characteristic of a system that is capable of modifying its intended domain of use or goal without external intervention, control or oversight",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.6"
+      },
+      "term": "application specific integrated circuit",
+      "definition": "integrated circuit customized for a particular use",
+      "abbreviation": "ASIC",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.7"
+      },
+      "term": "automatic",
+      "definition": "automation automated pertaining to a process or system that, under specified conditions, functions without human intervention",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.8"
+      },
+      "term": "cognitive computing",
+      "definition": "category of AI systems (3.1.4) that enables people and machines to interact more naturally",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.9"
+      },
+      "term": "continuous learning",
+      "definition": "continual learning lifelong learning incremental training of an AI system (3.1.4) that takes place on an ongoing basis during the operation phase of the AI system life cycle",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.10",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.10"
+      },
+      "term": "connectionism",
+      "definition": "connectionist paradigm connectionist model connectionist approach form of cognitive modelling that uses a network of interconnected units that generally are simple computational units",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.11",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.11"
+      },
+      "term": "data mining",
+      "definition": "computational process that extracts patterns by analysing quantitative data from different perspectives and dimensions, categorizing them, and summarizing potential relationships and impacts",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.12",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.12"
+      },
+      "term": "declarative knowledge",
+      "definition": "knowledge represented by facts, rules and theorems",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.13",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.13"
+      },
+      "term": "expert system",
+      "definition": "expert or experts in a specific domain to infer solutions to problems",
+      "abbreviation": null,
+      "synonyms": [
+        "AI system (3.1.4) that accumulates, combines and encapsulates knowledge (3.1.21) provided by a human"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.14",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.14"
+      },
+      "term": "general AI",
+      "definition": "artificial general intelligence type of AI system (3.1.4) that addresses a broad range of tasks (3.1.35) with a satisfactory level of performance",
+      "abbreviation": "AGI",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.15",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.15"
+      },
+      "term": "genetic algorithm",
+      "definition": "algorithm which simulates natural selection by creating and evolving a population of individuals (solutions) for optimization problems",
+      "abbreviation": "GA",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.16",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.16"
+      },
+      "term": "heteronomy",
+      "definition": "heteronomous characteristic of a system operating under the constraint of external intervention, control or oversight",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.17",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.17"
+      },
+      "term": "inference",
+      "definition": "reasoning by which conclusions are derived from known premises",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.18",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.18"
+      },
+      "term": "internet of things",
+      "definition": "infrastructure of interconnected entities, people, systems and information resources together with services that process and react to information from the physical world and virtual world",
+      "abbreviation": null,
+      "synonyms": [
+        "IoT"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.19",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.19"
+      },
+      "term": "IoT device",
+      "definition": "entity of an IoT system (3.1.20) that interacts and communicates with the physical world through sensing or actuating",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.20",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.20"
+      },
+      "term": "IoT system",
+      "definition": "system providing functionalities of IoT (3.1.18)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.21",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.21"
+      },
+      "term": "knowledge",
+      "definition": "relationships and properties, organized for goal-oriented systematic use",
+      "abbreviation": null,
+      "synonyms": [
+        "<artificial intelligence> abstracted information about objects, events, concepts or rules, their"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.22",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.22"
+      },
+      "term": "life cycle",
+      "definition": "evolution of a system, product, service, project or other human-made entity, from conception through retirement",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.23",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.23"
+      },
+      "term": "model",
+      "definition": "physical, mathematical or otherwise logical representation of a system, entity, phenomenon, process or data",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.24",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.24"
+      },
+      "term": "narrow AI",
+      "definition": "type of AI system (3.1.4) that is focused on defined tasks (3.1.35) to address a specific problem",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.25",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.25"
+      },
+      "term": "performance",
+      "definition": "measurable result",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.26",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.26"
+      },
+      "term": "planning",
+      "definition": "aiming at reaching a specified goal",
+      "abbreviation": null,
+      "synonyms": [
+        "<artificial intelligence> computational processes that compose a workflow out of a set of actions,"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.27",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.27"
+      },
+      "term": "prediction",
+      "definition": "primary output of an AI system (3.1.4) when provided with input data (3.2.9) or information",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.28",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.28"
+      },
+      "term": "procedural knowledge",
+      "definition": "knowledge which explicitly indicates the steps to be taken in order to solve a problem or to reach a goal",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.29",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.29"
+      },
+      "term": "robot",
+      "definition": "automation system with actuators that performs intended tasks (3.1.35) in the physical world, by means of sensing its environment and a software control system",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.30",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.30"
+      },
+      "term": "robotics",
+      "definition": "science and practice of designing, manufacturing and applying robots",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.31",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.31"
+      },
+      "term": "semantic computing",
+      "definition": "field of computing that aims to identify the meanings of computational content and user intentions and to express them in a machine-processable form",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.32",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.32"
+      },
+      "term": "soft computing",
+      "definition": "field of computing that is tolerant of and exploits imprecision, uncertainty and partial truth to make problem-solving more tractable and robust",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.33",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.33"
+      },
+      "term": "symbolic AI",
+      "definition": "to explicitly defined rules to obtain inferences",
+      "abbreviation": null,
+      "synonyms": [
+        "AI (3.1.3) based on techniques and models (3.1.23) that manipulate symbols and structures according"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.34",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.34"
+      },
+      "term": "subsymbolic AI",
+      "definition": "be derived from experience or raw data.",
+      "abbreviation": null,
+      "synonyms": [
+        "AI (3.1.3) based on techniques and models (3.1.23) that use an implicit encoding of information, that can"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.1.35",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to AI"
+        ],
+        "clause_id": "3.1.35"
+      },
+      "term": "task",
+      "definition": "Note 1 to entry: Actions can be physical or cognitive. For instance, computing or creation of predictions (3.1.27), translations, synthetic data or artefacts or navigating through a physical space.",
+      "abbreviation": null,
+      "synonyms": [
+        "<artificial intelligence>action required to achieve a specific goal"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.1"
+      },
+      "term": "data annotation",
+      "definition": "process of attaching a set of descriptive information to data without any change to that data",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.2"
+      },
+      "term": "data quality checking",
+      "definition": "process in which data is examined for completeness, bias and other factors which affect its usefulness for an AI system (3.1.4)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.3"
+      },
+      "term": "data augmentation",
+      "definition": "process of creating synthetic samples by modifying or utilizing the existing data",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.4"
+      },
+      "term": "data sampling",
+      "definition": "process to select a subset of data samples intended to present patterns and trends similar to that of the larger dataset (3.2.5) being analysed",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.5"
+      },
+      "term": "dataset",
+      "definition": "collection of data with a shared format",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.6"
+      },
+      "term": "exploratory data analysis",
+      "definition": "initial examination of data to determine its salient characteristics and assess its quality",
+      "abbreviation": "EDA",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.7"
+      },
+      "term": "ground truth",
+      "definition": "value of the target variable for a particular item of labelled input data",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.8"
+      },
+      "term": "imputation",
+      "definition": "procedure where missing data are replaced by estimated or modelled data",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.9"
+      },
+      "term": "input data",
+      "definition": "data for which an AI system (3.1.4) calculates a predicted output or inference",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.10",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.10"
+      },
+      "term": "label",
+      "definition": "target variable assigned to a sample",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.11",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.11"
+      },
+      "term": "personally identifiable information",
+      "definition": "personal data any information that (a) can be used to establish a link between the information and the natural person to whom such information relates, or (b) is or can be directly or indirectly linked to a natural person",
+      "abbreviation": "PII",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.12",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.12"
+      },
+      "term": "production data",
+      "definition": "data acquired during the operation phase of an AI system (3.1.4), for which a deployed AI system (3.1.4) calculates a predicted output or inference (3.1.17)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.13",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.13"
+      },
+      "term": "sample",
+      "definition": "atomic data element processed in quantities by a machine learning algorithm (3.3.6) or an AI system (3.1.4)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.14",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.14"
+      },
+      "term": "test data",
+      "definition": "evaluation data data used to assess the performance of a final model (3.1.23)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.2.15",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to data"
+        ],
+        "clause_id": "3.2.15"
+      },
+      "term": "validation data",
+      "definition": "development data data used to compare the performance of different candidate models (3.1.23)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.1"
+      },
+      "term": "Bayesian network",
+      "definition": "probabilistic model (3.1.23) that uses Bayesian inference (3.1.17) for probability computations using a directed acyclic graph",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.2"
+      },
+      "term": "decision tree",
+      "definition": "model (3.1.23) for which inference (3.1.17) is encoded as paths from the root to a leaf node in a tree structure",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.3"
+      },
+      "term": "human-machine teaming",
+      "definition": "integration of human interaction with machine intelligence capabilities",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.4"
+      },
+      "term": "hyperparameter",
+      "definition": "characteristic of a machine learning algorithm (3.3.6) that affects its learning process",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.5"
+      },
+      "term": "machine learning",
+      "definition": "process of optimizing model parameters (3.3.8) through computational techniques, such that the model's (3.1.23) behaviour reflects the data or experience",
+      "abbreviation": "ML",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.6"
+      },
+      "term": "machine learning algorithm",
+      "definition": "algorithm to determine parameters (3.3.8) of a machine learning model (3.3.7) from data according to given criteria",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.7"
+      },
+      "term": "machine learning model",
+      "definition": "mathematical construct that generates an inference (3.1.17) or prediction (3.1.27) based on input data or information",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.8"
+      },
+      "term": "parameter",
+      "definition": "model parameter internal variable of a model (3.1.23) that affects how it computes its outputs",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.9"
+      },
+      "term": "reinforcement learning",
+      "definition": "learning of an optimal sequence of actions to maximize a reward through interaction with an environment",
+      "abbreviation": "RL",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.10",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.10"
+      },
+      "term": "retraining",
+      "definition": "updating a trained model (3.3.14) by training (3.3.15) with different training data (3.3.16)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.11",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.11"
+      },
+      "term": "semi-supervised machine learning",
+      "definition": "machine learning (3.3.5) that makes use of both labelled and unlabelled data during training (3.3.15)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.12",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.12"
+      },
+      "term": "supervised machine learning",
+      "definition": "machine learning (3.3.5) that makes only use of labelled data during training (3.3.15)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.13",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.13"
+      },
+      "term": "support vector machine",
+      "definition": "machine learning algorithm (3.3.6) that finds decision boundaries with maximal margins",
+      "abbreviation": "SVM",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.14",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.14"
+      },
+      "term": "trained model",
+      "definition": "result of model training (3.3.15)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.15",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.15"
+      },
+      "term": "training",
+      "definition": "model training process to determine or to improve the parameters of a machine learning model (3.3.7), based on a machine learning algorithm (3.2.10), by using training data (3.3.16)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.16",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.16"
+      },
+      "term": "training data",
+      "definition": "data used to train a machine learning model (3.3.7)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.3.17",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to machine learning"
+        ],
+        "clause_id": "3.3.17"
+      },
+      "term": "unsupervised machine learning",
+      "definition": "machine learning (3.3.5) that makes only use of unlabelled data during training (3.3.15) 9 3.4 Terms related to neural networks",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.1"
+      },
+      "term": "activation function",
+      "definition": "function applied to the weighted combination of all inputs to a neuron (3.4.9)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.2"
+      },
+      "term": "convolutional neural network",
+      "definition": "deep convolutional neural network DCNN feed forward neural network (3.4.6) using convolution (3.4.3) in at least one of its layers",
+      "abbreviation": "CNN",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.3"
+      },
+      "term": "convolution",
+      "definition": "mathematical operation involving a sliding dot product or cross-correlation of the input data",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.4"
+      },
+      "term": "deep learning",
+      "definition": "deep neural network learning <artificial intelligence> approach to creating rich hierarchical representations through the training (3.3.15) of neural networks (3.4.8) with many hidden layers",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.5"
+      },
+      "term": "exploding gradient",
+      "definition": "phenomenon of backpropagation training (3.3.15) in a neural network where large error gradients accumulate and result in very large updates to the weights, making the model (3.1.23) unstable",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.6"
+      },
+      "term": "feed forward neural network",
+      "definition": "neural network (3.4.8) where information is fed from the input layer to the output layer in one direction only",
+      "abbreviation": "FFNN",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.7"
+      },
+      "term": "long short-term memory",
+      "definition": "type of recurrent neural network (3.4.10) that processes sequential data with a satisfactory performance for both long and short span dependencies",
+      "abbreviation": "LSTM",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.8"
+      },
+      "term": "neural network",
+      "definition": "neural net artificial neural network <artificial intelligence> network of one or more layers of neurons (3.4.9) connected by weighted links with adjustable weights, which takes input data and produces an output",
+      "abbreviation": "NN",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.9"
+      },
+      "term": "neuron",
+      "definition": "produces an output value by combining the input values and applying an activation function (3.4.1) on the result",
+      "abbreviation": null,
+      "synonyms": [
+        "<artificial intelligence> primitive processing element which takes one or more input values and"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.4.10",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to neural networks"
+        ],
+        "clause_id": "3.4.10"
+      },
+      "term": "recurrent neural network",
+      "definition": "neural network (3.4.8) in which outputs from both the previous layer and the previous processing step are fed into the current layer 3.5 Terms related to trustworthiness",
+      "abbreviation": "RNN",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.1"
+      },
+      "term": "accountable",
+      "definition": "answerable for actions, decisions and performance",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.2"
+      },
+      "term": "accountability",
+      "definition": "state of being accountable (3.5.1)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.3"
+      },
+      "term": "availability",
+      "definition": "property of being accessible and usable on demand by an authorized entity",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.4"
+      },
+      "term": "bias",
+      "definition": "systematic difference in treatment of certain objects, people or groups in comparison to others",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.5"
+      },
+      "term": "control",
+      "definition": "purposeful action on or in a process to meet specified objectives",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.6"
+      },
+      "term": "controllability",
+      "definition": "controllable property of an AI system (3.1.4) that allows a human or another external agent to intervene in the system’s functioning 11",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.7"
+      },
+      "term": "explainability",
+      "definition": "property of an AI system (3.1.4) to express important factors influencing the AI system (3.1.4) results in a way that humans can understand",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.8"
+      },
+      "term": "predictability",
+      "definition": "property of an AI system (3.1.4) that enables reliable assumptions by stakeholders (3.5.13) about the output",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.9"
+      },
+      "term": "reliability",
+      "definition": "property of consistent intended behaviour and results",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.10",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.10"
+      },
+      "term": "resilience",
+      "definition": "ability of a system to recover operational condition quickly following an incident",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.11",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.11"
+      },
+      "term": "risk",
+      "definition": "effect of uncertainty on objectives",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.12",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.12"
+      },
+      "term": "robustness",
+      "definition": "ability of a system to maintain its level of performance under any circumstances",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.13",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.13"
+      },
+      "term": "stakeholder",
+      "definition": "any individual, group, or organization that can affect, be affected by or perceive itself to be affected by a decision or activity",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.14",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.14"
+      },
+      "term": "transparency",
+      "definition": "to relevant stakeholders (3.5.13) in a comprehensive, accessible and understandable manner",
+      "abbreviation": null,
+      "synonyms": [
+        "<organization> property of an organization that appropriate activities and decisions are communicated"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.15",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.15"
+      },
+      "term": "transparency",
+      "definition": "relevant stakeholders (3.5.13)",
+      "abbreviation": null,
+      "synonyms": [
+        "<system> property of a system that appropriate information about the system is made available to"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.16",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.16"
+      },
+      "term": "trustworthiness",
+      "definition": "ability to meet stakeholder (3.5.13) expectations in a verifiable way",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.17",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.17"
+      },
+      "term": "verification",
+      "definition": "confirmation, through the provision of objective evidence, that specified requirements have been fulfilled",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.5.18",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to trustworthiness"
+        ],
+        "clause_id": "3.5.18"
+      },
+      "term": "validation",
+      "definition": "confirmation, through the provision of objective evidence, that the requirements for a specific intended use or application have been fulfilled",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.1",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.1"
+      },
+      "term": "automatic summarization",
+      "definition": "task (3.1.35) of shortening a portion of natural language (3.6.7) content or text while retaining important semantic information",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.2",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.2"
+      },
+      "term": "dialogue management",
+      "definition": "task (3.1.35) of choosing the appropriate next move in a dialogue based on user input, the dialogue history and other contextual knowledge (3.1.21), to meet a desired goal",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.3",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.3"
+      },
+      "term": "emotion recognition",
+      "definition": "task (3.1.35) of computationally identifying and categorizing emotions expressed in a piece of text, speech, video or image or combination thereof",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.4",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.4"
+      },
+      "term": "information retrieval",
+      "definition": "task (3.1.35) of retrieving relevant documents or parts of documents from a dataset (3.2.5), typically based on keyword or natural language (3.6.7) queries",
+      "abbreviation": "IR",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.5",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.5"
+      },
+      "term": "machine translation",
+      "definition": "task (3.1.35) of automated translation of text or speech from one natural language (3.6.7) to another using a computer system",
+      "abbreviation": "MT",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.6",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.6"
+      },
+      "term": "named entity recognition",
+      "definition": "task (3.1.35) of recognizing and labelling the denotational names of entities and their categories for sequences of words in a stream of text or speech",
+      "abbreviation": "NER",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.7",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.7"
+      },
+      "term": "natural language",
+      "definition": "language that is or was in active use in a community of people and whose rules are deduced from usage",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.8",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.8"
+      },
+      "term": "natural language generation",
+      "definition": "task (3.1.35) of converting data carrying semantics into natural language (3.6.7)",
+      "abbreviation": "NLG",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.9",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.9"
+      },
+      "term": "natural language processing",
+      "definition": "language generation (3.6.8)",
+      "abbreviation": "NLP",
+      "synonyms": [
+        "<system> information processing based upon natural language understanding (3.6.11) or natural"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.10",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.10"
+      },
+      "term": "natural language processing",
+      "definition": "\b \b 14",
+      "abbreviation": "NLP",
+      "synonyms": [
+        "<discipline> discipline concerned with the way systems acquire, process and interpret natural language",
+        "(3.6.7)"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.11",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.11"
+      },
+      "term": "natural language understanding",
+      "definition": "natural language comprehension extraction of information, by a functional unit, from text or speech communicated to it in a natural language (3.6.7), and the production of a description for both the given text or speech and what it represents",
+      "abbreviation": "NLU",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.12",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.12"
+      },
+      "term": "optical character recognition",
+      "definition": "conversion of images of typed, printed or handwritten text into machine-encoded text",
+      "abbreviation": "OCR",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.13",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.13"
+      },
+      "term": "part-of-speech tagging",
+      "definition": "task (3.1.35) of assigning a category (e.g. verb, noun, adjective) to a word based on its grammatical properties",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.14",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.14"
+      },
+      "term": "question answering",
+      "definition": "task (3.1.35) of determining the most appropriate answer to a question provided in natural language (3.6.7)",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.15",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.15"
+      },
+      "term": "relationship extraction",
+      "definition": "relation extraction task (3.1.35) of identifying relationships among entities mentioned in a text",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.16",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.16"
+      },
+      "term": "sentiment analysis",
+      "definition": "task (3.1.35) of computationally identifying and categorizing opinions expressed in a piece of text, speech or image, to determine a range of feeling such as from positive to negative",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.17",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.17"
+      },
+      "term": "speech recognition",
+      "definition": "speech-to-text STT conversion, by a functional unit, of a speech signal to a representation of the content of the speech",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#3.6.18",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "3 Terms and definitions",
+          "Terms related to natural language processing"
+        ],
+        "clause_id": "3.6.18"
+      },
+      "term": "speech synthesis",
+      "definition": "text-to-speech TTS generation of artificial speech",
+      "abbreviation": null,
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-API",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "application programming interface",
+      "definition": "",
+      "abbreviation": "API",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-CPS",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "cyber-physical systems",
+      "definition": "",
+      "abbreviation": "CPS",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-CPU",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "central processing unit",
+      "definition": "",
+      "abbreviation": "CPU",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-CRISP-DM",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "cross-industry process model for data mining",
+      "definition": "",
+      "abbreviation": "CRISP-DM",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-DNN",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "deep neural network",
+      "definition": "",
+      "abbreviation": "DNN",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-DSP",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "digital signal processor",
+      "definition": "",
+      "abbreviation": "DSP",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-FPGA",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "field-programmable gate array",
+      "definition": "",
+      "abbreviation": "FPGA",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-GPU",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "graphics processing unit",
+      "definition": "",
+      "abbreviation": "GPU",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-HMM",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "hidden Markov model",
+      "definition": "",
+      "abbreviation": "HMM",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-IT",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "information technology",
+      "definition": "",
+      "abbreviation": "IT",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-KDD",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "knowledge discovery in data",
+      "definition": "",
+      "abbreviation": "KDD",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-NPU",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "neural network processing unit",
+      "definition": "",
+      "abbreviation": "NPU",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-OECD",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "organisation for economic co-operation and development",
+      "definition": "",
+      "abbreviation": "OECD",
+      "synonyms": [],
+      "see_also": []
+    },
+    {
+      "id": "ISO/IEC 22989:2022#4-POS",
+      "source": {
+        "standard": "ISO/IEC 22989",
+        "edition": "2022",
+        "clause_path": [
+          "4 Abbreviated terms"
+        ],
+        "clause_id": "4"
+      },
+      "term": "part of speech",
+      "definition": "",
+      "abbreviation": "POS",
+      "synonyms": [],
+      "see_also": []
+    }
+  ],
+  "drafting_patterns": []
+}

@@ -1,0 +1,23 @@
+# 纯品牌色调：先起 INITIATIVE-QI · 深色（主题色 #081DB3 宝蓝）
+# 深色：靛蓝近黑底 + 提亮宝蓝（白字对比）+ 互补琥珀点缀。
+name: iq_dark
+description: 先起 INITIATIVE-QI 宝蓝 深色模板（深底，主色提亮 + 琥珀互补点缀）
+page_size: null
+fonts:
+  cn: 微软雅黑
+  en: 微软雅黑
+colors:
+  primary: "#3D5BF0"        # 同类·提亮宝蓝
+  primary_dark: "#2438B8"   # 同类·中深
+  primary_light: "#C2C9F7"  # 同类·浅（主色块副文本）
+  primary_mid: "#F0A53C"    # 互补·琥珀（箭头点缀）
+  ink: "#E9ECFA"            # 近白正文
+  gray: "#969DC0"
+  line: "#2B3360"
+  surface: "#161D3F"        # 卡片底
+  canvas: "#0A0F2A"         # 整页靛蓝近黑底
+  row_alt: "#1F274F"
+  on_primary: "#FFFFFF"
+  placeholder: "#18204A"
+  placeholder_line: "#3C4684"
+logo: logos/iq_color_white.png   # 深底用白色剪影版（先起）
